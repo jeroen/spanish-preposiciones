@@ -61,3 +61,7 @@ Rules:
 - `hints` gives glosses shown when hovering an English word. `word` must occur literally (case-sensitive) in `en`. For the key verb, `es` is the Spanish infinitive WITHOUT its preposition ("confiar", not "confiar en"), so the learner still has to produce the preposition. Other hints may gloss harder vocabulary (nouns with article: "la huelga").
 - `focus` names the combination or rule being practised, shown after answering.
 - Ids are `<category-id>-tNNN`, zero-padded, consecutive.
+
+## Video
+
+`"video": {"src": "video/<id>.mp4", "captions": "video/<id>.vtt", "poster": "video/<id>-poster.png"}` is optional. It is written by `tools/make_video.py`, and the study step shows the video when the key is present.

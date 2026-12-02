@@ -1839,5 +1839,10 @@
       ],
       "focus": "apostar por"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/verbos-1.mp4",
+    "captions": "video/verbos-1.vtt",
+    "poster": "video/verbos-1-poster.png"
+  }
 }

@@ -101,7 +101,12 @@
                  font-size: .85rem; white-space: nowrap; visibility: hidden; }
   .hint:hover::after, .hint.open::after, li.hints-on .hint::after { visibility: visible; }
 
-  nav.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 24px 0 8px; }
+  video.lesson { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; margin: 16px 0;
+                 background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
+  div.rules { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 4px 16px; }
+  a.button { display: inline-block; margin-top: 8px; padding: 8px 16px; border-radius: 4px; font-weight: 600;
+             background: var(--accent); color: var(--bg); text-decoration: none; }
+  nav.tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--line); margin: 24px 0 8px; }
   nav.tabs a { padding: 6px 14px; text-decoration: none; color: var(--muted); border: 1px solid transparent;
                border-bottom: none; border-radius: 4px 4px 0 0; margin-bottom: -1px; }
   nav.tabs a[aria-current] { color: var(--fg); font-weight: 600; background: var(--bg); border-color: var(--line); }
@@ -124,9 +129,10 @@ const store = {
   clear(id) { try { localStorage.removeItem(this.key(id)); } catch {} },
 };
 
-// Two exercise sets per category: gap-fill ("exercises") and English→Spanish ("translations").
+// Each category is worked through in three steps: study (video + rules), gap-fill, translation.
 const MODES = {
-  gap: { key: "exercises", hash: "", store: id => id },
+  study: { hash: "" },
+  gap: { key: "exercises", hash: "-completar", store: id => id },
   tr: { key: "translations", hash: "-traducir", store: id => id + ":t" },
 };
 
@@ -184,8 +190,8 @@ function hintHTML(en, hints) {
 }
 
 async function route() {
-  let id = decodeURIComponent(location.hash.replace(/^#\/?/, "")), mode = "gap";
-  if (id.endsWith(MODES.tr.hash)) { id = id.slice(0, -MODES.tr.hash.length); mode = "tr"; }
+  let id = decodeURIComponent(location.hash.replace(/^#\/?/, "")), mode = "study";
+  for (const m of ["gap", "tr"]) if (id.endsWith(MODES[m].hash)) { id = id.slice(0, -MODES[m].hash.length); mode = m; }
   try {
     if (id) await renderCategory(id, mode); else await renderHome();
   } catch (e) {
@@ -210,49 +216,60 @@ async function renderHome() {
     if (!c) return `<li><span>${esc(ids[i])} <span class="desc">No se pudo cargar data/${esc(ids[i])}.json</span></span></li>`;
     const h = encodeURIComponent(c.id);
     return `<li><a class="main" href="#${h}">${esc(c.title)}<span class="desc">${esc(c.description || "")}</span></a>
-      <span class="modes"><a href="#${h}">Completar ${score(c, "gap")}</a>
+      <span class="modes"><a href="#${h}${MODES.gap.hash}">Completar ${score(c, "gap")}</a>
       ${(c.translations || []).length ? `<a href="#${h}${MODES.tr.hash}">Traducir ${score(c, "tr")}</a>` : ""}</span></li>`;
   }).join("");
   app.innerHTML = `<h1>Preposiciones B1–B2</h1>
-    <p class="muted">Cada tema empieza con un resumen de las reglas, seguido de ejercicios para completar y para traducir.
+    <p class="muted">Cada tema tiene tres pasos: estudiar (vídeo y reglas), completar frases y traducir.
     Basado en <a href="https://espanol.lingolia.com/es/gramatica/preposiciones">Lingolia</a>.</p>
     <ul class="cats">${rows}</ul>`;
 }
 
 async function renderCategory(id, mode) {
   const c = await getJSON(`data/${encodeURIComponent(id)}.json`);
-  const M = MODES[mode];
-  const all = c[M.key] || [];
-  const skey = M.store(c.id);
-  const check = mode === "tr" ? checkTr : checkGap;
   document.title = c.title + " · Preposiciones";
-  const state = store.load(skey);
-  const rulesState = mode === "gap" ? state : store.load(c.id);
-  const byId = Object.fromEntries(all.map(x => [x.id, x]));
-  let order = state._order && state._order.length === all.length ? state._order : all.map(x => x.id);
-  if (!order.every(k => byId[k])) order = all.map(x => x.id);
-
+  const h = encodeURIComponent(c.id);
   const rules = (c.rules || []).map(sec => `<h3>${md(sec.title)}</h3>
     ${sec.intro ? `<p>${md(sec.intro)}</p>` : ""}
     <ul>${(sec.items || []).map(it => `<li>${md(it.rule)}${(it.examples || []).map(e =>
       `<br><span class="ex">${md(e)}</span>`).join("")}</li>`).join("")}</ul>`).join("");
+  const steps = [["study", "1 · Estudiar"], ["gap", `2 · Completar (${c.exercises.length})`]];
+  if ((c.translations || []).length) steps.push(["tr", `3 · Traducir (${c.translations.length})`]);
+  const header = `<a class="crumb" href="#">← Todos los temas</a>
+    <h1>${esc(c.title)}</h1>
+    <p class="muted">${esc(c.description || "")}
+      ${c.source ? ` <a class="small" href="${esc(c.source)}" target="_blank" rel="noopener">Fuente</a>` : ""}</p>
+    <nav class="tabs">${steps.map(([m, label]) =>
+      `<a href="#${h}${MODES[m].hash}" ${m === mode ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</nav>`;
 
-  const h = encodeURIComponent(c.id);
+  if (mode === "study") {
+    const v = c.video;
+    app.innerHTML = header + (v
+      ? `<video class="lesson" controls preload="metadata" ${v.poster ? `poster="${esc(v.poster)}"` : ""} src="${esc(v.src)}">
+          ${v.captions ? `<track kind="subtitles" srclang="es" label="Español" src="${esc(v.captions)}">` : ""}</video>`
+      : `<p class="muted small">Todavía no hay vídeo para este tema. Lee las reglas y pasa a los ejercicios.</p>`)
+      + `<h2>Reglas</h2><div class="rules">${rules}</div>
+      <p><a class="button" href="#${h}${MODES.gap.hash}">Siguiente: completar frases →</a></p>`;
+    return;
+  }
+
+  const M = MODES[mode];
+  const all = c[M.key] || [];
+  const skey = M.store(c.id);
+  const check = mode === "tr" ? checkTr : checkGap;
+  const state = store.load(skey);
+  const byId = Object.fromEntries(all.map(x => [x.id, x]));
+  let order = state._order && state._order.length === all.length ? state._order : all.map(x => x.id);
+  if (!order.every(k => byId[k])) order = all.map(x => x.id);
+
   const help = mode === "tr"
     ? `Traduce al español. Pasa el ratón por las palabras subrayadas para ver una pista
        (o pulsa <kbd>Alt</kbd>+<kbd>H</kbd>). <kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar ·
        <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta. Si tu traducción es correcta pero no se acepta, pulsa <b>Es correcta</b>.`
     : `<kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente · <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta`;
 
-  app.innerHTML = `<a class="crumb" href="#">← Todos los temas</a>
-    <h1>${esc(c.title)}</h1>
-    <p class="muted">${esc(c.description || "")}
-      ${c.source ? ` <a class="small" href="${esc(c.source)}" target="_blank" rel="noopener">Fuente</a>` : ""}</p>
-    <details class="rules" ${rulesState._rulesSeen ? "" : "open"}><summary>Reglas</summary>${rules}</details>
-    <nav class="tabs">
-      <a href="#${h}" ${mode === "gap" ? 'aria-current="page"' : ""}>Completar (${c.exercises.length})</a>
-      ${(c.translations || []).length ? `<a href="#${h}${MODES.tr.hash}" ${mode === "tr" ? 'aria-current="page"' : ""}>Traducir (${c.translations.length})</a>` : ""}
-    </nav>
+  app.innerHTML = header + `
+    <details class="rules"><summary>Reglas</summary>${rules}</details>
     <p class="small muted">${help}</p>
     <div class="bar">
       <span class="stats" id="stats"></span>
@@ -262,10 +279,6 @@ async function renderCategory(id, mode) {
     </div>
     <ol class="ex" id="list"></ol>
     <div id="done"></div>`;
-
-  app.querySelector("details.rules").addEventListener("toggle", () => {
-    rulesState._rulesSeen = true; store.save(c.id, rulesState);
-  });
 
   const inputAttrs = `type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"`;
   const list = document.getElementById("list");
@@ -350,7 +363,8 @@ async function renderCategory(id, mode) {
     document.getElementById("stats").innerHTML =
       `<b>${ok + shown}</b> / ${n} completadas · ${ok} correctas · ${shown} mostradas · ${bad} pendientes de corregir · ${missed} con algún fallo`;
     document.getElementById("done").innerHTML = n && ok + shown === n
-      ? `<div class="done">¡Terminado! ${ok} de ${n} correctas${missed ? `, ${missed} con algún fallo. Marca <b>Solo fallos</b> y pulsa <b>Reiniciar</b> para repetirlas.` : "."}</div>`
+      ? `<div class="done">¡Terminado! ${ok} de ${n} correctas${missed ? `, ${missed} con algún fallo. Marca <b>Solo fallos</b> y pulsa <b>Reiniciar</b> para repetirlas.` : "."}
+         ${mode === "gap" && (c.translations || []).length ? `<p><a class="button" href="#${h}${MODES.tr.hash}">Siguiente: traducir →</a></p>` : ""}</div>`
       : "";
   }
 
