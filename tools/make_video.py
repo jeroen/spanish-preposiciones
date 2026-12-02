@@ -4,8 +4,8 @@
     python3 tools/make_video.py verbos-1
     VOICE=Mónica python3 tools/make_video.py verbos-1   # offline, with the macOS voice
 
-For every rule item the video first shows and speaks the combination ("acordarse de"),
-then adds and speaks the example sentence. Speech comes from Google Cloud Text-to-Speech
+For every rule item the video first shows and speaks the combination, verb and preposition
+as two separate words ("acordarse. de."), then adds and speaks the example sentence. Speech comes from Google Cloud Text-to-Speech
 (voice es-ES-Chirp3-HD-Laomedeia, token from `gcloud auth print-access-token`, project from
 GOOGLE_CLOUD_PROJECT) or, for a voice name without a language prefix, from macOS `say`.
 Generated speech is cached in .tts-cache/, so re-rendering only requests new lines.
@@ -34,6 +34,10 @@ PROJECT = os.environ.get("GOOGLE_CLOUD_PROJECT", "ladron-de-la-mancha")
 # Slightly slower than normal for learners: a factor for Google, words per minute for `say`.
 RATE = os.environ.get("RATE", "0.9" if GOOGLE else "150")
 CACHE = ROOT / ".tts-cache"
+WORD_GAP, COMBO_GAP = 0.3, 0.8  # seconds between verb and preposition, and between combinations
+# Removes the silence the voice adds before and after a word, so the gaps above are exact.
+TRIM = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+        "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
 W, H = 1280, 720
 PREPS = {"a", "al", "de", "del", "en", "con", "por", "para", "sobre", "entre", "hacia", "hasta",
          "desde", "sin", "según", "tras", "contra", "ante", "bajo"}
@@ -69,6 +73,29 @@ def spoken(s):
     s = re.sub(r"[()]", ",", s)
     s = re.sub(r"\s*,[\s,]*", ", ", s)
     return re.sub(r"\s+", " ", s).strip(" ,")
+
+
+def spoken_parts(head):
+    """What to say for a headline, as (text, gap after) pairs.
+
+    A verb + preposition headline is read as separate words ("quedarse." "en."), which sounds
+    clearer than a two-word mini-sentence. Any other headline is read as one line.
+    """
+    combos = re.findall(r"\*\*(.+?)\*\*", head)
+    if not head.startswith("**") or not all(re.fullmatch(r"[a-záéíóúüñ() ]+", c) for c in combos):
+        return [(spoken(head), 0)]
+    parts = []
+    for combo in combos:
+        words = re.sub(r"\((\w+)\)", r"\1", combo).split()  # echar(se) → echarse
+        n = len(words)
+        while n > 0 and words[n - 1] in PREPS:
+            n -= 1
+        for chunk in (" ".join(words[:n]), " ".join(words[n:])):
+            if chunk:
+                parts.append([chunk + ".", WORD_GAP])
+        parts[-1][1] = COMBO_GAP
+    parts[-1][1] = 0
+    return [tuple(p) for p in parts]
 
 
 def inline(s):
@@ -113,7 +140,7 @@ def build_segments(c):
                 exs = "".join(f'<div class="ex{"" if show_ex else " hidden"}">{inline(e)}</div>' for e in examples)
                 return page(f'<div class="head {size}">{headline(head)}</div>'
                             + (f'<div class="meaning">{inline(meaning)}</div>' if meaning else "") + exs, top)
-            segs.append(dict(html=slide(False), say=spoken(head), pause=0.7))
+            segs.append(dict(html=slide(False), say=spoken_parts(head), pause=0.7))
             if examples:
                 segs.append(dict(html=slide(True), say=" ".join(spoken(e) for e in examples), pause=1.4))
     segs.append(dict(html=page('<div class="kicker">Siguiente paso</div><div class="title">Ahora, a practicar.</div>'
@@ -122,12 +149,25 @@ def build_segments(c):
     return segs
 
 
+def max_volume(path):
+    err = subprocess.run(["ffmpeg", "-i", str(path), "-af", "volumedetect", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    return float(re.search(r"max_volume: (-?[\d.]+) dB", err).group(1))
+
+
 def tts(text, out, token):
-    """Write speech for text to out (WAV for Google, AIFF for `say`), reusing cached audio."""
+    """Write speech for text to out (WAV for Google, AIFF for `say`), reusing cached audio.
+
+    Google sometimes returns near-silence for a one-word input such as "de.", and the same
+    request succeeds when repeated, so silent results are retried.
+    """
     key = hashlib.sha1(f"{VOICE}|{RATE}|{text}".encode()).hexdigest()
     cached = CACHE / f"{key}{out.suffix}"
-    if not cached.exists():
-        CACHE.mkdir(exist_ok=True)
+    CACHE.mkdir(exist_ok=True)
+    for _ in range(6):
+        if cached.exists() and max_volume(cached) > -25:
+            shutil.copy(cached, out)
+            return
         if GOOGLE:
             body = {"input": {"text": text}, "voice": {"languageCode": VOICE[:5], "name": VOICE},
                     "audioConfig": {"audioEncoding": "LINEAR16", "speakingRate": float(RATE)}}
@@ -138,7 +178,7 @@ def tts(text, out, token):
                 cached.write_bytes(base64.b64decode(json.load(resp)["audioContent"]))
         else:
             run("say", "-v", VOICE, "-r", RATE, "-o", str(cached), text)
-    shutil.copy(cached, out)
+    raise RuntimeError(f"Speech for {text!r} stays silent after several attempts")
 
 
 def run(*cmd):
@@ -172,11 +212,27 @@ def main(cid):
         (tmp / f"{i:03d}.html").write_text(s["html"])
         run(CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--window-size={W},{H}",
             f"--screenshot={tmp / f'{i:03d}.png'}", (tmp / f"{i:03d}.html").as_uri())
-        tts(s["say"], tmp / f"{i:03d}{ext}", token)
-        s["speech"] = duration(tmp / f"{i:03d}{ext}")
+        # Each part is synthesized on its own and joined with its gap; a single part is used as is.
+        parts = s["say"] if isinstance(s["say"], list) else [(s["say"], 0)]
+        # Subtitle text: "aprender a / enseñar a" rather than the dotted words sent to the voice.
+        s["text"] = "".join(text.rstrip(".") if len(parts) > 1 else text for text, _ in parts[:1]) + "".join(
+            (" / " if prev_gap == COMBO_GAP else " ") + text.rstrip(".")
+            for (_, prev_gap), (text, _) in zip(parts, parts[1:]))
+        inputs, chain = [], ""
+        for j, (text, gap) in enumerate(parts):
+            raw = tmp / f"{i:03d}-{j}{ext}"
+            tts(text, raw, token)
+            inputs += ["-i", str(raw)]
+            trim = TRIM + "," if len(parts) > 1 else ""
+            chain += f"[{j}:a]{trim}aresample=24000,aformat=channel_layouts=mono,apad=pad_dur={gap}[p{j}];"
+        speech = tmp / f"{i:03d}.wav"
+        run("ffmpeg", "-y", *inputs, "-filter_complex",
+            chain + "".join(f"[p{j}]" for j in range(len(parts))) + f"concat=n={len(parts)}:v=0:a=1[a]",
+            "-map", "[a]", str(speech))
+        s["speech"] = duration(speech)
         s["dur"] = lead + s["speech"] + s["pause"]
         run("ffmpeg", "-y", "-loop", "1", "-framerate", "25", "-i", str(tmp / f"{i:03d}.png"),
-            "-i", str(tmp / f"{i:03d}{ext}"),
+            "-i", str(speech),
             "-filter_complex", f"[1:a]adelay={int(lead * 1000)}:all=1,apad[a]", "-map", "0:v", "-map", "[a]",
             "-t", f"{s['dur']:.3f}", "-c:v", "libx264", "-tune", "stillimage", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "96k", "-ar", "44100", "-ac", "1", str(tmp / f"{i:03d}.mp4"))
@@ -194,7 +250,7 @@ def main(cid):
     # Transcript as WebVTT, so the page can offer subtitles.
     t, cues = 0.0, []
     for s in segs:
-        cues.append(f"{vtt_time(t + lead)} --> {vtt_time(t + lead + s['speech'])}\n{s['say']}\n")
+        cues.append(f"{vtt_time(t + lead)} --> {vtt_time(t + lead + s['speech'])}\n{s['text']}\n")
         t += s["dur"]
     (out_dir / f"{cid}.vtt").write_text("WEBVTT\n\n" + "\n".join(cues))
     shutil.copy(tmp / "000.png", out_dir / f"{cid}-poster.png")
