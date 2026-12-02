@@ -1,0 +1,805 @@
+{
+  "id": "verbos-1",
+  "title": "Verbos con preposición I: los esenciales",
+  "description": "Los verbos más frecuentes que exigen una preposición fija (a, de, en, con, por).",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-verbos-preposicionales",
+  "rules": [
+    {
+      "title": "Verbos con a",
+      "intro": "Muchos indican comienzo, dirección o finalidad, y suelen ir seguidos de infinitivo.",
+      "items": [
+        {
+          "rule": "**acostumbrarse a**: habituarse",
+          "examples": [
+            "Ya me he acostumbrado **al** horario español."
+          ]
+        },
+        {
+          "rule": "**aprender a** / **enseñar a**: adquirir o transmitir una habilidad",
+          "examples": [
+            "Mi abuelo me enseñó **a** pescar."
+          ]
+        },
+        {
+          "rule": "**empezar a** / **comenzar a**: iniciar una acción",
+          "examples": [
+            "Empezó **a** llover de repente."
+          ]
+        },
+        {
+          "rule": "**volver a**: repetir una acción",
+          "examples": [
+            "No vuelvas **a** hacerlo."
+          ]
+        },
+        {
+          "rule": "**ir a**: futuro próximo o intención",
+          "examples": [
+            "Voy **a** llamar a mi madre."
+          ]
+        },
+        {
+          "rule": "**ayudar a** / **animar a** / **invitar a**: impulsar a alguien a hacer algo",
+          "examples": [
+            "Me animaron **a** que me presentara."
+          ]
+        },
+        {
+          "rule": "**atreverse a** / **decidirse a**: tener valor o tomar la decisión",
+          "examples": [
+            "No me atrevo **a** decírselo."
+          ]
+        },
+        {
+          "rule": "**negarse a** / **renunciar a**: rechazar o abandonar",
+          "examples": [
+            "Se negó **a** firmar el contrato."
+          ]
+        },
+        {
+          "rule": "**parecerse a**: ser similar",
+          "examples": [
+            "Te pareces mucho **a** tu padre."
+          ]
+        },
+        {
+          "rule": "**oler a** / **saber a**: olor o sabor",
+          "examples": [
+            "La cocina huele **a** pan recién hecho."
+          ]
+        },
+        {
+          "rule": "**asistir a** / **unirse a**: estar presente o formar parte",
+          "examples": [
+            "Asistimos **a** la reunión."
+          ]
+        },
+        {
+          "rule": "**jugar a**: practicar un juego o deporte",
+          "examples": [
+            "Los sábados juego **al** tenis."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con de",
+      "intro": "Muchos expresan sentimientos, recuerdos o el final de una acción.",
+      "items": [
+        {
+          "rule": "**acordarse de** / **olvidarse de**: recordar u olvidar",
+          "examples": [
+            "¿Te acuerdas **de** Marta?"
+          ]
+        },
+        {
+          "rule": "**arrepentirse de**: lamentar algo hecho",
+          "examples": [
+            "Me arrepiento **de** no haber estudiado más."
+          ]
+        },
+        {
+          "rule": "**cansarse de** / **quejarse de**: hartazgo o protesta",
+          "examples": [
+            "Se queja **de** todo."
+          ]
+        },
+        {
+          "rule": "**depender de**: estar condicionado",
+          "examples": [
+            "Depende **del** precio."
+          ]
+        },
+        {
+          "rule": "**enamorarse de**: empezar a amar",
+          "examples": [
+            "Se enamoró **de** su vecina."
+          ]
+        },
+        {
+          "rule": "**tener ganas de**: desear",
+          "examples": [
+            "Tengo ganas **de** verte."
+          ]
+        },
+        {
+          "rule": "**dejar de** / **terminar de**: interrumpir o completar una acción",
+          "examples": [
+            "Dejó **de** fumar hace años."
+          ]
+        },
+        {
+          "rule": "**acabar de**: acción muy reciente",
+          "examples": [
+            "Acabo **de** llegar."
+          ]
+        },
+        {
+          "rule": "**tratar de**: intentar",
+          "examples": [
+            "Trata **de** dormir un poco."
+          ]
+        },
+        {
+          "rule": "**darse cuenta de**: notar, percibir",
+          "examples": [
+            "No me di cuenta **de** la hora."
+          ]
+        },
+        {
+          "rule": "**despedirse de**: decir adiós",
+          "examples": [
+            "Me despedí **de** todos."
+          ]
+        },
+        {
+          "rule": "**disfrutar de** / **alegrarse de**: gozar, sentir alegría",
+          "examples": [
+            "Me alegro **de** verte."
+          ]
+        },
+        {
+          "rule": "**encargarse de**: responsabilizarse",
+          "examples": [
+            "Yo me encargo **de** las bebidas."
+          ]
+        },
+        {
+          "rule": "**presumir de** / **burlarse de** / **huir de**",
+          "examples": [
+            "Presume **de** coche nuevo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con en",
+      "intro": "Indican a menudo el objeto del pensamiento o un cambio de estado.",
+      "items": [
+        {
+          "rule": "**confiar en** / **creer en**: tener fe",
+          "examples": [
+            "Confío **en** ti."
+          ]
+        },
+        {
+          "rule": "**pensar en**: tener en la mente o planear",
+          "examples": [
+            "Estoy pensando **en** mudarme."
+          ]
+        },
+        {
+          "rule": "**fijarse en**: prestar atención",
+          "examples": [
+            "¿Te has fijado **en** su sonrisa?"
+          ]
+        },
+        {
+          "rule": "**participar en** / **entrar en**: tomar parte, acceder",
+          "examples": [
+            "Participé **en** el concurso."
+          ]
+        },
+        {
+          "rule": "**tardar en**: emplear tiempo",
+          "examples": [
+            "Tardé una hora **en** llegar."
+          ]
+        },
+        {
+          "rule": "**insistir en**: repetir una petición",
+          "examples": [
+            "Insiste **en** pagar él."
+          ]
+        },
+        {
+          "rule": "**consistir en**: estar formado por",
+          "examples": [
+            "El plan consiste **en** ahorrar."
+          ]
+        },
+        {
+          "rule": "**quedar en**: acordar algo",
+          "examples": [
+            "Quedamos **en** llamarnos."
+          ]
+        },
+        {
+          "rule": "**convertirse en**: transformarse",
+          "examples": [
+            "Se convirtió **en** un experto."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con con",
+      "intro": "Suelen expresar compañía, encuentro o relación con alguien o algo.",
+      "items": [
+        {
+          "rule": "**casarse con**: contraer matrimonio",
+          "examples": [
+            "Se casó **con** su novio de la universidad."
+          ]
+        },
+        {
+          "rule": "**soñar con**: soñar o desear mucho (no *soñar en*)",
+          "examples": [
+            "Sueño **con** viajar a Japón."
+          ]
+        },
+        {
+          "rule": "**contar con**: confiar en la ayuda de alguien",
+          "examples": [
+            "Cuenta **con** nosotros."
+          ]
+        },
+        {
+          "rule": "**quedar con**: citarse con alguien",
+          "examples": [
+            "He quedado **con** Ana."
+          ]
+        },
+        {
+          "rule": "**encontrarse con** / **tropezar con**: hallar por casualidad",
+          "examples": [
+            "Me encontré **con** Luis en el metro."
+          ]
+        },
+        {
+          "rule": "**conformarse con**: aceptar algo como suficiente",
+          "examples": [
+            "Me conformo **con** poco."
+          ]
+        },
+        {
+          "rule": "**enfadarse con**: enojarse con una persona",
+          "examples": [
+            "Se enfadó **con** su jefe."
+          ]
+        },
+        {
+          "rule": "**comparar con** / **bastar con**",
+          "examples": [
+            "Basta **con** pedirlo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con por",
+      "intro": "Expresan interés, preocupación, elección o causa.",
+      "items": [
+        {
+          "rule": "**preocuparse por** (también **de**): inquietarse",
+          "examples": [
+            "Se preocupa mucho **por** sus hijos."
+          ]
+        },
+        {
+          "rule": "**interesarse por** (también **en**): mostrar interés",
+          "examples": [
+            "Se interesa **por** el arte."
+          ]
+        },
+        {
+          "rule": "**luchar por**: esforzarse para conseguir algo",
+          "examples": [
+            "Lucharon **por** sus derechos."
+          ]
+        },
+        {
+          "rule": "**votar por** (en España también **votar a**): elegir en unas elecciones",
+          "examples": [
+            "Votó **por** el candidato verde."
+          ]
+        },
+        {
+          "rule": "**optar por** / **decidirse por** / **apostar por**: elegir entre opciones",
+          "examples": [
+            "Optamos **por** el tren."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Consejos",
+      "items": [
+        {
+          "rule": "La preposición se mantiene delante de **que**",
+          "examples": [
+            "Me acuerdo **de que** era tu cumpleaños."
+          ]
+        },
+        {
+          "rule": "**a + el = al**, **de + el = del**",
+          "examples": [
+            "Me he acostumbrado **al** clima. Depende **del** tiempo."
+          ]
+        },
+        {
+          "rule": "**decidirse a** + infinitivo, pero **decidirse por** + sustantivo",
+          "examples": [
+            "Me decidí **por** el azul."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verbos-1-001",
+      "sentence": "He quedado ___ Laura a las seis para tomar un café en el centro.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "quedar con alguien: citarse",
+      "verb": "quedar con"
+    },
+    {
+      "id": "verbos-1-002",
+      "sentence": "Durante la reforma de la cocina tropezamos ___ muchos problemas que no esperábamos.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "tropezar con: encontrar un obstáculo",
+      "verb": "tropezar con"
+    },
+    {
+      "id": "verbos-1-003",
+      "sentence": "¿Te has fijado ___ lo nervioso que estaba Pablo durante la reunión de esta mañana?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "fijarse en: prestar atención",
+      "verb": "fijarse en"
+    },
+    {
+      "id": "verbos-1-004",
+      "sentence": "Más de diez mil corredores participarán ___ la maratón de Valencia este domingo.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "participar en: tomar parte",
+      "verb": "participar en"
+    },
+    {
+      "id": "verbos-1-005",
+      "sentence": "Es la primera vez que voto ___ un partido pequeño en unas elecciones generales.",
+      "answers": [
+        "por",
+        "a"
+      ],
+      "explanation": "votar por (en España también votar a)",
+      "verb": "votar por"
+    },
+    {
+      "id": "verbos-1-006",
+      "sentence": "Quedamos ___ vernos el viernes, pero al final nadie confirmó la hora.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "quedar en + infinitivo: acordar algo",
+      "verb": "quedar en"
+    },
+    {
+      "id": "verbos-1-007",
+      "sentence": "Cada día te pareces más ___ tu madre, sobre todo cuando sonríes.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "parecerse a: ser similar",
+      "verb": "parecerse a"
+    },
+    {
+      "id": "verbos-1-008",
+      "sentence": "Me he cansado ___ esperar; si no llega en cinco minutos, me voy a casa.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "cansarse de: hartarse",
+      "verb": "cansarse de"
+    },
+    {
+      "id": "verbos-1-009",
+      "sentence": "¿Me enseñas ___ hacer tortilla de patatas como la que hace tu abuela?",
+      "answers": [
+        "a"
+      ],
+      "explanation": "enseñar a + infinitivo",
+      "verb": "enseñar a"
+    },
+    {
+      "id": "verbos-1-010",
+      "sentence": "Acabamos ___ llegar del aeropuerto y todavía no hemos deshecho las maletas.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "acabar de + infinitivo: acción muy reciente",
+      "verb": "acabar de"
+    },
+    {
+      "id": "verbos-1-011",
+      "sentence": "Trata ___ llegar puntual a la entrevista, porque causa muy buena impresión.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "tratar de + infinitivo: intentar",
+      "verb": "tratar de"
+    },
+    {
+      "id": "verbos-1-012",
+      "sentence": "No me había dado cuenta ___ que llevaba el jersey del revés hasta llegar a la oficina.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "darse cuenta de (que): la preposición se mantiene",
+      "verb": "darse cuenta de"
+    },
+    {
+      "id": "verbos-1-013",
+      "sentence": "No te conformes ___ el primer presupuesto; pide al menos tres antes de decidir.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "conformarse con: aceptar como suficiente",
+      "verb": "conformarse con"
+    },
+    {
+      "id": "verbos-1-014",
+      "sentence": "El autobús tardó casi una hora ___ llegar por culpa del tráfico del centro.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "tardar en + infinitivo: emplear tiempo",
+      "verb": "tardar en"
+    },
+    {
+      "id": "verbos-1-015",
+      "sentence": "Todavía no me he acostumbrado ___ clima de Londres, aquí llueve muchísimo.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "acostumbrarse a; a + el = al",
+      "verb": "acostumbrarse a"
+    },
+    {
+      "id": "verbos-1-016",
+      "sentence": "Mis vecinos se quejan ___ que los niños hacen demasiado ruido en el patio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "quejarse de (que): la preposición se mantiene",
+      "verb": "quejarse de"
+    },
+    {
+      "id": "verbos-1-017",
+      "sentence": "Que vayamos a la playa mañana depende ___ tiempo que haga por la mañana.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "depender de; de + el = del",
+      "verb": "depender de"
+    },
+    {
+      "id": "verbos-1-018",
+      "sentence": "No me arrepiento ___ haber dejado aquel trabajo, aunque ganaba mucho más dinero.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "arrepentirse de: lamentar algo hecho",
+      "verb": "arrepentirse de"
+    },
+    {
+      "id": "verbos-1-019",
+      "sentence": "Mi hermano se enamoró ___ una chica italiana durante su Erasmus en Bolonia.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "enamorarse de alguien",
+      "verb": "enamorarse de"
+    },
+    {
+      "id": "verbos-1-020",
+      "sentence": "En pocos años, este pequeño pueblo de pescadores se ha convertido ___ un destino turístico.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "convertirse en: transformarse",
+      "verb": "convertirse en"
+    },
+    {
+      "id": "verbos-1-021",
+      "sentence": "¿Podrías ayudarme ___ subir estas cajas al tercer piso? El ascensor no funciona.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "ayudar a + infinitivo",
+      "verb": "ayudar a"
+    },
+    {
+      "id": "verbos-1-022",
+      "sentence": "El trabajo consiste ___ atender a los clientes y resolver sus reclamaciones por teléfono.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "consistir en: estar formado por",
+      "verb": "consistir en"
+    },
+    {
+      "id": "verbos-1-023",
+      "sentence": "Tranquila, yo me encargo ___ reservar mesa en el restaurante para el sábado.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "encargarse de: responsabilizarse",
+      "verb": "encargarse de"
+    },
+    {
+      "id": "verbos-1-024",
+      "sentence": "Si algún día me caso, me casaré ___ alguien que sepa cocinar mejor que yo.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "casarse con alguien",
+      "verb": "casarse con"
+    },
+    {
+      "id": "verbos-1-025",
+      "sentence": "El testigo se negó ___ declarar sin la presencia de su abogado.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "negarse a: rechazar hacer algo",
+      "verb": "negarse a"
+    },
+    {
+      "id": "verbos-1-026",
+      "sentence": "Puedes contar ___ nosotros para la mudanza del sábado; llevaremos la furgoneta.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "contar con: confiar en la ayuda de alguien",
+      "verb": "contar con"
+    },
+    {
+      "id": "verbos-1-027",
+      "sentence": "No te olvides ___ comprar pan cuando vuelvas del trabajo, que no queda nada.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "olvidarse de: no recordar",
+      "verb": "olvidarse de"
+    },
+    {
+      "id": "verbos-1-028",
+      "sentence": "¿Te acuerdas ___ nombre de aquel restaurante italiano donde cenamos el verano pasado?",
+      "answers": [
+        "del"
+      ],
+      "explanation": "acordarse de; de + el = del",
+      "verb": "acordarse de"
+    },
+    {
+      "id": "verbos-1-029",
+      "sentence": "Nos despedimos ___ nuestros amigos en la estación y prometimos volver el próximo verano.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "despedirse de alguien: decir adiós",
+      "verb": "despedirse de"
+    },
+    {
+      "id": "verbos-1-030",
+      "sentence": "Desde muy joven, mi tía luchó ___ los derechos de las mujeres en su pueblo.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "luchar por: esforzarse para conseguir algo",
+      "verb": "luchar por"
+    },
+    {
+      "id": "verbos-1-031",
+      "sentence": "Estoy pensando ___ cambiar de trabajo, pero me da miedo empezar de cero.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "pensar en: planear, tener en mente",
+      "verb": "pensar en"
+    },
+    {
+      "id": "verbos-1-032",
+      "sentence": "Empezó ___ llover justo cuando salíamos del cine, y ninguno llevaba paraguas.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "empezar a + infinitivo: inicio de acción",
+      "verb": "empezar a"
+    },
+    {
+      "id": "verbos-1-033",
+      "sentence": "Esta casa huele ___ humedad; deberíamos abrir las ventanas más a menudo.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "oler a: tener olor de",
+      "verb": "oler a"
+    },
+    {
+      "id": "verbos-1-034",
+      "sentence": "Mi madre siempre insiste ___ que me lleve el paraguas, aunque haga sol.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "insistir en (que): la preposición se mantiene ante que",
+      "verb": "insistir en"
+    },
+    {
+      "id": "verbos-1-035",
+      "sentence": "Lucía se interesa mucho ___ la política local y va a todas las asambleas del barrio.",
+      "answers": [
+        "por",
+        "en"
+      ],
+      "explanation": "interesarse por (o en): mostrar interés",
+      "verb": "interesarse por"
+    },
+    {
+      "id": "verbos-1-036",
+      "sentence": "Mi abuela aprendió ___ usar el móvil a los ochenta años y ahora nos manda audios.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "aprender a + infinitivo",
+      "verb": "aprender a"
+    },
+    {
+      "id": "verbos-1-037",
+      "sentence": "Confía ___ mí: si seguimos este camino, llegaremos al pueblo antes de que anochezca.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "confiar en: tener confianza",
+      "verb": "confiar en"
+    },
+    {
+      "id": "verbos-1-038",
+      "sentence": "Últimamente sueño ___ dejarlo todo y abrir un pequeño hotel en la costa.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "soñar con: desear mucho",
+      "verb": "soñar con"
+    },
+    {
+      "id": "verbos-1-039",
+      "sentence": "¿Te atreverías ___ saltar en paracaídas si te lo regalaran por tu cumpleaños?",
+      "answers": [
+        "a"
+      ],
+      "explanation": "atreverse a: tener valor para",
+      "verb": "atreverse a"
+    },
+    {
+      "id": "verbos-1-040",
+      "sentence": "El ayuntamiento ha apostado ___ el transporte público para reducir la contaminación.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "apostar por: elegir y apoyar una opción",
+      "verb": "apostar por"
+    },
+    {
+      "id": "verbos-1-041",
+      "sentence": "Los domingos por la mañana jugamos ___ pádel con unos vecinos del barrio.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "jugar a; a + el = al",
+      "verb": "jugar a"
+    },
+    {
+      "id": "verbos-1-042",
+      "sentence": "Si vuelves ___ dejar la puerta abierta, el gato se escapará otra vez.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "volver a + infinitivo: repetir una acción",
+      "verb": "volver a"
+    },
+    {
+      "id": "verbos-1-043",
+      "sentence": "Mi padre dejó ___ fumar cuando nació mi hermana pequeña, hace ya quince años.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "dejar de + infinitivo: interrumpir una acción",
+      "verb": "dejar de"
+    },
+    {
+      "id": "verbos-1-044",
+      "sentence": "Ante tantas opciones, la empresa optó ___ contratar a una consultora externa.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "optar por: elegir",
+      "verb": "optar por"
+    },
+    {
+      "id": "verbos-1-045",
+      "sentence": "Muchos jóvenes se preocupan ___ el precio de la vivienda en las grandes ciudades.",
+      "answers": [
+        "por",
+        "de"
+      ],
+      "explanation": "preocuparse por (o de): inquietarse por algo",
+      "verb": "preocuparse por"
+    },
+    {
+      "id": "verbos-1-046",
+      "sentence": "Ayer me encontré ___ tu antiguo profesor de inglés en la cola del supermercado.",
+      "answers": [
+        "con",
+        "a"
+      ],
+      "explanation": "encontrarse con: hallar por casualidad (también encontrarse a)",
+      "verb": "encontrarse con"
+    },
+    {
+      "id": "verbos-1-047",
+      "sentence": "No te enfades ___ ella; estoy seguro de que no lo hizo a propósito.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "enfadarse con una persona",
+      "verb": "enfadarse con"
+    },
+    {
+      "id": "verbos-1-048",
+      "sentence": "Tengo muchísimas ganas ___ que lleguen las vacaciones para desconectar del trabajo.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "tener ganas de (que): desear",
+      "verb": "tener ganas de"
+    },
+    {
+      "id": "verbos-1-049",
+      "sentence": "Al final nos decidimos ___ el piso más pequeño porque tenía una terraza enorme.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "decidirse por + sustantivo: elegir",
+      "verb": "decidirse por"
+    },
+    {
+      "id": "verbos-1-050",
+      "sentence": "Mis amigos me animaron ___ que me presentara al casting, y al final me cogieron.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "animar a (que): la preposición se mantiene ante que",
+      "verb": "animar a"
+    }
+  ]
+}

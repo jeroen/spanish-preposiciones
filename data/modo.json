@@ -1,0 +1,553 @@
+{
+  "id": "modo",
+  "title": "Preposiciones de modo",
+  "description": "Preposiciones y locuciones que expresan cómo, con qué medio o en qué condiciones se hace algo.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-las-preposiciones-de-modo",
+  "rules": [
+    {
+      "title": "a: modo y medios sin motor",
+      "intro": "Con **a** se expresa cómo se hace algo, sobre todo en expresiones fijas.",
+      "items": [
+        {
+          "rule": "**a** + medio sin motor o herramienta: a pie, a caballo, a mano, a lápiz, a máquina",
+          "examples": [
+            "Vamos al colegio **a** pie.",
+            "Esta carta está escrita **a** mano."
+          ]
+        },
+        {
+          "rule": "**a** en expresiones de modo: a ciegas, a escondidas, a propósito, poco a poco, a gusto, a la fuerza, a toda prisa",
+          "examples": [
+            "No lo hice **a** propósito.",
+            "Salieron **a** toda prisa."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "con / sin: instrumento, manera y emoción",
+      "items": [
+        {
+          "rule": "**con**: instrumento, manera o emoción con que se hace algo",
+          "examples": [
+            "Corta el pan **con** este cuchillo.",
+            "Conduce **con** cuidado."
+          ]
+        },
+        {
+          "rule": "**sin**: ausencia de algo; puede ir con sustantivo o infinitivo",
+          "examples": [
+            "Un café **sin** azúcar, por favor.",
+            "Lo aceptó **sin** dudar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "en: transporte con motor y expresiones fijas",
+      "items": [
+        {
+          "rule": "**en** + medio de transporte con motor: en coche, en tren, en avión, en bici",
+          "examples": [
+            "Voy a trabajar **en** tren."
+          ]
+        },
+        {
+          "rule": "**en** en expresiones de modo: en serio, en seguida, en voz alta / baja, en broma",
+          "examples": [
+            "¿Lo dices **en** serio?",
+            "Habla **en** voz baja."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "de: posturas y expresiones fijas",
+      "items": [
+        {
+          "rule": "**de** + postura del cuerpo: de pie, de rodillas, de puntillas",
+          "examples": [
+            "Estuvimos **de** pie todo el concierto."
+          ]
+        },
+        {
+          "rule": "**de** en expresiones de modo: de memoria, de buena / mala gana, de golpe",
+          "examples": [
+            "Se sabe el poema **de** memoria.",
+            "La puerta se cerró **de** golpe."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "por, mediante, según",
+      "items": [
+        {
+          "rule": "**por** + medio de comunicación: por teléfono, por correo, por escrito",
+          "examples": [
+            "Te lo mando **por** correo electrónico."
+          ]
+        },
+        {
+          "rule": "**mediante**: medio o procedimiento (registro formal)",
+          "examples": [
+            "Los datos se obtuvieron **mediante** una encuesta."
+          ]
+        },
+        {
+          "rule": "**según**: conformidad con una opinión, fuente o criterio",
+          "examples": [
+            "**Según** el médico, no es nada grave."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Locuciones preposicionales de modo",
+      "intro": "Funcionan como una sola preposición.",
+      "items": [
+        {
+          "rule": "**a pesar de**: concesión, obstáculo que no impide la acción",
+          "examples": [
+            "**A pesar de** la lluvia, salimos a pasear."
+          ]
+        },
+        {
+          "rule": "**gracias a**: causa positiva",
+          "examples": [
+            "**Gracias a** tu ayuda, terminé a tiempo."
+          ]
+        },
+        {
+          "rule": "**por medio de / a través de**: medio o intermediario",
+          "examples": [
+            "Lo conocí **a través de** un amigo."
+          ]
+        },
+        {
+          "rule": "**a base de**: elemento principal o repetición de algo",
+          "examples": [
+            "Aprobó **a base de** mucho esfuerzo."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "modo-001",
+      "sentence": "Ayer tuvimos que ir a Sevilla ___ tren porque había huelga de autobuses.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en + transporte con motor"
+    },
+    {
+      "id": "modo-002",
+      "sentence": "Mi abuela todavía escribe las cartas ___ mano porque no se fía de los ordenadores.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a mano: modo, sin máquina"
+    },
+    {
+      "id": "modo-003",
+      "sentence": "El cirujano trabajó ___ muchísimo cuidado durante las seis horas que duró la operación.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con + manera: con cuidado"
+    },
+    {
+      "id": "modo-004",
+      "sentence": "___ los últimos datos del INE, el paro bajó un dos por ciento el año pasado.",
+      "answers": [
+        "según",
+        "de acuerdo con"
+      ],
+      "explanation": "según: fuente de la información"
+    },
+    {
+      "id": "modo-005",
+      "sentence": "Entré ___ puntillas en la habitación para no despertar al bebé.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de puntillas: postura del cuerpo"
+    },
+    {
+      "id": "modo-006",
+      "sentence": "Cuando era pequeño, entraba ___ escondidas en la cocina para comerme las galletas.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a escondidas: expresión fija de modo"
+    },
+    {
+      "id": "modo-007",
+      "sentence": "Desde que mi amiga se mudó a Chile, hablamos ___ teléfono casi todos los días.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por + medio de comunicación"
+    },
+    {
+      "id": "modo-008",
+      "sentence": "___ la lluvia, miles de personas acudieron al concierto al aire libre.",
+      "answers": [
+        "a pesar de",
+        "pese a"
+      ],
+      "explanation": "a pesar de: concesión"
+    },
+    {
+      "id": "modo-009",
+      "sentence": "¿Lo dices ___ serio o me estás tomando el pelo?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en serio: expresión fija de modo"
+    },
+    {
+      "id": "modo-010",
+      "sentence": "Salió de casa ___ paraguas y, claro, llegó a la oficina empapado.",
+      "answers": [
+        "sin"
+      ],
+      "explanation": "sin: ausencia de algo"
+    },
+    {
+      "id": "modo-011",
+      "sentence": "Mi hija ya se sabe ___ memoria todas las canciones de la película.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de memoria: expresión fija"
+    },
+    {
+      "id": "modo-012",
+      "sentence": "___ ti, ahora tengo trabajo; nunca podré agradecértelo lo suficiente.",
+      "answers": [
+        "gracias a"
+      ],
+      "explanation": "gracias a: causa positiva"
+    },
+    {
+      "id": "modo-013",
+      "sentence": "Como el ascensor no funcionaba, tuvimos que subir ___ pie hasta el sexto piso.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a pie: desplazamiento sin vehículo"
+    },
+    {
+      "id": "modo-014",
+      "sentence": "Los investigadores recogieron los datos ___ una encuesta anónima a más de mil estudiantes.",
+      "answers": [
+        "mediante",
+        "por medio de",
+        "a través de",
+        "con"
+      ],
+      "explanation": "mediante: medio o procedimiento"
+    },
+    {
+      "id": "modo-015",
+      "sentence": "Ojalá mi jefe me explicara las cosas ___ más paciencia; siempre lo hace todo corriendo.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con + manera: con paciencia"
+    },
+    {
+      "id": "modo-016",
+      "sentence": "Lee el texto ___ voz alta para que todos tus compañeros puedan oírte.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en voz alta: expresión fija"
+    },
+    {
+      "id": "modo-017",
+      "sentence": "No lo hice ___ propósito, se me cayó el vaso sin querer.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a propósito: intencionadamente"
+    },
+    {
+      "id": "modo-018",
+      "sentence": "Se puso ___ rodillas en medio del restaurante para pedirle matrimonio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de rodillas: postura del cuerpo"
+    },
+    {
+      "id": "modo-019",
+      "sentence": "El banco exige que todas las reclamaciones se presenten ___ escrito.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por escrito: medio de comunicación"
+    },
+    {
+      "id": "modo-020",
+      "sentence": "No te enfades, hombre, que te lo dije ___ broma.",
+      "answers": [
+        "en",
+        "de"
+      ],
+      "explanation": "en broma / de broma: sin seriedad"
+    },
+    {
+      "id": "modo-021",
+      "sentence": "Abrí el paquete ___ un cuchillo porque no encontraba las tijeras.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con + instrumento"
+    },
+    {
+      "id": "modo-022",
+      "sentence": "Se fue la luz en todo el edificio y tuvimos que bajar las escaleras ___ ciegas.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a ciegas: sin ver"
+    },
+    {
+      "id": "modo-023",
+      "sentence": "Te aconsejo que vayas al trabajo ___ bici: es más rápido que el autobús y no contaminas.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en + medio de transporte"
+    },
+    {
+      "id": "modo-024",
+      "sentence": "Hizo los deberes ___ mala gana, protestando y resoplando todo el rato.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de mala gana: sin querer hacerlo"
+    },
+    {
+      "id": "modo-025",
+      "sentence": "Aprendí alemán poco ___ poco, a lo largo de los tres años que viví en Berlín.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "poco a poco: progresivamente"
+    },
+    {
+      "id": "modo-026",
+      "sentence": "Conocí a mi mujer ___ un amigo común que nos presentó en una fiesta.",
+      "answers": [
+        "a través de",
+        "por medio de",
+        "gracias a"
+      ],
+      "explanation": "a través de: intermediario"
+    },
+    {
+      "id": "modo-027",
+      "sentence": "Cuando le ofrecieron el puesto, aceptó ___ dudar ni un segundo.",
+      "answers": [
+        "sin"
+      ],
+      "explanation": "sin + infinitivo: ausencia"
+    },
+    {
+      "id": "modo-028",
+      "sentence": "Este verano recorrimos los Pirineos ___ caballo, parando en pequeños pueblos.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a caballo: medio sin motor"
+    },
+    {
+      "id": "modo-029",
+      "sentence": "Es necesario que nos mande el contrato firmado ___ correo electrónico antes del viernes.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por + medio de comunicación"
+    },
+    {
+      "id": "modo-030",
+      "sentence": "Con la corriente, la puerta se cerró ___ golpe y nos dio un susto tremendo.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de golpe: bruscamente"
+    },
+    {
+      "id": "modo-031",
+      "sentence": "Como se negaba a salir del bar, los porteros lo sacaron ___ la fuerza.",
+      "answers": [
+        "a",
+        "por"
+      ],
+      "explanation": "a la fuerza: obligando, con violencia"
+    },
+    {
+      "id": "modo-032",
+      "sentence": "Vuelvo ___ seguida; solo voy a comprar el pan a la panadería de la esquina.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en seguida: inmediatamente"
+    },
+    {
+      "id": "modo-033",
+      "sentence": "___ parece, el vuelo saldrá con dos horas de retraso por culpa de la niebla.",
+      "answers": [
+        "según"
+      ],
+      "explanation": "según parece: según la información disponible"
+    },
+    {
+      "id": "modo-034",
+      "sentence": "___ haber estudiado muchísimo, suspendió otra vez el examen teórico de conducir.",
+      "answers": [
+        "a pesar de",
+        "pese a"
+      ],
+      "explanation": "a pesar de + infinitivo: concesión"
+    },
+    {
+      "id": "modo-035",
+      "sentence": "Antes de que hubiera ordenadores, mi madre pasaba los informes ___ máquina en la oficina.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a máquina: instrumento en expresión fija"
+    },
+    {
+      "id": "modo-036",
+      "sentence": "Se despidió de nosotros en el aeropuerto ___ lágrimas en los ojos.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con: manera, emoción"
+    },
+    {
+      "id": "modo-037",
+      "sentence": "Si fueras ___ coche en lugar de en autobús, llegarías mucho antes a la universidad.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en + transporte con motor"
+    },
+    {
+      "id": "modo-038",
+      "sentence": "Póngame un café ___ azúcar, por favor; estoy intentando dejar el dulce.",
+      "answers": [
+        "sin"
+      ],
+      "explanation": "sin: ausencia de algo"
+    },
+    {
+      "id": "modo-039",
+      "sentence": "No había sillas para nadie, así que estuvimos ___ pie durante todo el concierto.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de pie: postura del cuerpo"
+    },
+    {
+      "id": "modo-040",
+      "sentence": "Cuando sonó la alarma de incendios, todos salimos ___ toda prisa del edificio.",
+      "answers": [
+        "a",
+        "con"
+      ],
+      "explanation": "a toda prisa: muy rápido"
+    },
+    {
+      "id": "modo-041",
+      "sentence": "Mi hermano vive en Australia, así que hablamos ___ videollamada cada domingo.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por + medio de comunicación"
+    },
+    {
+      "id": "modo-042",
+      "sentence": "Hablad ___ voz baja, por favor; el bebé acaba de dormirse.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en voz baja: expresión fija"
+    },
+    {
+      "id": "modo-043",
+      "sentence": "Los montañeros sobrevivieron tres días ___ nieve derretida y unas pocas galletas.",
+      "answers": [
+        "a base de",
+        "con"
+      ],
+      "explanation": "a base de: elemento principal"
+    },
+    {
+      "id": "modo-044",
+      "sentence": "Cuando le dieron la noticia del premio, se quedó ___ habla.",
+      "answers": [
+        "sin"
+      ],
+      "explanation": "sin habla: ausencia"
+    },
+    {
+      "id": "modo-045",
+      "sentence": "Desde que nos mudamos a este barrio tan tranquilo, me siento muy ___ gusto.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a gusto: cómodo"
+    },
+    {
+      "id": "modo-046",
+      "sentence": "El paciente se recuperó muy rápido ___ que lo operaron a tiempo.",
+      "answers": [
+        "gracias a"
+      ],
+      "explanation": "gracias a (que): causa positiva"
+    },
+    {
+      "id": "modo-047",
+      "sentence": "Siempre conduce ___ demasiada prisa y algún día va a tener un accidente.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con + manera: con prisa"
+    },
+    {
+      "id": "modo-048",
+      "sentence": "Solo se puede entrar en el edificio ___ una tarjeta electrónica que entrega el portero.",
+      "answers": [
+        "mediante",
+        "con",
+        "por medio de"
+      ],
+      "explanation": "mediante: medio o procedimiento"
+    },
+    {
+      "id": "modo-049",
+      "sentence": "Haz primero el dibujo ___ lápiz, así podrás borrar los errores antes de pintarlo.",
+      "answers": [
+        "a",
+        "con"
+      ],
+      "explanation": "a lápiz: instrumento en expresión fija"
+    },
+    {
+      "id": "modo-050",
+      "sentence": "Aunque estaba agotado, me ayudó con la mudanza ___ buena gana y sin quejarse.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de buena gana: con gusto"
+    }
+  ]
+}

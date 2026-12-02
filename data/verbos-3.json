@@ -1,0 +1,982 @@
+{
+  "id": "verbos-3",
+  "title": "Verbos con preposición III: cambio de significado",
+  "description": "Verbos cuyo significado cambia según la preposición que los acompaña.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-verbos-preposicionales",
+  "rules": [
+    {
+      "title": "alegrarse",
+      "items": [
+        {
+          "rule": "**alegrarse de** + algo / infinitivo: sentir alegría por un hecho",
+          "examples": [
+            "Me alegro **de** verte."
+          ]
+        },
+        {
+          "rule": "**alegrarse por** + alguien: sentir alegría por otra persona",
+          "examples": [
+            "Me alegro mucho **por** ti."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ayudar",
+      "items": [
+        {
+          "rule": "**ayudar a** + infinitivo: colaborar en una acción",
+          "examples": [
+            "Me ayudó **a** pintar la casa."
+          ]
+        },
+        {
+          "rule": "**ayudar con** + sustantivo: colaborar en una tarea",
+          "examples": [
+            "¿Me ayudas **con** los deberes?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "quedar / quedarse",
+      "items": [
+        {
+          "rule": "**quedar con** alguien: citarse",
+          "examples": [
+            "He quedado **con** Ana a las ocho."
+          ]
+        },
+        {
+          "rule": "**quedar en** + infinitivo: acordar",
+          "examples": [
+            "Quedamos **en** llamarnos mañana."
+          ]
+        },
+        {
+          "rule": "**quedarse con** algo: conservarlo, apropiarse",
+          "examples": [
+            "Me quedo **con** la camisa azul."
+          ]
+        },
+        {
+          "rule": "**quedarse en** un lugar: permanecer",
+          "examples": [
+            "Hoy me quedo **en** casa."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "salir",
+      "items": [
+        {
+          "rule": "**salir con** alguien: tener una relación",
+          "examples": [
+            "Sale **con** un chico de Bilbao."
+          ]
+        },
+        {
+          "rule": "**salir de** un lugar: abandonarlo",
+          "examples": [
+            "Salió **de** la oficina a las seis."
+          ]
+        },
+        {
+          "rule": "**salir a** alguien: parecerse a un familiar",
+          "examples": [
+            "Ha salido **a** su madre."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "venir",
+      "items": [
+        {
+          "rule": "**venir a** + lugar / infinitivo: destino o finalidad",
+          "examples": [
+            "Viene **a** Madrid **a** vernos."
+          ]
+        },
+        {
+          "rule": "**venir de** + lugar / infinitivo: procedencia o actividad terminada",
+          "examples": [
+            "Vengo **de** nadar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "jugar",
+      "items": [
+        {
+          "rule": "**jugar a** + juego o deporte",
+          "examples": [
+            "Juega **al** tenis los lunes."
+          ]
+        },
+        {
+          "rule": "**jugar con** + objeto o persona",
+          "examples": [
+            "El gato juega **con** una pelota."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "hablar / escribir",
+      "items": [
+        {
+          "rule": "**hablar con** alguien: interlocutor",
+          "examples": [
+            "Habla **con** tu jefe."
+          ]
+        },
+        {
+          "rule": "**hablar de / sobre** algo: tema",
+          "examples": [
+            "Hablamos **de** política."
+          ]
+        },
+        {
+          "rule": "**escribir a** alguien: destinatario",
+          "examples": [
+            "Escribo **a** mi abuela."
+          ]
+        },
+        {
+          "rule": "**escribir sobre** algo: tema",
+          "examples": [
+            "Escribe **sobre** cine."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "quejarse",
+      "items": [
+        {
+          "rule": "**quejarse a** alguien: ante quien se protesta",
+          "examples": [
+            "Se quejó **al** director."
+          ]
+        },
+        {
+          "rule": "**quejarse de** algo: motivo de la queja",
+          "examples": [
+            "Se queja **del** ruido."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "reírse",
+      "items": [
+        {
+          "rule": "**reírse con** alguien / algo: divertirse gracias a él",
+          "examples": [
+            "Me río mucho **con** sus chistes."
+          ]
+        },
+        {
+          "rule": "**reírse de** alguien: burlarse",
+          "examples": [
+            "No te rías **de** él."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "enfadarse",
+      "items": [
+        {
+          "rule": "**enfadarse con** alguien: persona",
+          "examples": [
+            "Se enfadó **con** su hermano."
+          ]
+        },
+        {
+          "rule": "**enfadarse por** algo: motivo",
+          "examples": [
+            "Se enfadó **por** una tontería."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "pensar",
+      "items": [
+        {
+          "rule": "**pensar en** algo / alguien: tenerlo en la mente",
+          "examples": [
+            "Pienso mucho **en** ti."
+          ]
+        },
+        {
+          "rule": "**pensar de** algo / alguien: opinión",
+          "examples": [
+            "¿Qué piensas **de** él?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tratar / tratarse",
+      "items": [
+        {
+          "rule": "**tratar de** + infinitivo: intentar",
+          "examples": [
+            "Trato **de** dormir."
+          ]
+        },
+        {
+          "rule": "**tratarse de**: ser cuestión de (impersonal)",
+          "examples": [
+            "Se trata **de** un error."
+          ]
+        },
+        {
+          "rule": "**tratar con** alguien: relacionarse",
+          "examples": [
+            "Trato **con** clientes."
+          ]
+        },
+        {
+          "rule": "**tratar a** alguien bien / mal: comportarse con él",
+          "examples": [
+            "Trata muy bien **a** sus empleados."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "acabar",
+      "items": [
+        {
+          "rule": "**acabar de** + infinitivo: pasado reciente",
+          "examples": [
+            "Acabo **de** llegar."
+          ]
+        },
+        {
+          "rule": "**acabar con** algo / alguien: eliminar, terminar con",
+          "examples": [
+            "Hay que acabar **con** la pobreza."
+          ]
+        },
+        {
+          "rule": "**acabar por** + infinitivo: finalmente",
+          "examples": [
+            "Acabó **por** aceptar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "dar",
+      "items": [
+        {
+          "rule": "**dar con** algo / alguien: encontrar",
+          "examples": [
+            "Por fin di **con** la solución."
+          ]
+        },
+        {
+          "rule": "**dar a** un lugar: estar orientado hacia",
+          "examples": [
+            "La ventana da **a** la calle."
+          ]
+        },
+        {
+          "rule": "**darle a alguien por** algo: manía o afición repentina",
+          "examples": [
+            "Le ha dado **por** el yoga."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "contar",
+      "items": [
+        {
+          "rule": "**contar con** alguien / algo: confiar en, disponer de",
+          "examples": [
+            "Cuenta **con** nosotros."
+          ]
+        },
+        {
+          "rule": "**contar** algo **a** alguien: narrar, explicar",
+          "examples": [
+            "Se lo conté **a** mi madre."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "dejar",
+      "items": [
+        {
+          "rule": "**dejar de** + infinitivo: interrumpir una acción",
+          "examples": [
+            "Dejó **de** fumar."
+          ]
+        },
+        {
+          "rule": "**dejar en paz** a alguien: no molestar",
+          "examples": [
+            "Déjame **en** paz."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "echar",
+      "items": [
+        {
+          "rule": "**echar de menos**: sentir nostalgia",
+          "examples": [
+            "Echo **de** menos a mi familia."
+          ]
+        },
+        {
+          "rule": "**echar(se) a** + infinitivo: empezar de repente",
+          "examples": [
+            "Se echó **a** reír."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ponerse",
+      "items": [
+        {
+          "rule": "**ponerse a** + infinitivo: empezar",
+          "examples": [
+            "Se puso **a** llover."
+          ]
+        },
+        {
+          "rule": "**ponerse de acuerdo**: llegar a un acuerdo",
+          "examples": [
+            "Nos pusimos **de** acuerdo."
+          ]
+        },
+        {
+          "rule": "**ponerse en contacto con**: contactar",
+          "examples": [
+            "Póngase **en** contacto con nosotros."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "romper",
+      "items": [
+        {
+          "rule": "**romper con** alguien / algo: terminar una relación",
+          "examples": [
+            "Rompió **con** su novio."
+          ]
+        },
+        {
+          "rule": "**romper a** + infinitivo: empezar de golpe",
+          "examples": [
+            "Rompió **a** llorar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "meterse",
+      "items": [
+        {
+          "rule": "**meterse en** algo: entrometerse, implicarse",
+          "examples": [
+            "No te metas **en** mis asuntos."
+          ]
+        },
+        {
+          "rule": "**meterse con** alguien: provocar, burlarse",
+          "examples": [
+            "Se meten **con** el nuevo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "estar",
+      "items": [
+        {
+          "rule": "**estar de** + profesión: función temporal",
+          "examples": [
+            "Está **de** camarero este verano."
+          ]
+        },
+        {
+          "rule": "**estar para** algo: estar de humor para",
+          "examples": [
+            "No estoy **para** bromas."
+          ]
+        },
+        {
+          "rule": "**estar por** + infinitivo: tener ganas, estar casi decidido",
+          "examples": [
+            "Estoy **por** llamarla."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "cambiar",
+      "items": [
+        {
+          "rule": "**cambiar de** algo: sustituir por otro del mismo tipo",
+          "examples": [
+            "Cambió **de** opinión."
+          ]
+        },
+        {
+          "rule": "**cambiar** algo **por** otra cosa: intercambiar",
+          "examples": [
+            "Lo cambié **por** otro."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "creer",
+      "items": [
+        {
+          "rule": "**creer en** algo / alguien: tener fe, confiar",
+          "examples": [
+            "Creo **en** ti."
+          ]
+        },
+        {
+          "rule": "**creer a** alguien: aceptar que dice la verdad",
+          "examples": [
+            "No le creo **a** él."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "equivocarse",
+      "items": [
+        {
+          "rule": "**equivocarse de** algo: elegir lo incorrecto",
+          "examples": [
+            "Me equivoqué **de** tren."
+          ]
+        },
+        {
+          "rule": "**equivocarse en** algo: cometer un error en",
+          "examples": [
+            "Se equivocó **en** la suma."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "despedir / despedirse",
+      "items": [
+        {
+          "rule": "**despedir a** alguien: echarlo del trabajo",
+          "examples": [
+            "Despidieron **a** diez empleados."
+          ]
+        },
+        {
+          "rule": "**despedirse de** alguien: decir adiós",
+          "examples": [
+            "Se despidió **de** todos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "preocupar / preocuparse",
+      "items": [
+        {
+          "rule": "**preocupar a** alguien: causarle inquietud",
+          "examples": [
+            "Eso preocupa **a** mi madre."
+          ]
+        },
+        {
+          "rule": "**preocuparse por** algo / alguien: inquietarse",
+          "examples": [
+            "Me preocupo **por** ti."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "entender",
+      "items": [
+        {
+          "rule": "**entender de** algo: saber de un tema",
+          "examples": [
+            "Entiende mucho **de** vinos."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verbos-3-001",
+      "sentence": "Todo el mundo dice que Carmen ha salido ___ su padre: es igual de terca que él.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "salir a alguien = parecerse a un familiar",
+      "verb": "salir a"
+    },
+    {
+      "id": "verbos-3-002",
+      "sentence": "Es posible que se haya equivocado ___ número, porque aquí no vive nadie que se llame Ramón.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "equivocarse de = elegir algo incorrecto",
+      "verb": "equivocarse de"
+    },
+    {
+      "id": "verbos-3-003",
+      "sentence": "Me alegro muchísimo ___ verte después de tanto tiempo; estás estupenda.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "alegrarse de + infinitivo",
+      "verb": "alegrarse de"
+    },
+    {
+      "id": "verbos-3-004",
+      "sentence": "En mi nuevo trabajo trato ___ clientes de todo el mundo, así que hablo inglés a diario.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "tratar con alguien = relacionarse",
+      "verb": "tratar con"
+    },
+    {
+      "id": "verbos-3-005",
+      "sentence": "Después de buscar toda la tarde, por fin di ___ las llaves debajo del sofá.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "dar con = encontrar",
+      "verb": "dar con"
+    },
+    {
+      "id": "verbos-3-006",
+      "sentence": "Los sábados por la mañana mi hermano juega ___ baloncesto con los amigos del barrio.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "jugar a + deporte (a + el = al)",
+      "verb": "jugar a"
+    },
+    {
+      "id": "verbos-3-007",
+      "sentence": "Si necesitas ayuda con la mudanza, puedes contar ___ nosotros el sábado.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "contar con = disponer de, confiar en",
+      "verb": "contar con"
+    },
+    {
+      "id": "verbos-3-008",
+      "sentence": "Hemos quedado ___ vernos el jueves en la biblioteca para preparar la presentación.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "quedar en + infinitivo = acordar",
+      "verb": "quedar en"
+    },
+    {
+      "id": "verbos-3-009",
+      "sentence": "No te rías ___ él; está aprendiendo a patinar y hace lo que puede.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "reírse de = burlarse",
+      "verb": "reírse de"
+    },
+    {
+      "id": "verbos-3-010",
+      "sentence": "En cuanto vio al perro, el niño echó ___ correr hacia su madre.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "echar a + infinitivo = empezar de repente",
+      "verb": "echar a"
+    },
+    {
+      "id": "verbos-3-011",
+      "sentence": "Te aconsejo que no te metas ___ sus asuntos familiares; no es cosa tuya.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "meterse en = entrometerse",
+      "verb": "meterse en"
+    },
+    {
+      "id": "verbos-3-012",
+      "sentence": "Me enfadé ___ mi hermano porque se llevó mi coche sin pedirme permiso.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "enfadarse con + persona",
+      "verb": "enfadarse con"
+    },
+    {
+      "id": "verbos-3-013",
+      "sentence": "Hace un año que cambiamos ___ casa y todavía no conocemos a los vecinos.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "cambiar de = sustituir por otro del mismo tipo",
+      "verb": "cambiar de"
+    },
+    {
+      "id": "verbos-3-014",
+      "sentence": "Después de diez años de relación, Pablo rompió ___ su novia por WhatsApp. ¡Qué poca vergüenza!",
+      "answers": [
+        "con"
+      ],
+      "explanation": "romper con = terminar una relación",
+      "verb": "romper con"
+    },
+    {
+      "id": "verbos-3-015",
+      "sentence": "Este verano mi primo está ___ socorrista en una piscina municipal de Valencia.",
+      "answers": [
+        "de",
+        "como"
+      ],
+      "explanation": "estar de + profesión = trabajo temporal",
+      "verb": "estar de"
+    },
+    {
+      "id": "verbos-3-016",
+      "sentence": "¿Qué piensas ___ la última película de Almodóvar? A mí me pareció un poco lenta.",
+      "answers": [
+        "de",
+        "sobre",
+        "acerca de"
+      ],
+      "explanation": "pensar de = tener una opinión",
+      "verb": "pensar de"
+    },
+    {
+      "id": "verbos-3-017",
+      "sentence": "¿Me ayudas ___ las maletas? Pesan muchísimo y tengo la espalda fatal.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "ayudar con + sustantivo (tarea)",
+      "verb": "ayudar con"
+    },
+    {
+      "id": "verbos-3-018",
+      "sentence": "No creo ___ los horóscopos, aunque reconozco que a veces los leo por curiosidad.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "creer en = tener fe, dar crédito a algo",
+      "verb": "creer en"
+    },
+    {
+      "id": "verbos-3-019",
+      "sentence": "Mi hermana mayor siempre se queda ___ la mejor habitación cuando alquilamos un apartamento.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "quedarse con = apropiarse, elegir algo",
+      "verb": "quedarse con"
+    },
+    {
+      "id": "verbos-3-020",
+      "sentence": "—¿De dónde vienes tan sucio? —Vengo ___ jugar al fútbol en el parque.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "venir de + infinitivo = actividad recién terminada",
+      "verb": "venir de"
+    },
+    {
+      "id": "verbos-3-021",
+      "sentence": "Los científicos esperan que esta vacuna acabe ___ la enfermedad en pocos años.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "acabar con = eliminar",
+      "verb": "acabar con"
+    },
+    {
+      "id": "verbos-3-022",
+      "sentence": "Ojalá dejes ___ fumar antes de que nazca el bebé.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "dejar de + infinitivo = interrumpir una acción",
+      "verb": "dejar de"
+    },
+    {
+      "id": "verbos-3-023",
+      "sentence": "No te preocupes, no se trata ___ nada grave; solo es un resfriado un poco fuerte.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "tratarse de = ser cuestión de",
+      "verb": "tratarse de"
+    },
+    {
+      "id": "verbos-3-024",
+      "sentence": "Por fin los dos partidos se han puesto ___ acuerdo sobre los presupuestos del año que viene.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "ponerse de acuerdo = llegar a un acuerdo",
+      "verb": "ponerse de acuerdo"
+    },
+    {
+      "id": "verbos-3-025",
+      "sentence": "Mi compañero de piso siempre se queja ___ que no limpio la cocina, pero él tampoco lo hace.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "quejarse de = motivo de la queja",
+      "verb": "quejarse de"
+    },
+    {
+      "id": "verbos-3-026",
+      "sentence": "Ayer me encontré a Marta y me contó que está saliendo ___ un chico de Bilbao.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "salir con alguien = tener una relación",
+      "verb": "salir con"
+    },
+    {
+      "id": "verbos-3-027",
+      "sentence": "Mi habitación da ___ un patio interior, así que es muy tranquila pero algo oscura.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "dar a = estar orientado hacia",
+      "verb": "dar a"
+    },
+    {
+      "id": "verbos-3-028",
+      "sentence": "Me río mucho ___ mi sobrino, pero nunca de él: es tan gracioso que nos hace reír a todos.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "reírse con = divertirse gracias a alguien",
+      "verb": "reírse con"
+    },
+    {
+      "id": "verbos-3-029",
+      "sentence": "Cuando vivía en Londres, echaba muchísimo ___ menos la comida de mi madre.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "echar de menos = sentir nostalgia",
+      "verb": "echar de menos"
+    },
+    {
+      "id": "verbos-3-030",
+      "sentence": "Aunque traté ___ convencerla durante horas, no quiso venir a la fiesta con nosotros.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "tratar de + infinitivo = intentar",
+      "verb": "tratar de"
+    },
+    {
+      "id": "verbos-3-031",
+      "sentence": "¿A quién crees, ___ tu madre o a la vecina? Las dos cuentan versiones distintas.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "creer a alguien = aceptar que dice la verdad",
+      "verb": "creer a"
+    },
+    {
+      "id": "verbos-3-032",
+      "sentence": "Me alegro mucho ___ ti; sé lo que has luchado para conseguir esa beca.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "alegrarse por + persona",
+      "verb": "alegrarse por"
+    },
+    {
+      "id": "verbos-3-033",
+      "sentence": "No soporto que en clase se metan ___ el chico nuevo solo porque tiene acento extranjero.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "meterse con = provocar, burlarse",
+      "verb": "meterse con"
+    },
+    {
+      "id": "verbos-3-034",
+      "sentence": "Todavía no se lo he contado ___ mis padres, así que no digas nada, por favor.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "contar algo a alguien = narrar",
+      "verb": "contar a"
+    },
+    {
+      "id": "verbos-3-035",
+      "sentence": "En el examen me equivoqué ___ un cálculo muy sencillo y suspendí por medio punto.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "equivocarse en = cometer un error en algo",
+      "verb": "equivocarse en"
+    },
+    {
+      "id": "verbos-3-036",
+      "sentence": "Cuando termine de cenar, me pondré ___ estudiar, que el examen es pasado mañana.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "ponerse a + infinitivo = empezar",
+      "verb": "ponerse a"
+    },
+    {
+      "id": "verbos-3-037",
+      "sentence": "El viernes he quedado ___ unos compañeros del trabajo para tomar algo después de la oficina.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "quedar con alguien = citarse",
+      "verb": "quedar con"
+    },
+    {
+      "id": "verbos-3-038",
+      "sentence": "Perdona que no te contestara antes: acababa ___ llegar a casa cuando vi tu mensaje.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "acabar de + infinitivo = pasado reciente",
+      "verb": "acabar de"
+    },
+    {
+      "id": "verbos-3-039",
+      "sentence": "El perro se pasa horas jugando ___ una pelota vieja que encontró en el jardín.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "jugar con + objeto",
+      "verb": "jugar con"
+    },
+    {
+      "id": "verbos-3-040",
+      "sentence": "No te enfades ___ una tontería así; seguro que no lo hizo a propósito.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "enfadarse por + motivo",
+      "verb": "enfadarse por"
+    },
+    {
+      "id": "verbos-3-041",
+      "sentence": "Cuando la abuela oyó la noticia, rompió ___ llorar delante de todos.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "romper a + infinitivo = empezar de golpe",
+      "verb": "romper a"
+    },
+    {
+      "id": "verbos-3-042",
+      "sentence": "Desde que cumplió cuarenta años, a mi padre le ha dado ___ correr maratones.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "darle por = manía o afición repentina",
+      "verb": "darle por"
+    },
+    {
+      "id": "verbos-3-043",
+      "sentence": "En la tienda me dejaron cambiar la camisa ___ otra de una talla más grande.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "cambiar algo por otra cosa = sustituir",
+      "verb": "cambiar por"
+    },
+    {
+      "id": "verbos-3-044",
+      "sentence": "Mi tía vive en Sevilla y, cada vez que viene ___ Madrid a vernos, se queda en nuestra casa.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "venir a + lugar = destino",
+      "verb": "venir a"
+    },
+    {
+      "id": "verbos-3-045",
+      "sentence": "Pienso mucho ___ ti estos días; espero que te recuperes pronto.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "pensar en = tener en la mente",
+      "verb": "pensar en"
+    },
+    {
+      "id": "verbos-3-046",
+      "sentence": "Me parece fatal que el encargado trate tan mal ___ los empleados nuevos.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "tratar a alguien bien/mal = comportarse con él",
+      "verb": "tratar a"
+    },
+    {
+      "id": "verbos-3-047",
+      "sentence": "Hoy no estoy ___ bromas, así que déjame tranquilo un rato.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "estar para = estar de humor para algo",
+      "verb": "estar para"
+    },
+    {
+      "id": "verbos-3-048",
+      "sentence": "¡Ya está bien! Deja ___ paz a tu hermana, que está estudiando para un examen.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "dejar en paz = no molestar",
+      "verb": "dejar en paz"
+    },
+    {
+      "id": "verbos-3-049",
+      "sentence": "Mi vecino me ayudó ___ montar la estantería nueva el domingo pasado.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "ayudar a + infinitivo",
+      "verb": "ayudar a"
+    },
+    {
+      "id": "verbos-3-050",
+      "sentence": "Fue al ayuntamiento para quejarse ___ alcalde del mal estado de las calles.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "quejarse a alguien = ante quien se protesta (a + el)",
+      "verb": "quejarse a"
+    }
+  ]
+}

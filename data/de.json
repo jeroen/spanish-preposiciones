@@ -1,0 +1,594 @@
+{
+  "id": "de",
+  "title": "La preposición de",
+  "description": "Usos de la preposición de (origen, posesión, material, contenido, causa, característica, cantidad, superlativos y expresiones fijas) y contrastes con desde, con, en y a.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-la-preposicion",
+  "rules": [
+    {
+      "title": "Origen, posesión y material",
+      "items": [
+        {
+          "rule": "**de**: origen o procedencia",
+          "examples": [
+            "Mi profesora es **de** Japón.",
+            "Salimos **del** cine a las diez."
+          ]
+        },
+        {
+          "rule": "**de**: posesión o pertenencia (de + el = **del**)",
+          "examples": [
+            "La casa **del** abuelo es enorme."
+          ]
+        },
+        {
+          "rule": "**de**: material del que está hecho algo",
+          "examples": [
+            "Un anillo **de** oro, una mesa **de** madera."
+          ]
+        },
+        {
+          "rule": "**a**: modo, técnica o funcionamiento, no material",
+          "examples": [
+            "Escrito **a** mano, un retrato **a** lápiz, una olla **a** presión."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contenido, finalidad y cantidad",
+      "items": [
+        {
+          "rule": "**de**: contenido o tema",
+          "examples": [
+            "Un libro **de** matemáticas, una taza **de** té."
+          ]
+        },
+        {
+          "rule": "**de**: finalidad o uso de un objeto",
+          "examples": [
+            "Ropa **de** deporte, una máquina **de** coser."
+          ]
+        },
+        {
+          "rule": "**de**: cantidad y medida",
+          "examples": [
+            "Un kilo **de** tomates, una subida **de** precios."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Causa y características",
+      "items": [
+        {
+          "rule": "**de**: causa de un estado o reacción física",
+          "examples": [
+            "Me muero **de** hambre.",
+            "Lloró **de** alegría y temblaba **de** frío."
+          ]
+        },
+        {
+          "rule": "**de**: rasgo que caracteriza o identifica",
+          "examples": [
+            "La chica **de** los ojos verdes, una casa **de** dos plantas."
+          ]
+        },
+        {
+          "rule": "**con**: algo que se tiene, se añade o se lleva en un momento concreto; con rasgos visibles valen ambos",
+          "examples": [
+            "Un piso **con** terraza, un café **con** leche.",
+            "El chico **de**/**con** gafas."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "De + infinitivo, profesión y superlativo",
+      "items": [
+        {
+          "rule": "adjetivo + **de** + infinitivo",
+          "examples": [
+            "Es fácil **de** entender.",
+            "Es difícil **de** explicar."
+          ]
+        },
+        {
+          "rule": "**de**: profesión, función o papel",
+          "examples": [
+            "Trabaja **de** camarero.",
+            "Iba disfrazado **de** pirata."
+          ]
+        },
+        {
+          "rule": "**de** tras el superlativo",
+          "examples": [
+            "Es el mejor **de** la clase.",
+            "Fue el peor día **de** mi vida."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expresiones fijas con de",
+      "items": [
+        {
+          "rule": "**de pie**, **de pronto**, **de repente**, **de nuevo**",
+          "examples": [
+            "Estuve **de** pie todo el viaje.",
+            "**De** repente se fue la luz."
+          ]
+        },
+        {
+          "rule": "**de verdad**, **de veras**, **de broma**, **de acuerdo**",
+          "examples": [
+            "¿**De** veras te vas?",
+            "Lo dije **de** broma."
+          ]
+        },
+        {
+          "rule": "**de vacaciones**, **de viaje**, **de moda**, **de segunda mano**, **de vista**, **de memoria**",
+          "examples": [
+            "Se han ido **de** vacaciones.",
+            "La conozco **de** vista."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contrastes: de, desde, en",
+      "items": [
+        {
+          "rule": "**desde**: punto de partida en el tiempo o lugar de observación",
+          "examples": [
+            "Vivo aquí **desde** 2018.",
+            "**Desde** la terraza se ve el mar."
+          ]
+        },
+        {
+          "rule": "**en**: lugar donde se está y medio de transporte; **de**: origen",
+          "examples": [
+            "Soy **de** Córdoba, pero vivo **en** Sevilla.",
+            "Fuimos **en** tren."
+          ]
+        },
+        {
+          "rule": "**pensar de** (opinión) / **pensar en** (tener en la mente)",
+          "examples": [
+            "¿Qué piensas **de** él?",
+            "Pienso **en** ti."
+          ]
+        },
+        {
+          "rule": "**de pie** (posición) / **a pie** (caminando)",
+          "examples": [
+            "Estuve **de** pie.",
+            "Fuimos **a** pie."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "de-001",
+      "sentence": "No te enfades conmigo, por favor, que lo dije ___ broma y no quería ofenderte.",
+      "answers": [
+        "de",
+        "en"
+      ],
+      "explanation": "expresión fija: de broma (también en broma)"
+    },
+    {
+      "id": "de-002",
+      "sentence": "El verano pasado fuimos ___ tren de Madrid a Barcelona y tardamos menos de tres horas.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en = medio de transporte"
+    },
+    {
+      "id": "de-003",
+      "sentence": "Estábamos viendo una película tranquilamente cuando, ___ repente, empezó a sonar la alarma.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: de repente"
+    },
+    {
+      "id": "de-004",
+      "sentence": "Buscamos un piso ___ terraza, a ser posible cerca del centro y bien comunicado.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con = algo que tiene o incluye"
+    },
+    {
+      "id": "de-005",
+      "sentence": "Para la fiesta de carnaval, mi hijo quiere ir disfrazado ___ pirata otra vez.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = papel, disfraz",
+      "verb": "disfrazarse de"
+    },
+    {
+      "id": "de-006",
+      "sentence": "Aunque parezca increíble, este jersey tan suave es ___ lana reciclada.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = material"
+    },
+    {
+      "id": "de-007",
+      "sentence": "Mi abuela es la mayor ___ siete hermanos y fue la que cuidó de todos los demás.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = superlativo (la mayor de)"
+    },
+    {
+      "id": "de-008",
+      "sentence": "¿___ veras piensas dejar tu trabajo para irte a vivir a Australia el mes que viene?",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: de veras"
+    },
+    {
+      "id": "de-009",
+      "sentence": "Ese chico ___ gafas que está sentado al lado de la ventana es el nuevo profesor.",
+      "answers": [
+        "de",
+        "con"
+      ],
+      "explanation": "de/con = rasgo que identifica a alguien"
+    },
+    {
+      "id": "de-010",
+      "sentence": "Ayer vi a tu hermano en el parque ___ unas gafas de sol enormes y un sombrero.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con = algo que se lleva en un momento concreto"
+    },
+    {
+      "id": "de-011",
+      "sentence": "Mi hermano trabajó ___ camarero en un hotel de Ibiza durante tres veranos seguidos.",
+      "answers": [
+        "de",
+        "como"
+      ],
+      "explanation": "de = profesión o función",
+      "verb": "trabajar de"
+    },
+    {
+      "id": "de-012",
+      "sentence": "En la exposición había un retrato ___ lápiz de una niña que me impresionó muchísimo.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a = técnica (dibujo a lápiz)"
+    },
+    {
+      "id": "de-013",
+      "sentence": "Pedí un café ___ leche y un cruasán, pero el camarero me trajo un té.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con = ingrediente añadido (café con leche)"
+    },
+    {
+      "id": "de-014",
+      "sentence": "—¿Quién es la ___ los ojos verdes? —Es mi prima Lucía, que ha venido a pasar el verano.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = característica (la de + rasgo)"
+    },
+    {
+      "id": "de-015",
+      "sentence": "Llevábamos dos horas esperando el autobús en la parada y todos temblábamos ___ frío.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = causa (temblar de frío)",
+      "verb": "temblar de"
+    },
+    {
+      "id": "de-016",
+      "sentence": "Cuando salimos ___ cine ya era de noche y estaba lloviendo muchísimo.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "del = origen del movimiento (de + el)",
+      "verb": "salir de"
+    },
+    {
+      "id": "de-017",
+      "sentence": "Cuando era pequeña, me aprendí ___ memoria todas las capitales de Europa para un concurso.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: de memoria",
+      "verb": "aprender de memoria"
+    },
+    {
+      "id": "de-018",
+      "sentence": "Esta mañana estuve ___ pie en el metro durante todo el trayecto porque no había asientos.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: estar de pie"
+    },
+    {
+      "id": "de-019",
+      "sentence": "No pude hablar con la directora porque estaba ___ viaje de negocios en Lisboa.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: estar de viaje",
+      "verb": "estar de viaje"
+    },
+    {
+      "id": "de-020",
+      "sentence": "En la obra de teatro del colegio, mi hija hará ___ reina malvada y está nerviosísima.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = papel que se representa",
+      "verb": "hacer de"
+    },
+    {
+      "id": "de-021",
+      "sentence": "Hacía tanto calor que me bebí dos vasos ___ agua seguidos nada más llegar a casa.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = cantidad, recipiente con contenido"
+    },
+    {
+      "id": "de-022",
+      "sentence": "Las zapatillas blancas se han puesto ___ moda otra vez, igual que en los años noventa.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: ponerse de moda",
+      "verb": "ponerse de moda"
+    },
+    {
+      "id": "de-023",
+      "sentence": "Es una película preciosa, pero resulta difícil ___ explicar sin contar el final.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "adjetivo + de + infinitivo",
+      "verb": "ser difícil de"
+    },
+    {
+      "id": "de-024",
+      "sentence": "Cuando le dieron la noticia del nacimiento de su nieta, su madre se puso a llorar ___ alegría.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = causa (llorar de alegría)",
+      "verb": "llorar de"
+    },
+    {
+      "id": "de-025",
+      "sentence": "___ que se mudó a Londres, solo hablamos por videollamada una vez al mes.",
+      "answers": [
+        "desde"
+      ],
+      "explanation": "desde que = a partir del momento en que"
+    },
+    {
+      "id": "de-026",
+      "sentence": "No somos amigas; solo la conozco ___ vista porque coincidimos a veces en el gimnasio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: conocer de vista",
+      "verb": "conocer de vista"
+    },
+    {
+      "id": "de-027",
+      "sentence": "Anoche no pude dormir porque no dejaba de pensar ___ la entrevista de trabajo de hoy.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "pensar en = tener algo en la mente",
+      "verb": "pensar en"
+    },
+    {
+      "id": "de-028",
+      "sentence": "Mi nueva compañera de piso es ___ Japón, pero lleva diez años viviendo en Valencia.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = origen, procedencia"
+    },
+    {
+      "id": "de-029",
+      "sentence": "___ la terraza del hotel se podía ver toda la bahía iluminada por la noche.",
+      "answers": [
+        "desde"
+      ],
+      "explanation": "desde = punto de observación"
+    },
+    {
+      "id": "de-030",
+      "sentence": "Ese collar parece muy caro, pero no creo que sea oro ___ verdad.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: de verdad (auténtico)"
+    },
+    {
+      "id": "de-031",
+      "sentence": "Mi abuelo todavía escribe las cartas ___ mano porque no se fía de los ordenadores.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a = modo de hacer algo (a mano)"
+    },
+    {
+      "id": "de-032",
+      "sentence": "Mi primera bici la compré ___ segunda mano por solo cuarenta euros y todavía funciona.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: de segunda mano"
+    },
+    {
+      "id": "de-033",
+      "sentence": "La casa ___ abuelo tenía un jardín enorme lleno de naranjos y limoneros.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "del = posesión (de + el)"
+    },
+    {
+      "id": "de-034",
+      "sentence": "Mi abuela todavía usa la máquina ___ coser que le regalaron cuando se casó.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de + infinitivo = finalidad del objeto"
+    },
+    {
+      "id": "de-035",
+      "sentence": "Me olvidé la ropa ___ deporte en casa, así que hoy no podré ir al gimnasio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = finalidad, uso"
+    },
+    {
+      "id": "de-036",
+      "sentence": "El anillo que le regaló su abuela era ___ oro blanco y tenía un pequeño diamante.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = material"
+    },
+    {
+      "id": "de-037",
+      "sentence": "Si no paramos a comer algo pronto, me voy a morir ___ hambre en el coche.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = causa (morirse de hambre)",
+      "verb": "morirse de"
+    },
+    {
+      "id": "de-038",
+      "sentence": "Como el museo está muy cerca del hotel, mejor vamos ___ pie y no cogemos el coche.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a pie = caminando (no confundir con de pie)"
+    },
+    {
+      "id": "de-039",
+      "sentence": "¿Qué piensas ___ la nueva jefa? A mí me parece bastante simpática y muy competente.",
+      "answers": [
+        "de",
+        "sobre"
+      ],
+      "explanation": "pensar de = tener una opinión sobre algo",
+      "verb": "pensar de"
+    },
+    {
+      "id": "de-040",
+      "sentence": "¿Has visto el coche nuevo ___ vecino? Es eléctrico y casi no hace ruido.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "del = posesión (de + el)"
+    },
+    {
+      "id": "de-041",
+      "sentence": "Si quieres que las lentejas estén listas en veinte minutos, usa la olla ___ presión.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a = mecanismo o funcionamiento (olla a presión)"
+    },
+    {
+      "id": "de-042",
+      "sentence": "Aunque respeto tu opinión, no estoy ___ acuerdo con lo que dijiste ayer en la reunión.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: estar de acuerdo",
+      "verb": "estar de acuerdo"
+    },
+    {
+      "id": "de-043",
+      "sentence": "Este manual de instrucciones es muy fácil ___ entender, incluso para mi abuelo.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "adjetivo + de + infinitivo",
+      "verb": "ser fácil de"
+    },
+    {
+      "id": "de-044",
+      "sentence": "Aunque nací en Argentina, desde hace años vivo ___ Sevilla con mi pareja y mis hijos.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en = lugar donde se está o se vive"
+    },
+    {
+      "id": "de-045",
+      "sentence": "Vivo en este barrio ___ 2018 y nunca he tenido ningún problema con los vecinos.",
+      "answers": [
+        "desde"
+      ],
+      "explanation": "desde = punto de partida en el tiempo"
+    },
+    {
+      "id": "de-046",
+      "sentence": "¿Me pasas el libro ___ matemáticas? Creo que lo dejé encima de tu escritorio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = contenido, tema"
+    },
+    {
+      "id": "de-047",
+      "sentence": "El año pasado hubo una fuerte subida ___ precios en el sector de la vivienda.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = medida, cantidad (subida de precios)"
+    },
+    {
+      "id": "de-048",
+      "sentence": "El ordenador se bloqueó sin guardar nada y tuve que escribir el informe ___ nuevo.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: de nuevo (otra vez)"
+    },
+    {
+      "id": "de-049",
+      "sentence": "Cuando vuelvas a casa, compra un kilo ___ tomates y dos barras de pan, por favor.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = cantidad, medida"
+    },
+    {
+      "id": "de-050",
+      "sentence": "Mis vecinos se han ido ___ vacaciones y me han pedido que les riegue las plantas.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "expresión fija: irse de vacaciones",
+      "verb": "irse de vacaciones"
+    }
+  ]
+}

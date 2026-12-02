@@ -1,0 +1,577 @@
+{
+  "id": "por-para",
+  "title": "Por y para",
+  "description": "Contraste entre por y para: causa y finalidad, lugar, tiempo, personas, medio, expresiones fijas y verbos con preposición.",
+  "source": "https://espanol.lingolia.com/es/vocabulario/palabras-confundibles/por-para",
+  "rules": [
+    {
+      "title": "Causa y finalidad",
+      "intro": "**por** mira hacia atrás (el motivo); **para** mira hacia adelante (el objetivo).",
+      "items": [
+        {
+          "rule": "**por**: causa, motivo",
+          "examples": [
+            "No salimos **por** la lluvia.",
+            "Volvió a Madrid **por** amor."
+          ]
+        },
+        {
+          "rule": "**para** + sustantivo / infinitivo / que + subjuntivo: finalidad",
+          "examples": [
+            "Estudio alemán **para** trabajar en Berlín.",
+            "Te lo digo **para** que lo sepas."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lugar",
+      "items": [
+        {
+          "rule": "**por**: lugar por donde se pasa; lugar aproximado",
+          "examples": [
+            "Paseamos **por** el parque.",
+            "¿Hay un banco **por** aquí?"
+          ]
+        },
+        {
+          "rule": "**para**: destino, dirección",
+          "examples": [
+            "El tren **para** Sevilla sale a las nueve."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tiempo",
+      "items": [
+        {
+          "rule": "**por**: partes del día; tiempo aproximado",
+          "examples": [
+            "Trabajo **por** la mañana.",
+            "Nos vemos **por** Navidad."
+          ]
+        },
+        {
+          "rule": "**para**: plazo, fecha límite",
+          "examples": [
+            "Necesito el informe **para** el viernes."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Personas",
+      "items": [
+        {
+          "rule": "**por**: en lugar de, en nombre de; agente de la pasiva; **por mí** (= no me importa)",
+          "examples": [
+            "Firmo yo **por** ti.",
+            "Fue pintado **por** Picasso.",
+            "**Por** mí, haced lo que queráis."
+          ]
+        },
+        {
+          "rule": "**para**: destinatario; opinión (**para mí**); trabajar **para** una empresa",
+          "examples": [
+            "Estas flores son **para** ti.",
+            "**Para** mí, es la mejor novela."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Medio, precio, distribución y comparación",
+      "items": [
+        {
+          "rule": "**por**: medio; precio, intercambio; frecuencia y distribución",
+          "examples": [
+            "Te lo mando **por** correo.",
+            "Lo compré **por** veinte euros.",
+            "Cien kilómetros **por** hora, diez euros **por** persona."
+          ]
+        },
+        {
+          "rule": "**para**: comparación o contraste con lo esperado",
+          "examples": [
+            "Hace calor **para** ser diciembre."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "estar / quedar / faltar por — estar para",
+      "items": [
+        {
+          "rule": "**estar/quedar/faltar por** + infinitivo: algo aún no está hecho",
+          "examples": [
+            "Quedan dos capítulos **por** revisar."
+          ]
+        },
+        {
+          "rule": "**estar para**: estar de humor para; (estar a punto de)",
+          "examples": [
+            "Hoy no estoy **para** bromas."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expresiones fijas",
+      "items": [
+        {
+          "rule": "con **por**: por fin, por cierto, por si acaso, por lo menos, por supuesto, por desgracia, por suerte, por lo visto, por eso",
+          "examples": [
+            "**Por** fin ha llegado el verano.",
+            "Llévate un jersey **por** si acaso."
+          ]
+        },
+        {
+          "rule": "con **para**: para colmo, para nada, para siempre, para variar, no es para tanto, no estar para bromas",
+          "examples": [
+            "Llegó tarde, **para** variar.",
+            "Tranquilo, no es **para** tanto."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con por y para",
+      "items": [
+        {
+          "rule": "**por**: preocuparse, luchar, votar, optar, interesarse, esforzarse, disculparse, pedir perdón, dar las gracias, felicitar **por**",
+          "examples": [
+            "Gracias **por** tu ayuda.",
+            "Me preocupo **por** ti."
+          ]
+        },
+        {
+          "rule": "**para**: servir, prepararse **para**",
+          "examples": [
+            "¿Para qué sirve esto? Sirve **para** abrir latas."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "por-para-001",
+      "sentence": "Llevábamos meses buscando piso y ___ fin hemos encontrado uno con terraza.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por fin = finalmente, después de esperar"
+    },
+    {
+      "id": "por-para-002",
+      "sentence": "Necesito terminar este informe ___ el viernes, porque el lunes lo presento al director.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para = plazo, fecha límite"
+    },
+    {
+      "id": "por-para-003",
+      "sentence": "Anoche dimos un paseo ___ el parque antes de volver a casa.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = lugar por donde se pasa"
+    },
+    {
+      "id": "por-para-004",
+      "sentence": "Mis padres siempre se preocupan ___ mí cuando vuelvo tarde a casa.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "preocuparse por",
+      "verb": "preocuparse por"
+    },
+    {
+      "id": "por-para-005",
+      "sentence": "Este regalo es ___ tu abuela; dáselo cuando la veas el domingo.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para = destinatario"
+    },
+    {
+      "id": "por-para-006",
+      "sentence": "Hoy hace un calor increíble ___ ser diciembre: estamos a veinte grados.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para = contraste con lo esperado"
+    },
+    {
+      "id": "por-para-007",
+      "sentence": "El Guernica fue pintado ___ Picasso en 1937, durante la Guerra Civil.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = agente de la voz pasiva"
+    },
+    {
+      "id": "por-para-008",
+      "sentence": "Qué rica está la paella; ___ cierto, ¿sabes si Laura viene a la cena del sábado?",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por cierto = introduce un tema nuevo"
+    },
+    {
+      "id": "por-para-009",
+      "sentence": "Se compró unas zapatillas nuevas ___ correr la media maratón de octubre.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para + infinitivo = finalidad"
+    },
+    {
+      "id": "por-para-010",
+      "sentence": "Después de mucho pensarlo, optamos ___ alquilar un piso en lugar de comprarlo.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "optar por",
+      "verb": "optar por"
+    },
+    {
+      "id": "por-para-011",
+      "sentence": "Mira, hoy he dormido fatal y no estoy ___ bromas, así que déjame tranquilo.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "no estar para bromas = no tener humor",
+      "verb": "estar para"
+    },
+    {
+      "id": "por-para-012",
+      "sentence": "Solo pagué veinte euros ___ esta chaqueta en las rebajas de enero.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = precio, intercambio"
+    },
+    {
+      "id": "por-para-013",
+      "sentence": "Llévate el paraguas ___ si acaso, que dicen que esta tarde podría llover.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por si acaso = como precaución"
+    },
+    {
+      "id": "por-para-014",
+      "sentence": "Mi hermana trabaja ___ una empresa alemana que fabrica coches eléctricos.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "trabajar para = tener como empleador",
+      "verb": "trabajar para"
+    },
+    {
+      "id": "por-para-015",
+      "sentence": "Mañana no puedo ir a la reunión; ¿podrías ir tú ___ mí?",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = en lugar de otra persona"
+    },
+    {
+      "id": "por-para-016",
+      "sentence": "Esta aplicación sirve ___ aprender idiomas mientras vas en el metro.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "servir para = utilidad",
+      "verb": "servir para"
+    },
+    {
+      "id": "por-para-017",
+      "sentence": "Los domingos ___ la mañana suelo ir al mercado con mi padre.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = parte del día"
+    },
+    {
+      "id": "por-para-018",
+      "sentence": "Juan se disculpó ___ haber llegado tan tarde a la cena de cumpleaños.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "disculparse por = motivo",
+      "verb": "disculparse por"
+    },
+    {
+      "id": "por-para-019",
+      "sentence": "Puede que a la crítica no le guste, pero ___ mí es la mejor película de Almodóvar.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para mí = opinión"
+    },
+    {
+      "id": "por-para-020",
+      "sentence": "La cena salió a treinta euros ___ persona, con bebida y postre incluidos.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = distribución"
+    },
+    {
+      "id": "por-para-021",
+      "sentence": "Se me estropeó el coche en la autopista y, ___ colmo, empezó a llover.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para colmo = encima, por si fuera poco"
+    },
+    {
+      "id": "por-para-022",
+      "sentence": "Aún nos quedan tres capítulos ___ revisar antes de enviar el libro a la editorial.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "quedar por + infinitivo = aún no hecho",
+      "verb": "quedar por"
+    },
+    {
+      "id": "por-para-023",
+      "sentence": "El avión ___ Buenos Aires despegó con dos horas de retraso a causa de la niebla.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para = destino"
+    },
+    {
+      "id": "por-para-024",
+      "sentence": "Perdí la cartera en el metro, pero ___ suerte alguien la entregó en objetos perdidos.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por suerte = afortunadamente"
+    },
+    {
+      "id": "por-para-025",
+      "sentence": "Llevan meses preparándose ___ el examen de oposición de junio.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "prepararse para = objetivo",
+      "verb": "prepararse para"
+    },
+    {
+      "id": "por-para-026",
+      "sentence": "Mi abuelo luchó toda su vida ___ los derechos de los trabajadores del campo.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "luchar por = causa que se defiende",
+      "verb": "luchar por"
+    },
+    {
+      "id": "por-para-027",
+      "sentence": "Solo es un pequeño rasguño en el coche; no es ___ tanto, no te pongas así.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "no es para tanto = no es tan grave"
+    },
+    {
+      "id": "por-para-028",
+      "sentence": "—¿Pedimos pizza o sushi? —___ mí, como queráis; a mí me da igual.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por mí = no me importa, decidid vosotros"
+    },
+    {
+      "id": "por-para-029",
+      "sentence": "He vuelto a casa ___ coger las llaves, que me las había dejado en la mesa.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para + infinitivo = finalidad"
+    },
+    {
+      "id": "por-para-030",
+      "sentence": "No contestan al teléfono; ___ lo visto, el restaurante cerró el mes pasado.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por lo visto = según parece"
+    },
+    {
+      "id": "por-para-031",
+      "sentence": "Te dejo mi número ___ que me llames si necesitas cualquier cosa.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para que + subjuntivo = finalidad"
+    },
+    {
+      "id": "por-para-032",
+      "sentence": "Desde pequeña, Marta se ha interesado mucho ___ la astronomía y los planetas.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "interesarse por",
+      "verb": "interesarse por"
+    },
+    {
+      "id": "por-para-033",
+      "sentence": "El día de su boda se prometieron que estarían juntos ___ siempre, pasara lo que pasara.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para siempre = eternamente"
+    },
+    {
+      "id": "por-para-034",
+      "sentence": "Perdone, ¿sabe si hay alguna farmacia ___ aquí cerca?",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = lugar aproximado"
+    },
+    {
+      "id": "por-para-035",
+      "sentence": "Había un atasco enorme en la autopista; ___ eso llegamos tarde a la boda.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por eso = por esa razón"
+    },
+    {
+      "id": "por-para-036",
+      "sentence": "Tu hijo está altísimo ___ tener solo diez años.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para = contraste con lo esperado"
+    },
+    {
+      "id": "por-para-037",
+      "sentence": "Quiero pedirte perdón ___ lo que te dije ayer; estaba muy nervioso.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "pedir perdón por = motivo",
+      "verb": "pedir perdón por"
+    },
+    {
+      "id": "por-para-038",
+      "sentence": "Hoy el autobús ha vuelto a llegar tarde, ___ variar.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para variar = irónico: como siempre"
+    },
+    {
+      "id": "por-para-039",
+      "sentence": "Te mandé las fotos ___ correo electrónico anoche; mira en la carpeta de spam.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = medio"
+    },
+    {
+      "id": "por-para-040",
+      "sentence": "En las últimas elecciones mucha gente joven votó ___ el partido ecologista.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "votar por = elegir a alguien",
+      "verb": "votar por"
+    },
+    {
+      "id": "por-para-041",
+      "sentence": "—¿Te molesta que ponga música mientras estudias? —No, ___ nada, ponla si quieres.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para nada = en absoluto"
+    },
+    {
+      "id": "por-para-042",
+      "sentence": "Deberías dormir ___ lo menos siete horas si quieres rendir bien en el examen.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por lo menos = como mínimo"
+    },
+    {
+      "id": "por-para-043",
+      "sentence": "Lo siento, hoy no estoy ___ fiestas; me duele la cabeza y prefiero quedarme en casa.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "estar para = estar de humor para",
+      "verb": "estar para"
+    },
+    {
+      "id": "por-para-044",
+      "sentence": "El año pasado, ___ Navidad, nevó muchísimo en todo el norte de España.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = tiempo aproximado"
+    },
+    {
+      "id": "por-para-045",
+      "sentence": "Les dimos las gracias ___ toda la ayuda que nos habían prestado durante la reforma.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "dar las gracias por = motivo",
+      "verb": "dar las gracias por"
+    },
+    {
+      "id": "por-para-046",
+      "sentence": "Este año estoy estudiando alemán ___ poder solicitar un puesto en Berlín.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para + infinitivo = finalidad"
+    },
+    {
+      "id": "por-para-047",
+      "sentence": "—¿Me echarás una mano con la mudanza? —___ supuesto, dime a qué hora quedamos.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por supuesto = claro, desde luego"
+    },
+    {
+      "id": "por-para-048",
+      "sentence": "Aunque le cuestan mucho, Pablo se esfuerza ___ sacar buenas notas en matemáticas.",
+      "answers": [
+        "por",
+        "en",
+        "para"
+      ],
+      "explanation": "esforzarse por = intentar con empeño",
+      "verb": "esforzarse por"
+    },
+    {
+      "id": "por-para-049",
+      "sentence": "Lo siento mucho, pero ___ desgracia ya no quedan entradas para el concierto.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por desgracia = lamentablemente"
+    },
+    {
+      "id": "por-para-050",
+      "sentence": "Todos sus compañeros la felicitaron ___ el ascenso que le habían dado.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "felicitar por = motivo",
+      "verb": "felicitar por"
+    }
+  ]
+}

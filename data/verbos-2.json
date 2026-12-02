@@ -1,0 +1,692 @@
+{
+  "id": "verbos-2",
+  "title": "Verbos con preposición II: nivel B2",
+  "description": "Combinaciones fijas de verbo y preposición de nivel B2 con a, de, en, con y por.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-verbos-preposicionales",
+  "rules": [
+    {
+      "title": "Verbos con a",
+      "intro": "Muchos indican dirección, finalidad o aceptación. Recuerda: a + el = al.",
+      "items": [
+        {
+          "rule": "**aspirar a**: desear alcanzar algo",
+          "examples": [
+            "Aspira **a** dirigir la empresa."
+          ]
+        },
+        {
+          "rule": "**comprometerse a**: obligarse a hacer algo",
+          "examples": [
+            "Se comprometió **a** pagar la deuda."
+          ]
+        },
+        {
+          "rule": "**resignarse a**: aceptar algo inevitable",
+          "examples": [
+            "Se resignó **a** vivir lejos de su familia."
+          ]
+        },
+        {
+          "rule": "**arriesgarse a**: exponerse a un peligro",
+          "examples": [
+            "No quiero arriesgarme **a** perderlo todo."
+          ]
+        },
+        {
+          "rule": "**limitarse a**: hacer solo eso",
+          "examples": [
+            "Se limitó **a** sonreír."
+          ]
+        },
+        {
+          "rule": "**oponerse a**: estar en contra",
+          "examples": [
+            "Me opongo **a** que se cierre el hospital."
+          ]
+        },
+        {
+          "rule": "**recurrir a / acceder a / someterse a / adaptarse a**",
+          "examples": [
+            "Recurrió **al** abogado; se adaptó **al** nuevo puesto."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con de",
+      "intro": "Suelen expresar separación, carencia o el origen de un sentimiento. Recuerda: de + el = del.",
+      "items": [
+        {
+          "rule": "**carecer de**: no tener",
+          "examples": [
+            "El barrio carece **de** zonas verdes."
+          ]
+        },
+        {
+          "rule": "**prescindir de / deshacerse de / librarse de**: quitarse algo de encima",
+          "examples": [
+            "Nos deshicimos **del** coche viejo."
+          ]
+        },
+        {
+          "rule": "**abusar de / aprovecharse de**: sacar ventaja injusta",
+          "examples": [
+            "Se aprovechó **de** su confianza."
+          ]
+        },
+        {
+          "rule": "**jactarse de**: presumir",
+          "examples": [
+            "Se jacta **de** conocer a todo el mundo."
+          ]
+        },
+        {
+          "rule": "**desistir de / abstenerse de**: renunciar, no hacer",
+          "examples": [
+            "Por favor, absténganse **de** fumar."
+          ]
+        },
+        {
+          "rule": "**constar de**: estar compuesto de",
+          "examples": [
+            "El libro consta **de** diez capítulos."
+          ]
+        },
+        {
+          "rule": "**sospechar de**: desconfiar de alguien",
+          "examples": [
+            "Todos sospechaban **del** mayordomo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con en",
+      "intro": "Indican el ámbito o el objeto en el que se concentra la acción.",
+      "items": [
+        {
+          "rule": "**empeñarse en**: insistir con obstinación",
+          "examples": [
+            "Se empeñó **en** pagar la cena."
+          ]
+        },
+        {
+          "rule": "**influir en** (o sobre): tener efecto",
+          "examples": [
+            "El clima influye **en** el carácter."
+          ]
+        },
+        {
+          "rule": "**incurrir en**: cometer un error o falta",
+          "examples": [
+            "Incurrió **en** una contradicción."
+          ]
+        },
+        {
+          "rule": "**basarse en / especializarse en / involucrarse en**",
+          "examples": [
+            "La novela se basa **en** hechos reales."
+          ]
+        },
+        {
+          "rule": "**reparar en**: darse cuenta",
+          "examples": [
+            "No reparé **en** su nuevo peinado."
+          ]
+        },
+        {
+          "rule": "**vacilar en**: dudar",
+          "examples": [
+            "No vaciló **en** ayudarnos."
+          ]
+        },
+        {
+          "rule": "**coincidir en**: estar de acuerdo",
+          "examples": [
+            "Coincidimos **en** que hay que actuar."
+          ]
+        },
+        {
+          "rule": "**desembocar en**: terminar en",
+          "examples": [
+            "La protesta desembocó **en** disturbios."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con con",
+      "intro": "Expresan relación, encuentro o el medio de una acción.",
+      "items": [
+        {
+          "rule": "**dar con / toparse con**: encontrar (por casualidad)",
+          "examples": [
+            "Por fin di **con** la llave."
+          ]
+        },
+        {
+          "rule": "**amenazar con**: anunciar un daño",
+          "examples": [
+            "Amenazó **con** marcharse."
+          ]
+        },
+        {
+          "rule": "**bastar con**: ser suficiente",
+          "examples": [
+            "Basta **con** que me avises."
+          ]
+        },
+        {
+          "rule": "**cumplir con**: satisfacer una obligación",
+          "examples": [
+            "Hay que cumplir **con** la ley."
+          ]
+        },
+        {
+          "rule": "**meterse con**: molestar a alguien",
+          "examples": [
+            "Deja de meterte **con** tu hermana."
+          ]
+        },
+        {
+          "rule": "**encariñarse con / obsesionarse con / solidarizarse con / colaborar con**",
+          "examples": [
+            "Se encariñó **con** el gato."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con por",
+      "intro": "Expresan elección, motivo o defensa de algo.",
+      "items": [
+        {
+          "rule": "**apostar por / decantarse por / inclinarse por**: elegir",
+          "examples": [
+            "Me decanté **por** el vestido azul."
+          ]
+        },
+        {
+          "rule": "**esforzarse por** (o en): poner empeño",
+          "examples": [
+            "Se esfuerza **por** mejorar."
+          ]
+        },
+        {
+          "rule": "**acabar por** + infinitivo: terminar haciendo",
+          "examples": [
+            "Acabó **por** aceptar la oferta."
+          ]
+        },
+        {
+          "rule": "**disculparse por** (o de) / **felicitar por**: motivo",
+          "examples": [
+            "Le felicité **por** su ascenso."
+          ]
+        },
+        {
+          "rule": "**velar por / abogar por**: proteger, defender",
+          "examples": [
+            "La ONG aboga **por** la paz."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verbos-2-001",
+      "sentence": "El examen oficial consta ___ cuatro pruebas: comprensión lectora, auditiva, expresión escrita y oral.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "constar de = estar compuesto de",
+      "verb": "constar de"
+    },
+    {
+      "id": "verbos-2-002",
+      "sentence": "Tras comparar varias ofertas, al final nos decantamos ___ un piso más pequeño pero céntrico.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "decantarse por = elegir una opción",
+      "verb": "decantarse por"
+    },
+    {
+      "id": "verbos-2-003",
+      "sentence": "Es evidente que la crisis económica influyó ___ los resultados de las últimas elecciones.",
+      "answers": [
+        "en",
+        "sobre"
+      ],
+      "explanation": "influir en (o sobre) algo",
+      "verb": "influir en"
+    },
+    {
+      "id": "verbos-2-004",
+      "sentence": "Los sindicatos amenazan ___ convocar una huelga general si el Gobierno no retira la reforma.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "amenazar con + infinitivo",
+      "verb": "amenazar con"
+    },
+    {
+      "id": "verbos-2-005",
+      "sentence": "El Gobierno se había comprometido ___ reducir las listas de espera antes de que terminara la legislatura.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "comprometerse a + infinitivo = obligarse a hacer algo",
+      "verb": "comprometerse a"
+    },
+    {
+      "id": "verbos-2-006",
+      "sentence": "El director tuvo que disculparse públicamente ___ los comentarios ofensivos que había hecho en la entrevista.",
+      "answers": [
+        "por",
+        "de"
+      ],
+      "explanation": "disculparse por (o de) algo",
+      "verb": "disculparse por"
+    },
+    {
+      "id": "verbos-2-007",
+      "sentence": "Para solicitar la beca, basta ___ que presentes el expediente académico y una carta de motivación.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "bastar con = ser suficiente",
+      "verb": "bastar con"
+    },
+    {
+      "id": "verbos-2-008",
+      "sentence": "Si yo fuera tú, me desharía ___ todos esos muebles viejos antes de la mudanza.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "deshacerse de = librarse de algo, tirarlo",
+      "verb": "deshacerse de"
+    },
+    {
+      "id": "verbos-2-009",
+      "sentence": "Estaba tan nervioso durante la entrevista que no reparó ___ que llevaba la camisa manchada.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "reparar en = darse cuenta de algo",
+      "verb": "reparar en"
+    },
+    {
+      "id": "verbos-2-010",
+      "sentence": "Ojalá pudiera librarme ___ esta reunión, porque no tengo nada que aportar.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "librarse de = escapar de algo molesto",
+      "verb": "librarse de"
+    },
+    {
+      "id": "verbos-2-011",
+      "sentence": "Desde muy joven aspiraba ___ dirigir su propia orquesta, y lo consiguió con apenas treinta años.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "aspirar a = desear alcanzar algo",
+      "verb": "aspirar a"
+    },
+    {
+      "id": "verbos-2-012",
+      "sentence": "Miles de personas se solidarizaron ___ los trabajadores despedidos y salieron a la calle a protestar.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "solidarizarse con = apoyar a alguien",
+      "verb": "solidarizarse con"
+    },
+    {
+      "id": "verbos-2-013",
+      "sentence": "Cuando vio que el niño se estaba ahogando, no vaciló ___ lanzarse al agua.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "vacilar en + infinitivo = dudar",
+      "verb": "vacilar en"
+    },
+    {
+      "id": "verbos-2-014",
+      "sentence": "La policía empezó a sospechar ___ vecino cuando descubrió que había mentido sobre su coartada.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "sospechar de alguien; de + el = del",
+      "verb": "sospechar de"
+    },
+    {
+      "id": "verbos-2-015",
+      "sentence": "Aunque se esfuerce ___ caer bien a todos, siempre habrá alguien que lo critique.",
+      "answers": [
+        "por",
+        "en"
+      ],
+      "explanation": "esforzarse por (o en) + infinitivo",
+      "verb": "esforzarse por"
+    },
+    {
+      "id": "verbos-2-016",
+      "sentence": "Si la empresa no cumple ___ los plazos acordados, tendrá que pagar una indemnización considerable.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "cumplir con una obligación, un plazo",
+      "verb": "cumplir con"
+    },
+    {
+      "id": "verbos-2-017",
+      "sentence": "Debido a los recortes, la universidad tendrá que prescindir ___ varios profesores asociados el próximo curso.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "prescindir de = renunciar a algo o alguien",
+      "verb": "prescindir de"
+    },
+    {
+      "id": "verbos-2-018",
+      "sentence": "El ministro incurrió ___ una grave contradicción al negar lo que había dicho la semana anterior.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "incurrir en un error, una falta",
+      "verb": "incurrir en"
+    },
+    {
+      "id": "verbos-2-019",
+      "sentence": "Se ruega a los asistentes que se abstengan ___ utilizar el móvil durante la representación.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "abstenerse de = no hacer algo",
+      "verb": "abstenerse de"
+    },
+    {
+      "id": "verbos-2-020",
+      "sentence": "La organización lleva años abogando ___ una regulación más estricta del comercio de armas.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "abogar por = defender una idea",
+      "verb": "abogar por"
+    },
+    {
+      "id": "verbos-2-021",
+      "sentence": "Al salir del cine nos topamos ___ mi antiguo jefe, y la conversación fue bastante incómoda.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "toparse con = encontrarse por casualidad",
+      "verb": "toparse con"
+    },
+    {
+      "id": "verbos-2-022",
+      "sentence": "Mi madre se ha empeñado ___ que pasemos la Navidad todos juntos en el pueblo.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "empeñarse en = insistir con obstinación",
+      "verb": "empeñarse en"
+    },
+    {
+      "id": "verbos-2-023",
+      "sentence": "No soporto que mis compañeros se metan ___ el chico nuevo solo porque tiene acento extranjero.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "meterse con = molestar o provocar a alguien",
+      "verb": "meterse con"
+    },
+    {
+      "id": "verbos-2-024",
+      "sentence": "Después de terminar la carrera, Lucía se especializó ___ derecho laboral y ahora trabaja en un bufete.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "especializarse en una materia",
+      "verb": "especializarse en"
+    },
+    {
+      "id": "verbos-2-025",
+      "sentence": "Si hubieras colaborado ___ la policía desde el principio, no estarías ahora en esta situación.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "colaborar con alguien",
+      "verb": "colaborar con"
+    },
+    {
+      "id": "verbos-2-026",
+      "sentence": "A mi hermano le costó mucho adaptarse ___ ritmo de trabajo de la nueva empresa.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "adaptarse a; a + el = al",
+      "verb": "adaptarse a"
+    },
+    {
+      "id": "verbos-2-027",
+      "sentence": "Tras meses de presiones, el entrenador acabó ___ presentar su dimisión ante la directiva del club.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "acabar por + infinitivo = terminar haciendo algo",
+      "verb": "acabar por"
+    },
+    {
+      "id": "verbos-2-028",
+      "sentence": "Todos los expertos consultados por este periódico coinciden ___ que la medida llega demasiado tarde.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "coincidir en algo / en que = estar de acuerdo",
+      "verb": "coincidir en"
+    },
+    {
+      "id": "verbos-2-029",
+      "sentence": "Me parece indignante que algunos se aprovechen ___ la situación para subir los precios.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "aprovecharse de = sacar ventaja abusiva",
+      "verb": "aprovecharse de"
+    },
+    {
+      "id": "verbos-2-030",
+      "sentence": "En la rueda de prensa, el portavoz se limitó ___ leer un comunicado y no aceptó preguntas.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "limitarse a + infinitivo = hacer solo eso",
+      "verb": "limitarse a"
+    },
+    {
+      "id": "verbos-2-031",
+      "sentence": "A pesar de las dificultades, los investigadores no desistieron ___ su intento de encontrar una vacuna.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "desistir de = abandonar un propósito",
+      "verb": "desistir de"
+    },
+    {
+      "id": "verbos-2-032",
+      "sentence": "Varios vecinos se opusieron ___ que el ayuntamiento talara los árboles de la plaza.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "oponerse a algo / a que + subjuntivo",
+      "verb": "oponerse a"
+    },
+    {
+      "id": "verbos-2-033",
+      "sentence": "La empresa ha decidido apostar ___ las energías renovables durante los próximos diez años.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "apostar por = elegir y confiar en algo",
+      "verb": "apostar por"
+    },
+    {
+      "id": "verbos-2-034",
+      "sentence": "Aunque el proyecto parecía prometedor, carecía ___ financiación suficiente para salir adelante.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "carecer de = no tener algo",
+      "verb": "carecer de"
+    },
+    {
+      "id": "verbos-2-035",
+      "sentence": "Tras largas negociaciones, la dirección accedió por fin ___ las demandas salariales de los trabajadores.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "acceder a = consentir, aceptar",
+      "verb": "acceder a"
+    },
+    {
+      "id": "verbos-2-036",
+      "sentence": "Llevábamos horas buscando el error en el código cuando por fin dimos ___ la solución.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "dar con = encontrar",
+      "verb": "dar con"
+    },
+    {
+      "id": "verbos-2-037",
+      "sentence": "Quiero felicitaros ___ el excelente trabajo que habéis hecho en la organización del congreso.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "felicitar a alguien por algo",
+      "verb": "felicitar por"
+    },
+    {
+      "id": "verbos-2-038",
+      "sentence": "Después de tantos rechazos, se había resignado ___ trabajar en algo que no le apasionaba.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "resignarse a + infinitivo = aceptar algo inevitable",
+      "verb": "resignarse a"
+    },
+    {
+      "id": "verbos-2-039",
+      "sentence": "Nunca pensé que mi hijo llegaría a involucrarse ___ política, pero ahora es concejal.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "involucrarse en = participar activamente",
+      "verb": "involucrarse en"
+    },
+    {
+      "id": "verbos-2-040",
+      "sentence": "Si las negociaciones fracasan, la empresa recurrirá ___ los tribunales para defender sus derechos.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "recurrir a = acudir a alguien o algo",
+      "verb": "recurrir a"
+    },
+    {
+      "id": "verbos-2-041",
+      "sentence": "Las tensiones entre ambos países podrían desembocar ___ un conflicto armado si nadie interviene.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "desembocar en = terminar en, conducir a",
+      "verb": "desembocar en"
+    },
+    {
+      "id": "verbos-2-042",
+      "sentence": "No quiso arriesgarse ___ perder el vuelo, así que salió hacia el aeropuerto con tres horas de antelación.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "arriesgarse a + infinitivo",
+      "verb": "arriesgarse a"
+    },
+    {
+      "id": "verbos-2-043",
+      "sentence": "Si tuviera que elegir entre los dos candidatos, me inclinaría ___ el que tiene más experiencia.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "inclinarse por = preferir una opción",
+      "verb": "inclinarse por"
+    },
+    {
+      "id": "verbos-2-044",
+      "sentence": "Los niños se encariñaron tanto ___ el perro de acogida que al final decidimos adoptarlo.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "encariñarse con = tomar cariño a alguien",
+      "verb": "encariñarse con"
+    },
+    {
+      "id": "verbos-2-045",
+      "sentence": "Antes de ser contratados, todos los candidatos deberán someterse ___ una prueba psicotécnica.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "someterse a una prueba, un tratamiento",
+      "verb": "someterse a"
+    },
+    {
+      "id": "verbos-2-046",
+      "sentence": "Siempre se jacta ___ haber estudiado en el extranjero, aunque solo pasó allí un semestre.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "jactarse de = presumir de algo",
+      "verb": "jactarse de"
+    },
+    {
+      "id": "verbos-2-047",
+      "sentence": "La película se basa ___ hechos reales ocurridos en un pequeño pueblo de Asturias en los años cuarenta.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "basarse en = tener como fundamento",
+      "verb": "basarse en"
+    },
+    {
+      "id": "verbos-2-048",
+      "sentence": "El juez consideró que el alcalde había abusado ___ su poder para favorecer a sus amigos.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "abusar de = usar algo en exceso o mal",
+      "verb": "abusar de"
+    },
+    {
+      "id": "verbos-2-049",
+      "sentence": "Las autoridades tienen la obligación de velar ___ la seguridad de todos los ciudadanos.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "velar por = cuidar, proteger",
+      "verb": "velar por"
+    },
+    {
+      "id": "verbos-2-050",
+      "sentence": "Desde que empezó a correr maratones, se ha obsesionado ___ mejorar sus marcas personales.",
+      "answers": [
+        "con",
+        "por"
+      ],
+      "explanation": "obsesionarse con (o por) algo",
+      "verb": "obsesionarse con"
+    }
+  ]
+}

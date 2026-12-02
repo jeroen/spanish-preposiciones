@@ -1,0 +1,649 @@
+{
+  "id": "adjetivos-sustantivos",
+  "title": "Adjetivos y sustantivos con preposición",
+  "description": "Adjetivos y sustantivos que exigen una preposición fija: acostumbrado a, harto de, interesado en, contento con, preocupado por, útil para.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones",
+  "rules": [
+    {
+      "title": "Con a",
+      "items": [
+        {
+          "rule": "**acostumbrado a**",
+          "examples": [
+            "Estoy **acostumbrado a** madrugar."
+          ]
+        },
+        {
+          "rule": "**dispuesto a**",
+          "examples": [
+            "¿Estás **dispuesto a** ayudarnos?"
+          ]
+        },
+        {
+          "rule": "**aficionado a**",
+          "examples": [
+            "Es muy **aficionado al** cine."
+          ]
+        },
+        {
+          "rule": "**parecido a** / **fiel a** / **alérgico a** / **adicto a**",
+          "examples": [
+            "Eres muy **parecida a** tu madre."
+          ]
+        },
+        {
+          "rule": "**el derecho a** / **la respuesta a** / **la llegada a**",
+          "examples": [
+            "Tienes **derecho a** un abogado."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con de",
+      "items": [
+        {
+          "rule": "**harto de** / **cansado de**",
+          "examples": [
+            "Estoy **harta de** esperar."
+          ]
+        },
+        {
+          "rule": "**capaz de** / **seguro de** / **consciente de**",
+          "examples": [
+            "No soy **capaz de** dormir con ruido."
+          ]
+        },
+        {
+          "rule": "**orgulloso de** / **responsable de** / **lleno de**",
+          "examples": [
+            "Estoy **orgulloso de** ti."
+          ]
+        },
+        {
+          "rule": "**las ganas de** / **la culpa de** / **la intención de** / **la obligación de**",
+          "examples": [
+            "Tengo **ganas de** verte."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con en",
+      "items": [
+        {
+          "rule": "**interesado en** / **experto en** / **especializado en** / **licenciado en**",
+          "examples": [
+            "Es **experta en** marketing."
+          ]
+        },
+        {
+          "rule": "**la confianza en** / **la fe en** / **la participación en**",
+          "examples": [
+            "Tengo **confianza en** ti."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con con",
+      "items": [
+        {
+          "rule": "**contento con** / **amable con** / **casado con**",
+          "examples": [
+            "Fue muy **amable con** nosotros."
+          ]
+        },
+        {
+          "rule": "**comprometido con** / **obsesionado con**",
+          "examples": [
+            "Está **comprometida con** su trabajo."
+          ]
+        },
+        {
+          "rule": "**la relación con** / **el encuentro con**",
+          "examples": [
+            "Tengo buena **relación con** mis vecinos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con por",
+      "items": [
+        {
+          "rule": "**preocupado por** / **conocido por**",
+          "examples": [
+            "Está **preocupado por** el examen."
+          ]
+        },
+        {
+          "rule": "**la preocupación por** / **la fascinación por** / **la lucha por**",
+          "examples": [
+            "Siente **fascinación por** la historia."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con para",
+      "items": [
+        {
+          "rule": "**apto para** / **útil para** / **necesario para** / **bueno para** / **ideal para**",
+          "examples": [
+            "La fruta es **buena para** la salud."
+          ]
+        },
+        {
+          "rule": "**preparado para**",
+          "examples": [
+            "¿Estás **preparada para** el viaje?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con dos opciones correctas",
+      "items": [
+        {
+          "rule": "**miedo a/de**, **satisfecho con/de**, **interés por/en**, **amor por/a**, **apasionado de/por**, **solución a/para**, **entrada en/a**",
+          "examples": [
+            "Tengo **miedo a** / **de** los perros."
+          ]
+        },
+        {
+          "rule": "**la diferencia entre** A y B",
+          "examples": [
+            "¿Cuál es la **diferencia entre** los dos?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Consejos",
+      "items": [
+        {
+          "rule": "El sustantivo suele conservar la preposición del verbo o adjetivo: **tener miedo a/de**, **tener ganas de**, **tener derecho a**.",
+          "examples": [
+            "Tengo **miedo de** perderme."
+          ]
+        },
+        {
+          "rule": "Verbo y adjetivo pueden cambiar de preposición: **interesarse por**, pero **interesado en**; **preocuparse por** y **preocupado por**.",
+          "examples": [
+            "Me intereso **por** el arte. Estoy **interesado en** el arte."
+          ]
+        },
+        {
+          "rule": "Recuerda las contracciones: **a + el = al**, **de + el = del**.",
+          "examples": [
+            "Soy alérgico **al** polen."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "adjetivos-sustantivos-001",
+      "sentence": "Después de tres años en Noruega, ya estoy acostumbrada ___ los inviernos largos y oscuros.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "acostumbrado a + algo: hábito adquirido",
+      "verb": "acostumbrado a"
+    },
+    {
+      "id": "adjetivos-sustantivos-002",
+      "sentence": "Estoy harto ___ que mis vecinos pongan la música a todo volumen cada noche.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "harto de: cansancio, hartazgo",
+      "verb": "harto de"
+    },
+    {
+      "id": "adjetivos-sustantivos-003",
+      "sentence": "¿Estarías interesada ___ participar en un intercambio de idiomas los jueves por la tarde?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "interesado en + infinitivo/sustantivo",
+      "verb": "interesado en"
+    },
+    {
+      "id": "adjetivos-sustantivos-004",
+      "sentence": "Entiendo tu preocupación ___ tu hijo, pero ya es mayor de edad y sabe lo que hace.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "la preocupación por: causa de la inquietud",
+      "verb": "preocupación por"
+    },
+    {
+      "id": "adjetivos-sustantivos-005",
+      "sentence": "Esta aplicación es muy útil ___ aprender vocabulario mientras viajas en el metro.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "útil para: finalidad",
+      "verb": "útil para"
+    },
+    {
+      "id": "adjetivos-sustantivos-006",
+      "sentence": "Los alumnos están muy contentos ___ la nueva profesora de inglés.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "contento con alguien/algo",
+      "verb": "contento con"
+    },
+    {
+      "id": "adjetivos-sustantivos-007",
+      "sentence": "Mi hermano pequeño tiene miedo ___ la oscuridad y duerme con la luz encendida.",
+      "answers": [
+        "a",
+        "de"
+      ],
+      "explanation": "miedo a / miedo de: ambas son correctas",
+      "verb": "miedo a/de"
+    },
+    {
+      "id": "adjetivos-sustantivos-008",
+      "sentence": "Todos los trabajadores tienen derecho ___ treinta días de vacaciones pagadas al año.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "el derecho a: aquello que corresponde",
+      "verb": "derecho a"
+    },
+    {
+      "id": "adjetivos-sustantivos-009",
+      "sentence": "No sé si seré capaz ___ terminar el informe antes del viernes.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "capaz de + infinitivo: capacidad",
+      "verb": "capaz de"
+    },
+    {
+      "id": "adjetivos-sustantivos-010",
+      "sentence": "Tengo plena confianza ___ ti; sé que tomarás la decisión correcta.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "la confianza en alguien",
+      "verb": "confianza en"
+    },
+    {
+      "id": "adjetivos-sustantivos-011",
+      "sentence": "¿Qué tal es tu relación ___ tus suegros? ¿Os lleváis bien?",
+      "answers": [
+        "con"
+      ],
+      "explanation": "la relación con alguien",
+      "verb": "relación con"
+    },
+    {
+      "id": "adjetivos-sustantivos-012",
+      "sentence": "Esta región de La Rioja es conocida ___ sus excelentes vinos tintos.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "conocido por: motivo de la fama",
+      "verb": "conocido por"
+    },
+    {
+      "id": "adjetivos-sustantivos-013",
+      "sentence": "¿Cuál es la diferencia ___ «ser» y «estar» cuando hablamos de estados de ánimo?",
+      "answers": [
+        "entre"
+      ],
+      "explanation": "la diferencia entre dos cosas",
+      "verb": "diferencia entre"
+    },
+    {
+      "id": "adjetivos-sustantivos-014",
+      "sentence": "El médico dijo que no era apto ___ el servicio militar por sus problemas de espalda.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "apto para: adecuado para una función",
+      "verb": "apto para"
+    },
+    {
+      "id": "adjetivos-sustantivos-015",
+      "sentence": "Mis padres están muy orgullosos ___ que haya terminado la carrera con buenas notas.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "orgulloso de (que + subjuntivo)",
+      "verb": "orgulloso de"
+    },
+    {
+      "id": "adjetivos-sustantivos-016",
+      "sentence": "Tu hermano es muy parecido ___ tu padre: tienen los mismos ojos y la misma sonrisa.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "parecido a: semejanza",
+      "verb": "parecido a"
+    },
+    {
+      "id": "adjetivos-sustantivos-017",
+      "sentence": "Lleva veinte años casada ___ un músico argentino al que conoció en Buenos Aires.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "casado con alguien",
+      "verb": "casado con"
+    },
+    {
+      "id": "adjetivos-sustantivos-018",
+      "sentence": "Mi prima es licenciada ___ Bellas Artes, pero ahora trabaja como diseñadora web.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "licenciado en + disciplina",
+      "verb": "licenciado en"
+    },
+    {
+      "id": "adjetivos-sustantivos-019",
+      "sentence": "Su amor ___ los animales la llevó a estudiar Veterinaria en la universidad.",
+      "answers": [
+        "por",
+        "a",
+        "hacia"
+      ],
+      "explanation": "el amor por/a/hacia algo",
+      "verb": "amor por/a"
+    },
+    {
+      "id": "adjetivos-sustantivos-020",
+      "sentence": "¿Quién es el responsable ___ la seguridad en este edificio?",
+      "answers": [
+        "de"
+      ],
+      "explanation": "responsable de: a cargo de algo",
+      "verb": "responsable de"
+    },
+    {
+      "id": "adjetivos-sustantivos-021",
+      "sentence": "Los expertos todavía no han encontrado una solución ___ este problema.",
+      "answers": [
+        "a",
+        "para"
+      ],
+      "explanation": "la solución a/para un problema",
+      "verb": "solución a/para"
+    },
+    {
+      "id": "adjetivos-sustantivos-022",
+      "sentence": "No estoy dispuesta ___ trabajar los fines de semana sin cobrar horas extra.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "dispuesto a + infinitivo: voluntad",
+      "verb": "dispuesto a"
+    },
+    {
+      "id": "adjetivos-sustantivos-023",
+      "sentence": "Ojalá el nuevo jefe sea más amable ___ los becarios que el anterior.",
+      "answers": [
+        "con",
+        "para con"
+      ],
+      "explanation": "amable con alguien",
+      "verb": "amable con"
+    },
+    {
+      "id": "adjetivos-sustantivos-024",
+      "sentence": "Busco un abogado especializado ___ derecho laboral que me pueda asesorar.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "especializado en un campo",
+      "verb": "especializado en"
+    },
+    {
+      "id": "adjetivos-sustantivos-025",
+      "sentence": "Tengo muchísimas ganas ___ que lleguen las vacaciones de verano.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "tener ganas de: deseo",
+      "verb": "ganas de"
+    },
+    {
+      "id": "adjetivos-sustantivos-026",
+      "sentence": "Mi madre está muy preocupada ___ la salud de mi abuelo desde que se cayó.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "preocupado por: causa de la inquietud",
+      "verb": "preocupado por"
+    },
+    {
+      "id": "adjetivos-sustantivos-027",
+      "sentence": "¿Estás preparado ___ el examen de conducir de mañana?",
+      "answers": [
+        "para"
+      ],
+      "explanation": "preparado para: listo para algo",
+      "verb": "preparado para"
+    },
+    {
+      "id": "adjetivos-sustantivos-028",
+      "sentence": "Es una empresa muy comprometida ___ el medio ambiente y el comercio justo.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "comprometido con una causa",
+      "verb": "comprometido con"
+    },
+    {
+      "id": "adjetivos-sustantivos-029",
+      "sentence": "La llegada ___ aeropuerto está prevista para las once y media de la noche.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "la llegada a un lugar (a + el = al)",
+      "verb": "llegada a"
+    },
+    {
+      "id": "adjetivos-sustantivos-030",
+      "sentence": "Desde que visitó México, siente un gran interés ___ la cultura azteca.",
+      "answers": [
+        "por",
+        "en"
+      ],
+      "explanation": "el interés por/en algo",
+      "verb": "interés por/en"
+    },
+    {
+      "id": "adjetivos-sustantivos-031",
+      "sentence": "No te sientas mal: tú no tienes la culpa ___ lo que ha pasado.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "tener la culpa de algo",
+      "verb": "culpa de"
+    },
+    {
+      "id": "adjetivos-sustantivos-032",
+      "sentence": "Necesitamos contratar a alguien que sea experto ___ ciberseguridad.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "experto en una materia",
+      "verb": "experto en"
+    },
+    {
+      "id": "adjetivos-sustantivos-033",
+      "sentence": "¿Quedaste satisfecho ___ el servicio que te dieron en el hotel?",
+      "answers": [
+        "con",
+        "de"
+      ],
+      "explanation": "satisfecho con/de: ambas son correctas",
+      "verb": "satisfecho con/de"
+    },
+    {
+      "id": "adjetivos-sustantivos-034",
+      "sentence": "Reconozco que soy adicta ___ café: no puedo empezar el día sin una taza.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "adicto a algo (a + el = al)",
+      "verb": "adicto a"
+    },
+    {
+      "id": "adjetivos-sustantivos-035",
+      "sentence": "Desde niña he sentido una gran fascinación ___ las culturas antiguas.",
+      "answers": [
+        "por",
+        "hacia"
+      ],
+      "explanation": "la fascinación por algo",
+      "verb": "fascinación por"
+    },
+    {
+      "id": "adjetivos-sustantivos-036",
+      "sentence": "Dicen que caminar media hora al día es muy bueno ___ la salud.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "bueno para: beneficioso",
+      "verb": "bueno para"
+    },
+    {
+      "id": "adjetivos-sustantivos-037",
+      "sentence": "No era consciente ___ lo tarde que era hasta que miré el reloj.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "consciente de: darse cuenta",
+      "verb": "consciente de"
+    },
+    {
+      "id": "adjetivos-sustantivos-038",
+      "sentence": "A pesar de los malos resultados, la entrenadora nunca perdió la fe ___ su equipo.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "la fe en alguien",
+      "verb": "fe en"
+    },
+    {
+      "id": "adjetivos-sustantivos-039",
+      "sentence": "Últimamente mi hijo está obsesionado ___ los dinosaurios y no habla de otra cosa.",
+      "answers": [
+        "con",
+        "por"
+      ],
+      "explanation": "obsesionado con/por algo",
+      "verb": "obsesionado con/por"
+    },
+    {
+      "id": "adjetivos-sustantivos-040",
+      "sentence": "Mi abuelo es muy aficionado ___ la pesca y sale al río cada domingo.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "aficionado a: gusto por una actividad",
+      "verb": "aficionado a"
+    },
+    {
+      "id": "adjetivos-sustantivos-041",
+      "sentence": "Martín es un apasionado ___ la fotografía de naturaleza desde pequeño.",
+      "answers": [
+        "de",
+        "por"
+      ],
+      "explanation": "apasionado de/por algo",
+      "verb": "apasionado de/por"
+    },
+    {
+      "id": "adjetivos-sustantivos-042",
+      "sentence": "¿Qué documentos son necesarios ___ solicitar la beca de estudios?",
+      "answers": [
+        "para"
+      ],
+      "explanation": "necesario para: finalidad",
+      "verb": "necesario para"
+    },
+    {
+      "id": "adjetivos-sustantivos-043",
+      "sentence": "Todavía no he recibido respuesta ___ mi solicitud de empleo.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "la respuesta a una pregunta o petición",
+      "verb": "respuesta a"
+    },
+    {
+      "id": "adjetivos-sustantivos-044",
+      "sentence": "No tengo ninguna intención ___ pedirle perdón: fue él quien me mintió.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "la intención de + infinitivo",
+      "verb": "intención de"
+    },
+    {
+      "id": "adjetivos-sustantivos-045",
+      "sentence": "La entrada de España ___ la Unión Europea tuvo lugar en 1986.",
+      "answers": [
+        "en",
+        "a"
+      ],
+      "explanation": "la entrada en/a una organización",
+      "verb": "entrada en/a"
+    },
+    {
+      "id": "adjetivos-sustantivos-046",
+      "sentence": "Los periodistas esperaban el encuentro ___ el presidente, que duró apenas veinte minutos.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "el encuentro con alguien",
+      "verb": "encuentro con"
+    },
+    {
+      "id": "adjetivos-sustantivos-047",
+      "sentence": "Al volver de vacaciones, encontramos el buzón lleno ___ cartas y publicidad.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "lleno de: contenido",
+      "verb": "lleno de"
+    },
+    {
+      "id": "adjetivos-sustantivos-048",
+      "sentence": "La lucha ___ la igualdad salarial sigue siendo necesaria hoy en día.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "la lucha por un objetivo",
+      "verb": "lucha por"
+    },
+    {
+      "id": "adjetivos-sustantivos-049",
+      "sentence": "La participación ___ el concurso está abierta a todos los mayores de dieciocho años.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "la participación en una actividad",
+      "verb": "participación en"
+    },
+    {
+      "id": "adjetivos-sustantivos-050",
+      "sentence": "Este parque es ideal ___ hacer un pícnic con niños pequeños.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "ideal para: finalidad",
+      "verb": "ideal para"
+    }
+  ]
+}

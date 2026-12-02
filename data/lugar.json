@@ -1,0 +1,634 @@
+{
+  "id": "lugar",
+  "title": "Preposiciones de lugar",
+  "description": "Preposiciones y locuciones para expresar origen, dirección, ubicación y posición en el espacio.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-las-preposiciones-de-lugar",
+  "rules": [
+    {
+      "title": "Origen: de / desde",
+      "intro": "Indican el punto de partida o la procedencia.",
+      "items": [
+        {
+          "rule": "**de**: procedencia, origen (de + el = **del**)",
+          "examples": [
+            "Mi familia es **de** Galicia.",
+            "Acabo de salir **del** trabajo."
+          ]
+        },
+        {
+          "rule": "**desde**: punto de partida exacto, a menudo con **hasta**",
+          "examples": [
+            "Te llamo **desde** el tren.",
+            "Fuimos **desde** Madrid **hasta** Lisboa en coche."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dirección y destino: a, hacia, para, hasta",
+      "items": [
+        {
+          "rule": "**a**: destino de un movimiento (a + el = **al**)",
+          "examples": [
+            "Mañana vamos **al** cine."
+          ]
+        },
+        {
+          "rule": "**hacia**: dirección, sin indicar si se llega",
+          "examples": [
+            "Caminaba **hacia** la salida."
+          ]
+        },
+        {
+          "rule": "**para**: destino o dirección, sobre todo con salir, partir, ir",
+          "examples": [
+            "Salimos **para** Sevilla a las ocho."
+          ]
+        },
+        {
+          "rule": "**hasta**: límite o punto final del recorrido",
+          "examples": [
+            "Te acompaño **hasta** la puerta."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ubicación y tránsito: en, por, vía",
+      "items": [
+        {
+          "rule": "**en**: lugar donde está algo o alguien",
+          "examples": [
+            "Vivo **en** Barcelona."
+          ]
+        },
+        {
+          "rule": "**por**: lugar aproximado o paso a través de un lugar",
+          "examples": [
+            "Mi hermano vive **por** el centro.",
+            "Pasamos **por** Burgos."
+          ]
+        },
+        {
+          "rule": "**vía**: pasando por (rutas, escalas)",
+          "examples": [
+            "Volamos a Lima **vía** Madrid."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Posición: ante, tras, bajo, sobre, entre",
+      "intro": "Uso más formal o escrito; casi todas tienen una locución equivalente.",
+      "items": [
+        {
+          "rule": "**ante** = delante de, en presencia de",
+          "examples": [
+            "Declaró **ante** el juez."
+          ]
+        },
+        {
+          "rule": "**tras** = detrás de",
+          "examples": [
+            "El sol se ocultó **tras** las montañas."
+          ]
+        },
+        {
+          "rule": "**bajo** = debajo de",
+          "examples": [
+            "Dormimos **bajo** las estrellas."
+          ]
+        },
+        {
+          "rule": "**sobre** = encima de, con o sin contacto",
+          "examples": [
+            "El libro está **sobre** la mesa."
+          ]
+        },
+        {
+          "rule": "**entre**: en medio de dos o más cosas",
+          "examples": [
+            "La farmacia está **entre** el banco y el bar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Locuciones de lugar",
+      "intro": "Se forman con adverbio + de (o a). Con el artículo el: delante **del**, encima **del**…",
+      "items": [
+        {
+          "rule": "**delante de** / **detrás de**; **encima de** / **debajo de**",
+          "examples": [
+            "El coche está **delante de** la casa.",
+            "El gato duerme **debajo de** la cama."
+          ]
+        },
+        {
+          "rule": "**al lado de**, **junto a**; **dentro de** / **fuera de**",
+          "examples": [
+            "Siéntate **junto a** mí.",
+            "Las llaves están **dentro de** la caja."
+          ]
+        },
+        {
+          "rule": "**enfrente de**, **frente a**; **en medio de**; **alrededor de**",
+          "examples": [
+            "El banco está **frente a** la iglesia.",
+            "Bailaban **alrededor de** la hoguera."
+          ]
+        },
+        {
+          "rule": "**a lo largo de**; **cerca de** / **lejos de**",
+          "examples": [
+            "Hay árboles **a lo largo de** la calle.",
+            "Vivo **cerca de** la playa."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Puntos cardinales",
+      "items": [
+        {
+          "rule": "**al norte de**: situación respecto a otro lugar",
+          "examples": [
+            "Francia está **al norte de** España."
+          ]
+        },
+        {
+          "rule": "**en el norte de**: dentro de la zona",
+          "examples": [
+            "Bilbao está **en el norte de** España."
+          ]
+        },
+        {
+          "rule": "**hacia el norte**: dirección; **de norte a sur**: recorrido",
+          "examples": [
+            "Conducimos **hacia el** sur.",
+            "Recorrimos el país **de** norte **a** sur."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos de movimiento con preposición fija",
+      "items": [
+        {
+          "rule": "**llegar a**, **ir a**, **subir a**, **mudarse a**, **dirigirse a/hacia**",
+          "examples": [
+            "Llegamos **al** hotel muy tarde.",
+            "Se dirigió **hacia** la puerta."
+          ]
+        },
+        {
+          "rule": "**entrar en** (en América también entrar a), **pasar por**",
+          "examples": [
+            "Entró **en** la tienda.",
+            "Pasa **por** casa luego."
+          ]
+        },
+        {
+          "rule": "**salir de**, **bajar de**",
+          "examples": [
+            "Bajó **del** tren sin mirar atrás."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lugar-001",
+      "sentence": "Hay bancos y palmeras ___ todo el paseo marítimo, así que es ideal para caminar.",
+      "answers": [
+        "a lo largo de",
+        "por"
+      ],
+      "explanation": "a lo largo de = en toda la extensión"
+    },
+    {
+      "id": "lugar-002",
+      "sentence": "Ojalá que lleguemos ___ Granada antes de que anochezca, porque no me gusta conducir de noche.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "llegar a = destino",
+      "verb": "llegar a"
+    },
+    {
+      "id": "lugar-003",
+      "sentence": "No veo nada de la película porque el señor sentado ___ mí es altísimo.",
+      "answers": [
+        "delante de"
+      ],
+      "explanation": "delante de = en la parte anterior"
+    },
+    {
+      "id": "lugar-004",
+      "sentence": "Salí ___ la oficina muy tarde y ya no quedaba nadie por la calle.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "salir de = punto de partida",
+      "verb": "salir de"
+    },
+    {
+      "id": "lugar-005",
+      "sentence": "El sol se escondió ___ la colina y en pocos minutos se hizo de noche.",
+      "answers": [
+        "tras",
+        "detrás de"
+      ],
+      "explanation": "tras = detrás de"
+    },
+    {
+      "id": "lugar-006",
+      "sentence": "Ella vive en el tercer piso y yo, justo ___ ella, en el segundo.",
+      "answers": [
+        "debajo de"
+      ],
+      "explanation": "debajo de = en un plano inferior"
+    },
+    {
+      "id": "lugar-007",
+      "sentence": "Como la tienda de campaña se había roto, dormimos ___ las estrellas toda la noche.",
+      "answers": [
+        "bajo"
+      ],
+      "explanation": "bajo = debajo de (uso literario o fijo)"
+    },
+    {
+      "id": "lugar-008",
+      "sentence": "Hay una lámpara antigua colgando justo ___ la mesa del comedor.",
+      "answers": [
+        "encima de",
+        "sobre"
+      ],
+      "explanation": "encima de = en un plano superior"
+    },
+    {
+      "id": "lugar-009",
+      "sentence": "Cuando empieza el otoño, muchas aves migratorias vuelan ___ el sur buscando calor.",
+      "answers": [
+        "hacia",
+        "para"
+      ],
+      "explanation": "hacia el sur = dirección"
+    },
+    {
+      "id": "lugar-010",
+      "sentence": "Recorrimos Chile ___ norte a sur en autocaravana durante tres meses.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de norte a sur = recorrido completo"
+    },
+    {
+      "id": "lugar-011",
+      "sentence": "Pasa ___ casa cuando quieras esta semana; siempre tenemos café recién hecho.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "pasar por = visita breve a un lugar",
+      "verb": "pasar por"
+    },
+    {
+      "id": "lugar-012",
+      "sentence": "El ladrón entró ___ la ventana del baño, que alguien había dejado abierta.",
+      "answers": [
+        "por",
+        "a través de"
+      ],
+      "explanation": "por = paso a través de un lugar"
+    },
+    {
+      "id": "lugar-013",
+      "sentence": "Cuando entramos ___ el museo, nos pidieron que dejáramos las mochilas en la consigna.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "entrar en = acceso a un lugar",
+      "verb": "entrar en"
+    },
+    {
+      "id": "lugar-014",
+      "sentence": "El vuelo a Tokio va ___ Fráncfort, así que tendremos una escala de tres horas.",
+      "answers": [
+        "vía",
+        "por"
+      ],
+      "explanation": "vía = pasando por (escala, ruta)"
+    },
+    {
+      "id": "lugar-015",
+      "sentence": "Mi abuela es ___ un pueblecito de Asturias, aunque lleva cuarenta años viviendo en Sevilla.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de = origen, procedencia"
+    },
+    {
+      "id": "lugar-016",
+      "sentence": "Los Pirineos se extienden ___ el mar Cantábrico hasta el Mediterráneo.",
+      "answers": [
+        "desde"
+      ],
+      "explanation": "desde... hasta = extensión entre dos puntos"
+    },
+    {
+      "id": "lugar-017",
+      "sentence": "Mi mejor amiga vive ___ mí, en la otra acera; desde mi ventana veo la suya.",
+      "answers": [
+        "enfrente de",
+        "frente a"
+      ],
+      "explanation": "enfrente de / frente a = en el lado opuesto"
+    },
+    {
+      "id": "lugar-018",
+      "sentence": "Por culpa de la niebla, el avión estuvo dando vueltas ___ el aeropuerto antes de aterrizar.",
+      "answers": [
+        "sobre",
+        "por encima de"
+      ],
+      "explanation": "sobre = por encima, sin contacto"
+    },
+    {
+      "id": "lugar-019",
+      "sentence": "Guarda la leche ___ la nevera, que con este calor se estropea enseguida.",
+      "answers": [
+        "dentro de",
+        "en"
+      ],
+      "explanation": "dentro de = en el interior"
+    },
+    {
+      "id": "lugar-020",
+      "sentence": "Cuando salgas ___ metro, gira a la derecha y verás el museo enseguida.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "salir de + el = del: punto de partida",
+      "verb": "salir de"
+    },
+    {
+      "id": "lugar-021",
+      "sentence": "Sevilla está ___ sur de Madrid, a unas dos horas y media en AVE.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "al sur de = situación relativa"
+    },
+    {
+      "id": "lugar-022",
+      "sentence": "Hacía tanto calor dentro que decidimos cenar ___ casa, en el jardín.",
+      "answers": [
+        "fuera de"
+      ],
+      "explanation": "fuera de = en el exterior"
+    },
+    {
+      "id": "lugar-023",
+      "sentence": "Mientras sigas viviendo ___ mi techo, tendrás que respetar las normas de esta casa.",
+      "answers": [
+        "bajo"
+      ],
+      "explanation": "bajo mi techo = expresión fija con bajo"
+    },
+    {
+      "id": "lugar-024",
+      "sentence": "Para ir a Portugal pasamos ___ Salamanca y aprovechamos para comer allí.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "pasar por = tránsito por un lugar",
+      "verb": "pasar por"
+    },
+    {
+      "id": "lugar-025",
+      "sentence": "Los turistas paseaban ___ el casco antiguo sacando fotos de cada rincón.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por = movimiento dentro de un espacio"
+    },
+    {
+      "id": "lugar-026",
+      "sentence": "El hotel está muy ___ la playa: en dos minutos andando ya estás en el agua.",
+      "answers": [
+        "cerca de"
+      ],
+      "explanation": "cerca de = a poca distancia"
+    },
+    {
+      "id": "lugar-027",
+      "sentence": "Ten cuidado al bajar ___ autobús, que el escalón es muy alto.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "bajar de + el = del: salida de un vehículo",
+      "verb": "bajar de"
+    },
+    {
+      "id": "lugar-028",
+      "sentence": "___ lo alto de la torre se ve toda la ciudad, e incluso la sierra en los días claros.",
+      "answers": [
+        "desde"
+      ],
+      "explanation": "desde = punto de origen de la vista"
+    },
+    {
+      "id": "lugar-029",
+      "sentence": "La tienda que buscas está ___ el banco y la panadería, así que no tiene pérdida.",
+      "answers": [
+        "entre"
+      ],
+      "explanation": "entre = en medio de dos cosas"
+    },
+    {
+      "id": "lugar-030",
+      "sentence": "Mi casa está muy ___ la oficina: tardo una hora y media en llegar cada día.",
+      "answers": [
+        "lejos de"
+      ],
+      "explanation": "lejos de = a mucha distancia"
+    },
+    {
+      "id": "lugar-031",
+      "sentence": "Desde que se mudó ___ Valencia, mi hermana va a la playa casi todos los días.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "mudarse a = destino",
+      "verb": "mudarse a"
+    },
+    {
+      "id": "lugar-032",
+      "sentence": "Escóndete ___ la puerta y, cuando entre tu padre, gritamos todos «¡sorpresa!».",
+      "answers": [
+        "detrás de",
+        "tras"
+      ],
+      "explanation": "detrás de = en la parte posterior"
+    },
+    {
+      "id": "lugar-033",
+      "sentence": "Hay un restaurante muy bueno ___ el hotel, justo en la acera de enfrente.",
+      "answers": [
+        "frente a"
+      ],
+      "explanation": "frente a = en el lado opuesto"
+    },
+    {
+      "id": "lugar-034",
+      "sentence": "Galicia está ___ Portugal; por eso el gallego y el portugués se parecen tanto.",
+      "answers": [
+        "al norte de"
+      ],
+      "explanation": "al norte de = situación relativa a otro lugar"
+    },
+    {
+      "id": "lugar-035",
+      "sentence": "En verano hace mucho más calor ___ el sur de España que en Asturias.",
+      "answers": [
+        "en",
+        "por"
+      ],
+      "explanation": "en el sur = zona dentro del país"
+    },
+    {
+      "id": "lugar-036",
+      "sentence": "Desde la estación ___ el hotel hay apenas diez minutos andando, así que no cojas taxi.",
+      "answers": [
+        "hasta",
+        "a"
+      ],
+      "explanation": "desde... hasta: límite o punto final"
+    },
+    {
+      "id": "lugar-037",
+      "sentence": "Cuando llegues ___ aeropuerto, mándame un mensaje para que vaya a recogerte.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "llegar a + el = al: destino",
+      "verb": "llegar a"
+    },
+    {
+      "id": "lugar-038",
+      "sentence": "Andorra es un país pequeño que está ___ España y Francia, en pleno Pirineo.",
+      "answers": [
+        "entre"
+      ],
+      "explanation": "entre = en medio de dos lugares"
+    },
+    {
+      "id": "lugar-039",
+      "sentence": "Nos subimos ___ un taxi y le pedimos al conductor que fuera lo más rápido posible.",
+      "answers": [
+        "a",
+        "en"
+      ],
+      "explanation": "subir(se) a = entrar en un vehículo",
+      "verb": "subir a"
+    },
+    {
+      "id": "lugar-040",
+      "sentence": "La ambulancia se dirigió ___ hospital más cercano a toda velocidad.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "dirigirse a + el = al: destino",
+      "verb": "dirigirse a"
+    },
+    {
+      "id": "lugar-041",
+      "sentence": "Mis primos vienen ___ Argentina el lunes y se quedarán con nosotros un mes.",
+      "answers": [
+        "de",
+        "desde"
+      ],
+      "explanation": "de/desde = origen del viaje"
+    },
+    {
+      "id": "lugar-042",
+      "sentence": "Un camión se quedó parado ___ la carretera y nadie podía adelantarlo.",
+      "answers": [
+        "en medio de",
+        "en"
+      ],
+      "explanation": "en medio de = en el centro de algo"
+    },
+    {
+      "id": "lugar-043",
+      "sentence": "Te espero ___ la cafetería de la esquina a las cinco, ¿vale?",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en = ubicación"
+    },
+    {
+      "id": "lugar-044",
+      "sentence": "El barco se dirigía ___ la costa cuando de repente se desató la tormenta.",
+      "answers": [
+        "hacia",
+        "a"
+      ],
+      "explanation": "dirigirse hacia/a = dirección",
+      "verb": "dirigirse hacia"
+    },
+    {
+      "id": "lugar-045",
+      "sentence": "Cuando vio a la policía, el ladrón echó a correr ___ el río, pero lo alcanzaron antes de llegar.",
+      "answers": [
+        "hacia",
+        "para"
+      ],
+      "explanation": "hacia = dirección sin llegar al destino"
+    },
+    {
+      "id": "lugar-046",
+      "sentence": "Salimos ___ la playa a las siete de la mañana para evitar el tráfico.",
+      "answers": [
+        "para",
+        "hacia"
+      ],
+      "explanation": "salir para/hacia: dirección, destino"
+    },
+    {
+      "id": "lugar-047",
+      "sentence": "Cuando éramos pequeños, íbamos andando ___ colegio todos los días, lloviera o no.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "ir a + el = al: destino",
+      "verb": "ir a"
+    },
+    {
+      "id": "lugar-048",
+      "sentence": "Los niños se sentaron ___ la hoguera, formando un círculo, para contar historias de miedo.",
+      "answers": [
+        "alrededor de"
+      ],
+      "explanation": "alrededor de = rodeando algo"
+    },
+    {
+      "id": "lugar-049",
+      "sentence": "El acusado tuvo que declarar ___ el juez durante más de dos horas.",
+      "answers": [
+        "ante"
+      ],
+      "explanation": "ante = en presencia de, delante de"
+    },
+    {
+      "id": "lugar-050",
+      "sentence": "Siéntate ___ mí, que hay una silla libre a mi izquierda.",
+      "answers": [
+        "al lado de",
+        "junto a"
+      ],
+      "explanation": "al lado de / junto a = contiguo"
+    }
+  ]
+}

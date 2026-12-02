@@ -1,0 +1,746 @@
+{
+  "id": "locuciones",
+  "title": "Locuciones preposicionales",
+  "description": "Locuciones preposicionales frecuentes de causa, finalidad, concesión, condición, sustitución, tema, medio, tiempo y oposición.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-las-locuciones-preposicionales",
+  "rules": [
+    {
+      "title": "Causa",
+      "items": [
+        {
+          "rule": "**a causa de** (= por): causa neutra",
+          "examples": [
+            "Cerraron la carretera **a causa de** la nieve."
+          ]
+        },
+        {
+          "rule": "**debido a** (= a causa de): registro formal",
+          "examples": [
+            "El vuelo se canceló **debido a** la niebla."
+          ]
+        },
+        {
+          "rule": "**por culpa de** (= a causa de): causa negativa",
+          "examples": [
+            "Perdimos el tren **por culpa del** tráfico."
+          ]
+        },
+        {
+          "rule": "**gracias a** (= por): causa positiva",
+          "examples": [
+            "Aprobé **gracias a** tu ayuda."
+          ]
+        },
+        {
+          "rule": "**a raíz de** (= como consecuencia de): origen de algo",
+          "examples": [
+            "**A raíz del** accidente, cambiaron las normas."
+          ]
+        },
+        {
+          "rule": "**con motivo de** (= por, con ocasión de): ocasión o motivo",
+          "examples": [
+            "Hubo fuegos artificiales **con motivo de** la fiesta."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Finalidad",
+      "items": [
+        {
+          "rule": "**a fin de** (= para)",
+          "examples": [
+            "Llamé antes **a fin de** confirmar la cita."
+          ]
+        },
+        {
+          "rule": "**con el fin de** (= para)",
+          "examples": [
+            "Ahorra **con el fin de** comprarse un piso."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Concesión",
+      "items": [
+        {
+          "rule": "**a pesar de** (= pese a)",
+          "examples": [
+            "Salimos **a pesar de** la lluvia."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Condición",
+      "items": [
+        {
+          "rule": "**en caso de** (= si hay)",
+          "examples": [
+            "**En caso de** emergencia, llame al 112."
+          ]
+        },
+        {
+          "rule": "**a falta de** (= si no hay, sin)",
+          "examples": [
+            "**A falta de** azúcar, usé miel."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sustitución, intercambio y excepción",
+      "items": [
+        {
+          "rule": "**en lugar de** (= en vez de)",
+          "examples": [
+            "Tomé un zumo **en lugar de** café."
+          ]
+        },
+        {
+          "rule": "**en vez de** (= en lugar de)",
+          "examples": [
+            "**En vez de** quejarte, ayúdame."
+          ]
+        },
+        {
+          "rule": "**a cambio de** (= por, como pago)",
+          "examples": [
+            "Te lo dejo **a cambio de** un favor."
+          ]
+        },
+        {
+          "rule": "**a excepción de** (= excepto, salvo)",
+          "examples": [
+            "Vinieron todos **a excepción de** Luis."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Referencia o tema",
+      "items": [
+        {
+          "rule": "**con respecto a / respecto a / respecto de** (= sobre)",
+          "examples": [
+            "**Con respecto a** tu pregunta, no lo sé."
+          ]
+        },
+        {
+          "rule": "**en cuanto a** (= sobre)",
+          "examples": [
+            "**En cuanto al** precio, es razonable."
+          ]
+        },
+        {
+          "rule": "**en relación con** (= sobre)",
+          "examples": [
+            "Tengo una duda **en relación con** el contrato."
+          ]
+        },
+        {
+          "rule": "**en torno a** (= alrededor de, sobre)",
+          "examples": [
+            "El debate giró **en torno a** la vivienda."
+          ]
+        },
+        {
+          "rule": "**de acuerdo con** (= según, conforme a)",
+          "examples": [
+            "Actuamos **de acuerdo con** la ley."
+          ]
+        },
+        {
+          "rule": "**en función de** (= según, dependiendo de)",
+          "examples": [
+            "El precio varía **en función de** la temporada."
+          ]
+        },
+        {
+          "rule": "**a la hora de** (= al, en el momento de)",
+          "examples": [
+            "**A la hora de** pagar, nadie tenía efectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Medio, agente y compañía",
+      "items": [
+        {
+          "rule": "**por medio de** (= mediante)",
+          "examples": [
+            "Lo supe **por medio de** un amigo."
+          ]
+        },
+        {
+          "rule": "**a través de** (= mediante, por)",
+          "examples": [
+            "Lo compré **a través de** internet."
+          ]
+        },
+        {
+          "rule": "**por parte de** (= de, hecho por)",
+          "examples": [
+            "Hubo quejas **por parte de** los clientes."
+          ]
+        },
+        {
+          "rule": "**en manos de** (= bajo el control de)",
+          "examples": [
+            "El caso está **en manos de** la policía."
+          ]
+        },
+        {
+          "rule": "**junto con** (= con, además de)",
+          "examples": [
+            "Envió la carta **junto con** el paquete."
+          ]
+        },
+        {
+          "rule": "**a costa de** (= aprovechándose de, con el sacrificio de)",
+          "examples": [
+            "Vive **a costa de** sus padres."
+          ]
+        },
+        {
+          "rule": "**en busca de** (= buscando)",
+          "examples": [
+            "Salieron **en busca de** trabajo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tiempo",
+      "items": [
+        {
+          "rule": "**al cabo de** (= después de, tras)",
+          "examples": [
+            "**Al cabo de** una hora, llegó."
+          ]
+        },
+        {
+          "rule": "**a partir de** (= desde)",
+          "examples": [
+            "**A partir de** mañana, empiezo a las ocho."
+          ]
+        },
+        {
+          "rule": "**a lo largo de** (= durante todo)",
+          "examples": [
+            "**A lo largo del** año viajó mucho."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Oposición y apoyo",
+      "items": [
+        {
+          "rule": "**a favor de** (= en apoyo de)",
+          "examples": [
+            "Votó **a favor de** la propuesta."
+          ]
+        },
+        {
+          "rule": "**en contra de** (= contra)",
+          "examples": [
+            "Está **en contra de** la reforma."
+          ]
+        },
+        {
+          "rule": "**frente a** (= ante, contra)",
+          "examples": [
+            "Hay que unirse **frente a** la crisis."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "locuciones-001",
+      "sentence": "___ pesar del cansancio, terminamos el informe antes de la reunión del viernes.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a pesar de = concesión (pese a).",
+      "verb": "a pesar de"
+    },
+    {
+      "id": "locuciones-002",
+      "sentence": "El partido se suspendió ___ la intensa lluvia que cayó durante toda la tarde.",
+      "answers": [
+        "a causa de",
+        "debido a",
+        "por culpa de",
+        "por"
+      ],
+      "explanation": "Causa: a causa de, debido a, por culpa de.",
+      "verb": "a causa de"
+    },
+    {
+      "id": "locuciones-003",
+      "sentence": "Debido ___ retraso del vuelo, perdimos la conexión a Lisboa y tuvimos que dormir en Madrid.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "debido a + el = debido al (causa).",
+      "verb": "debido a"
+    },
+    {
+      "id": "locuciones-004",
+      "sentence": "Muchos jóvenes emigran ___ busca de oportunidades laborales que no encuentran en su país.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en busca de = buscando.",
+      "verb": "en busca de"
+    },
+    {
+      "id": "locuciones-005",
+      "sentence": "Con respecto ___ tu propuesta, la directora quiere comentarla contigo mañana por la mañana.",
+      "answers": [
+        "a",
+        "de"
+      ],
+      "explanation": "con respecto a (o de) = sobre, referencia.",
+      "verb": "con respecto a"
+    },
+    {
+      "id": "locuciones-006",
+      "sentence": "Todos los empleados, ___ el director, que estaba de viaje, asistieron a la cena de Navidad.",
+      "answers": [
+        "a excepción de",
+        "excepto",
+        "salvo",
+        "menos",
+        "con excepción de"
+      ],
+      "explanation": "Excepción: a excepción de = excepto, salvo.",
+      "verb": "a excepción de"
+    },
+    {
+      "id": "locuciones-007",
+      "sentence": "El ayuntamiento organizó un concierto gratuito con motivo ___ las fiestas del barrio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "con motivo de = por la ocasión de.",
+      "verb": "con motivo de"
+    },
+    {
+      "id": "locuciones-008",
+      "sentence": "La empresa ha decidido contratar a cinco personas más ___ fin de reducir los tiempos de espera.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a fin de = para (finalidad).",
+      "verb": "a fin de"
+    },
+    {
+      "id": "locuciones-009",
+      "sentence": "___ caso de duda, consulte a su médico o farmacéutico antes de tomar este medicamento.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en caso de = condición (si hay).",
+      "verb": "en caso de"
+    },
+    {
+      "id": "locuciones-010",
+      "sentence": "Lo firmé en contra ___ mi voluntad, porque mi jefe insistió muchísimo.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "en contra de = oposición.",
+      "verb": "en contra de"
+    },
+    {
+      "id": "locuciones-011",
+      "sentence": "Hoy he pedido un té ___ un café, porque últimamente no duermo nada bien.",
+      "answers": [
+        "en lugar de",
+        "en vez de"
+      ],
+      "explanation": "Sustitución: en lugar de / en vez de.",
+      "verb": "en lugar de"
+    },
+    {
+      "id": "locuciones-012",
+      "sentence": "Al cabo ___ unos minutos, el profesor volvió al aula con los exámenes corregidos.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "al cabo de = después de (tiempo).",
+      "verb": "al cabo de"
+    },
+    {
+      "id": "locuciones-013",
+      "sentence": "Gracias ___ apoyo de mis padres, pude terminar la carrera sin tener que trabajar.",
+      "answers": [
+        "al"
+      ],
+      "explanation": "gracias a + el = gracias al (causa positiva).",
+      "verb": "gracias a"
+    },
+    {
+      "id": "locuciones-014",
+      "sentence": "Los vecinos se manifestaron a favor ___ la peatonalización del centro histórico de la ciudad.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "a favor de = apoyo.",
+      "verb": "a favor de"
+    },
+    {
+      "id": "locuciones-015",
+      "sentence": "El acusado se enriqueció ___ costa de sus clientes, a quienes engañó durante años.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a costa de = aprovechándose de alguien.",
+      "verb": "a costa de"
+    },
+    {
+      "id": "locuciones-016",
+      "sentence": "___ incendio, utilice las escaleras y no el ascensor, y mantenga la calma.",
+      "answers": [
+        "en caso de"
+      ],
+      "explanation": "Condición: en caso de = si hay.",
+      "verb": "en caso de"
+    },
+    {
+      "id": "locuciones-017",
+      "sentence": "___ lo largo de su carrera, la actriz ha ganado tres premios Goya y un Óscar.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a lo largo de = durante todo un periodo.",
+      "verb": "a lo largo de"
+    },
+    {
+      "id": "locuciones-018",
+      "sentence": "El precio final del viaje varía en función ___ la temporada y del tipo de alojamiento.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "en función de = dependiendo de.",
+      "verb": "en función de"
+    },
+    {
+      "id": "locuciones-019",
+      "sentence": "Te ayudo con la mudanza a cambio ___ que me invites a cenar el sábado.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "a cambio de = como pago o intercambio.",
+      "verb": "a cambio de"
+    },
+    {
+      "id": "locuciones-020",
+      "sentence": "Hemos ampliado el horario de atención ___ reducir las colas de los lunes por la mañana.",
+      "answers": [
+        "para",
+        "a fin de",
+        "con el fin de",
+        "con objeto de",
+        "con la finalidad de"
+      ],
+      "explanation": "Finalidad: para, a fin de, con el fin de.",
+      "verb": "a fin de"
+    },
+    {
+      "id": "locuciones-021",
+      "sentence": "La investigación está ahora en manos ___ la policía judicial, según informó el ministerio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "en manos de = bajo el control de.",
+      "verb": "en manos de"
+    },
+    {
+      "id": "locuciones-022",
+      "sentence": "A la hora ___ elegir piso, lo más importante para nosotros fue la luz natural.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "a la hora de = en el momento de.",
+      "verb": "a la hora de"
+    },
+    {
+      "id": "locuciones-023",
+      "sentence": "El proyecto recibió duras críticas por parte ___ varios expertos en urbanismo y medio ambiente.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "por parte de = indica quién realiza la acción.",
+      "verb": "por parte de"
+    },
+    {
+      "id": "locuciones-024",
+      "sentence": "___ todos sus esfuerzos, no consiguió aprobar el examen de conducir a la primera.",
+      "answers": [
+        "a pesar de",
+        "pese a"
+      ],
+      "explanation": "Concesión: a pesar de = pese a.",
+      "verb": "a pesar de"
+    },
+    {
+      "id": "locuciones-025",
+      "sentence": "A falta ___ un acuerdo definitivo, el gobierno prorrogará los presupuestos del año anterior.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "a falta de = si no hay, sin.",
+      "verb": "a falta de"
+    },
+    {
+      "id": "locuciones-026",
+      "sentence": "La policía todavía no ha dado información ___ relación con el robo del museo.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en relación con = sobre (referencia).",
+      "verb": "en relación con"
+    },
+    {
+      "id": "locuciones-027",
+      "sentence": "Todo el equipo vino a la cena, a excepción ___ Marta, que estaba enferma.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "a excepción de = excepto.",
+      "verb": "a excepción de"
+    },
+    {
+      "id": "locuciones-028",
+      "sentence": "La empresa cerró la fábrica por culpa ___ la mala gestión de sus directivos.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "por culpa de = causa negativa.",
+      "verb": "por culpa de"
+    },
+    {
+      "id": "locuciones-029",
+      "sentence": "Conocí a mi actual socio ___ un amigo común que trabajaba en el mismo sector.",
+      "answers": [
+        "a través de",
+        "por medio de",
+        "gracias a",
+        "por"
+      ],
+      "explanation": "Medio: a través de / por medio de.",
+      "verb": "a través de"
+    },
+    {
+      "id": "locuciones-030",
+      "sentence": "Puedes pagar la matrícula por medio ___ una transferencia bancaria o con tarjeta de crédito.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "por medio de = mediante.",
+      "verb": "por medio de"
+    },
+    {
+      "id": "locuciones-031",
+      "sentence": "Las negociaciones giran en torno ___ la subida salarial y la reducción de la jornada.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "en torno a = sobre, alrededor de un tema.",
+      "verb": "en torno a"
+    },
+    {
+      "id": "locuciones-032",
+      "sentence": "___ tres meses de negociaciones, los sindicatos y la patronal por fin firmaron el acuerdo.",
+      "answers": [
+        "al cabo de",
+        "tras",
+        "después de"
+      ],
+      "explanation": "Tiempo: al cabo de = después de.",
+      "verb": "al cabo de"
+    },
+    {
+      "id": "locuciones-033",
+      "sentence": "El gobierno debe actuar con firmeza frente ___ la crisis energética de este invierno.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "frente a = ante, oposición a un problema.",
+      "verb": "frente a"
+    },
+    {
+      "id": "locuciones-034",
+      "sentence": "___ partir de enero, el transporte público será gratuito para los menores de dieciocho años.",
+      "answers": [
+        "a"
+      ],
+      "explanation": "a partir de = desde (punto de inicio).",
+      "verb": "a partir de"
+    },
+    {
+      "id": "locuciones-035",
+      "sentence": "El ministro, junto ___ su equipo, presentó ayer el nuevo plan de vivienda.",
+      "answers": [
+        "con",
+        "a"
+      ],
+      "explanation": "junto con = en compañía de; junto a también se acepta.",
+      "verb": "junto con"
+    },
+    {
+      "id": "locuciones-036",
+      "sentence": "A raíz ___ escándalo, el presidente del club presentó su dimisión ayer por la tarde.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "a raíz de + el = del (consecuencia).",
+      "verb": "a raíz de"
+    },
+    {
+      "id": "locuciones-037",
+      "sentence": "La mayoría de los vecinos votó ___ la construcción del aparcamiento, porque no quieren perder el parque.",
+      "answers": [
+        "en contra de",
+        "contra"
+      ],
+      "explanation": "Oposición: en contra de = contra.",
+      "verb": "en contra de"
+    },
+    {
+      "id": "locuciones-038",
+      "sentence": "___ cuanto a las vacaciones, todavía no hemos decidido si vamos a la playa o a la montaña.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en cuanto a = sobre (tema).",
+      "verb": "en cuanto a"
+    },
+    {
+      "id": "locuciones-039",
+      "sentence": "Respecto ___ horario de verano, la oficina cerrará a las tres de la tarde.",
+      "answers": [
+        "al",
+        "del"
+      ],
+      "explanation": "respecto a/de + el = al/del (tema).",
+      "verb": "respecto a"
+    },
+    {
+      "id": "locuciones-040",
+      "sentence": "Los precios se fijarán ___ acuerdo con las tarifas oficiales publicadas por el ministerio.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "de acuerdo con = según, conforme a.",
+      "verb": "de acuerdo con"
+    },
+    {
+      "id": "locuciones-041",
+      "sentence": "___ el próximo lunes, la biblioteca abrirá también los domingos por la tarde.",
+      "answers": [
+        "a partir de",
+        "desde"
+      ],
+      "explanation": "Tiempo: a partir de = desde.",
+      "verb": "a partir de"
+    },
+    {
+      "id": "locuciones-042",
+      "sentence": "Los trabajadores protestaron ___ contra de los recortes anunciados por la dirección.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en contra de = oposición.",
+      "verb": "en contra de"
+    },
+    {
+      "id": "locuciones-043",
+      "sentence": "Los ciudadanos pueden presentar la solicitud a través ___ la página web del ayuntamiento.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "a través de = mediante.",
+      "verb": "a través de"
+    },
+    {
+      "id": "locuciones-044",
+      "sentence": "No tengo nada más que decir ___ ese asunto; ya lo he explicado todo en la reunión.",
+      "answers": [
+        "sobre",
+        "acerca de",
+        "respecto a",
+        "respecto de",
+        "con respecto a",
+        "con respecto de",
+        "en cuanto a",
+        "en relación con",
+        "con relación a"
+      ],
+      "explanation": "Tema: con respecto a, en cuanto a, sobre.",
+      "verb": "con respecto a"
+    },
+    {
+      "id": "locuciones-045",
+      "sentence": "Se suspendieron todas las clases a causa ___ la nevada de anoche.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "a causa de = causa.",
+      "verb": "a causa de"
+    },
+    {
+      "id": "locuciones-046",
+      "sentence": "___ vez de quejarte tanto, podrías ayudarnos a preparar la cena de esta noche.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en vez de = sustitución.",
+      "verb": "en vez de"
+    },
+    {
+      "id": "locuciones-047",
+      "sentence": "Preferimos alquilar un coche ___ lugar de viajar en tren, porque es más cómodo con niños.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "en lugar de = sustitución.",
+      "verb": "en lugar de"
+    },
+    {
+      "id": "locuciones-048",
+      "sentence": "Ana se organizó muy bien con el fin ___ poder terminar el máster en un solo año.",
+      "answers": [
+        "de"
+      ],
+      "explanation": "con el fin de = para (finalidad).",
+      "verb": "con el fin de"
+    },
+    {
+      "id": "locuciones-049",
+      "sentence": "Llegamos tarde ___ culpa de un accidente en la autopista de entrada a la ciudad.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por culpa de = causa negativa.",
+      "verb": "por culpa de"
+    },
+    {
+      "id": "locuciones-050",
+      "sentence": "___ respecto a la subida de impuestos, el ministro no quiso hacer declaraciones.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "con respecto a = sobre (tema).",
+      "verb": "con respecto a"
+    }
+  ]
+}

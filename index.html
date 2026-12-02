@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preposiciones B1–B2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  :root {
+    --bg: #fafaf9; --fg: #1c1917; --muted: #78716c; --line: #e7e5e4; --card: #ffffff;
+    --accent: #1d4ed8; --ok: #15803d; --ok-bg: #dcfce7; --bad: #b91c1c; --bad-bg: #fee2e2;
+    --warn: #a16207; --warn-bg: #fef9c3; --shown: #6b21a8; --shown-bg: #f3e8ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1c1917; --fg: #f5f5f4; --muted: #a8a29e; --line: #44403c; --card: #292524;
+      --accent: #93c5fd; --ok: #86efac; --ok-bg: #14532d; --bad: #fca5a5; --bad-bg: #7f1d1d;
+      --warn: #fde047; --warn-bg: #713f12; --shown: #d8b4fe; --shown-bg: #4c1d95;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1c1917; --fg: #f5f5f4; --muted: #a8a29e; --line: #44403c; --card: #292524;
+    --accent: #93c5fd; --ok: #86efac; --ok-bg: #14532d; --bad: #fca5a5; --bad-bg: #7f1d1d;
+    --warn: #fde047; --warn-bg: #713f12; --shown: #d8b4fe; --shown-bg: #4c1d95;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding-block: 24px 80px;
+         padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+  a { color: var(--accent); }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  h3 { font-size: 1rem; margin: 18px 0 6px; }
+  .muted { color: var(--muted); }
+  .small { font-size: .875rem; }
+
+  /* Home */
+  .cats { list-style: none; padding: 0; margin: 20px 0; border-top: 1px solid var(--line); }
+  .cats li { border-bottom: 1px solid var(--line); }
+  .cats a { display: flex; justify-content: space-between; gap: 16px; padding: 12px 4px;
+            text-decoration: none; color: var(--fg); }
+  .cats a:hover { background: var(--card); }
+  .cats .desc { display: block; color: var(--muted); font-size: .875rem; }
+  .cats .score { white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  /* Category */
+  .crumb { font-size: .875rem; margin-bottom: 12px; display: block; }
+  details.rules { background: var(--card); border: 1px solid var(--line); border-radius: 6px;
+                  padding: 4px 16px; margin: 16px 0; }
+  details.rules > summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
+  .rules ul { margin: 4px 0 8px; padding-left: 20px; }
+  .rules li { margin: 4px 0; }
+  .rules .ex { color: var(--muted); font-style: italic; }
+
+  .bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line);
+         display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 0; }
+  .bar .stats { font-variant-numeric: tabular-nums; flex: 1; min-width: 200px; }
+  button { font: inherit; font-size: .875rem; color: var(--fg); background: var(--card);
+           border: 1px solid var(--line); border-radius: 4px; padding: 4px 10px; cursor: pointer; }
+  button:hover { border-color: var(--muted); }
+  label.toggle { font-size: .875rem; display: inline-flex; gap: 6px; align-items: center; }
+
+  ol.ex { list-style: none; padding: 0; margin: 8px 0; counter-reset: n; }
+  ol.ex li { display: grid; grid-template-columns: 2.2em 1fr auto; gap: 4px 8px; align-items: baseline;
+             padding: 8px 0; border-bottom: 1px solid var(--line); }
+  ol.ex li.hidden { display: none; }
+  ol.ex .num { color: var(--muted); font-size: .875rem; text-align: right; font-variant-numeric: tabular-nums; }
+  ol.ex .sent { line-height: 2; min-width: 0; }
+  ol.ex input { font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--muted);
+                border-radius: 3px; padding: 0 4px; width: 6ch; min-width: 6ch; text-align: center; }
+  ol.ex input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  ol.ex li.ok input { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); }
+  ol.ex li.bad input { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
+  ol.ex li.accent input { border-color: var(--warn); background: var(--warn-bg); color: var(--warn); }
+  ol.ex li.shown input { border-color: var(--shown); background: var(--shown-bg); color: var(--shown); }
+  ol.ex .note { grid-column: 2 / 4; font-size: .85rem; color: var(--muted); display: none; }
+  ol.ex li.ok .note, ol.ex li.shown .note, ol.ex li.accent .note, ol.ex li.bad .note { display: block; }
+  ol.ex li.bad .note .expl { display: none; }
+  ol.ex .note .verdict { font-weight: 600; margin-right: 6px; }
+  ol.ex li.ok .verdict { color: var(--ok); }
+  ol.ex li.bad .verdict { color: var(--bad); }
+  ol.ex li.accent .verdict { color: var(--warn); }
+  ol.ex li.shown .verdict { color: var(--shown); }
+  ol.ex .verb { font-weight: 600; color: var(--fg); margin-right: 6px; }
+  ol.ex .reveal { padding: 2px 8px; }
+  .done { margin: 20px 0; padding: 12px 16px; border: 1px solid var(--ok); border-radius: 6px; background: var(--ok-bg); }
+  kbd { font: .8rem ui-monospace, monospace; border: 1px solid var(--line); border-bottom-width: 2px;
+        border-radius: 3px; padding: 0 4px; background: var(--card); }
+</style>
+</head>
+<body>
+<main id="app"><p class="muted">Cargando…</p></main>
+<script>
+"use strict";
+const app = document.getElementById("app");
+const cache = {};
+
+const store = {
+  key: id => "prep:" + id,
+  load(id) { try { return JSON.parse(localStorage.getItem(this.key(id))) || {}; } catch { return {}; } },
+  save(id, s) { try { localStorage.setItem(this.key(id), JSON.stringify(s)); } catch {} },
+  clear(id) { try { localStorage.removeItem(this.key(id)); } catch {} },
+};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const norm = s => s.toLowerCase().replace(/[.,;:!?¿¡]/g, "").replace(/\s+/g, " ").trim();
+const deaccent = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "");
+
+async function getJSON(path) {
+  if (!cache[path]) {
+    const r = await fetch(path);
+    if (!r.ok) throw new Error(path + ": " + r.status);
+    cache[path] = await r.json();
+  }
+  return cache[path];
+}
+
+function check(value, answers) {
+  const v = norm(value);
+  if (!v) return "";
+  if (answers.some(a => norm(a) === v)) return "ok";
+  if (answers.some(a => deaccent(norm(a)) === deaccent(v))) return "accent";
+  return "bad";
+}
+
+async function route() {
+  const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  try {
+    if (id) await renderCategory(id); else await renderHome();
+  } catch (e) {
+    app.innerHTML = `<h1>Error</h1><p>${esc(e.message)}</p>
+      <p class="muted">The app loads its exercises with <code>fetch</code>, which browsers block on <code>file://</code>.
+      Start a local server in this folder, e.g. <code>python3 -m http.server 8000</code>, and open
+      <a href="http://localhost:8000">http://localhost:8000</a>.</p>`;
+  }
+  window.scrollTo(0, 0);
+}
+
+async function renderHome() {
+  document.title = "Preposiciones B1–B2";
+  const ids = await getJSON("data/categories.json");
+  const cats = await Promise.all(ids.map(id => getJSON(`data/${id}.json`).catch(() => null)));
+  const rows = cats.map((c, i) => {
+    if (!c) return `<li><a><span>${esc(ids[i])} <span class="desc">No se pudo cargar data/${esc(ids[i])}.json</span></span></a></li>`;
+    const s = store.load(c.id);
+    const ok = c.exercises.filter(x => s[x.id] && s[x.id].status === "ok").length;
+    return `<li><a href="#${encodeURIComponent(c.id)}">
+      <span>${esc(c.title)}<span class="desc">${esc(c.description || "")}</span></span>
+      <span class="score">${ok} / ${c.exercises.length}</span></a></li>`;
+  }).join("");
+  app.innerHTML = `<h1>Preposiciones B1–B2</h1>
+    <p class="muted">Cada tema empieza con un resumen de las reglas, seguido de ejercicios.
+    Basado en <a href="https://espanol.lingolia.com/es/gramatica/preposiciones">Lingolia</a>.</p>
+    <ul class="cats">${rows}</ul>`;
+}
+
+async function renderCategory(id) {
+  const c = await getJSON(`data/${encodeURIComponent(id)}.json`);
+  document.title = c.title + " · Preposiciones";
+  const state = store.load(c.id);
+  let order = state._order && state._order.length === c.exercises.length ? state._order : c.exercises.map(x => x.id);
+  const byId = Object.fromEntries(c.exercises.map(x => [x.id, x]));
+  if (!order.every(k => byId[k])) order = c.exercises.map(x => x.id);
+  const rulesSeen = !!state._rulesSeen;
+
+  const rules = (c.rules || []).map(sec => `<h3>${md(sec.title)}</h3>
+    ${sec.intro ? `<p>${md(sec.intro)}</p>` : ""}
+    <ul>${(sec.items || []).map(it => `<li>${md(it.rule)}${(it.examples || []).map(e =>
+      `<br><span class="ex">${md(e)}</span>`).join("")}</li>`).join("")}</ul>`).join("");
+
+  app.innerHTML = `<a class="crumb" href="#">← Todos los temas</a>
+    <h1>${esc(c.title)}</h1>
+    <p class="muted">${esc(c.description || "")}
+      ${c.source ? ` <a class="small" href="${esc(c.source)}" target="_blank" rel="noopener">Fuente</a>` : ""}</p>
+    <details class="rules" ${rulesSeen ? "" : "open"}><summary>Reglas</summary>${rules}</details>
+    <h2>Ejercicios</h2>
+    <p class="small muted"><kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente ·
+      <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta</p>
+    <div class="bar">
+      <span class="stats" id="stats"></span>
+      <label class="toggle"><input type="checkbox" id="onlyMistakes"> Solo fallos</label>
+      <button id="shuffle">Barajar</button>
+      <button id="reset">Reiniciar</button>
+    </div>
+    <ol class="ex" id="list"></ol>
+    <div id="done"></div>`;
+
+  app.querySelector("details.rules").addEventListener("toggle", () => {
+    state._rulesSeen = true; store.save(c.id, state);
+  });
+
+  const list = document.getElementById("list");
+  list.innerHTML = order.map((k, i) => {
+    const x = byId[k];
+    const [pre, post] = x.sentence.split("___");
+    return `<li data-id="${esc(x.id)}">
+      <span class="num">${i + 1}</span>
+      <span class="sent">${esc(pre)}<input type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+        aria-label="Respuesta ${i + 1}">${esc(post)}</span>
+      <button class="reveal" tabindex="-1" title="Mostrar la respuesta (Shift+Enter)">Mostrar</button>
+      <div class="note"><span class="verdict"></span>${x.verb ? `<span class="verb">${esc(x.verb)}</span>` : ""}<span class="expl">${esc(x.explanation || "")}</span></div>
+    </li>`;
+  }).join("");
+
+  const items = [...list.children];
+
+  function setStatus(li, status, persist = true) {
+    const x = byId[li.dataset.id];
+    const input = li.querySelector("input");
+    li.classList.remove("ok", "bad", "accent", "shown");
+    if (status) li.classList.add(status);
+    const verdict = { ok: "✓", bad: "✗ Inténtalo otra vez", accent: "Falta la tilde: " + x.answers[0], shown: "Respuesta:" }[status] || "";
+    li.querySelector(".verdict").textContent = verdict;
+    const locked = status === "ok" || status === "shown";
+    input.readOnly = locked;
+    input.tabIndex = locked ? -1 : 0;
+    sizeInput(input);
+    if (persist) {
+      const prev = state[x.id] || {};
+      state[x.id] = { value: input.value, status,
+                      missed: prev.missed || status === "bad" || status === "shown" || status === "accent" };
+      store.save(c.id, state);
+    }
+    updateStats();
+  }
+
+  function sizeInput(input) {
+    input.style.width = Math.max(6, input.value.length + 2) + "ch";
+  }
+
+  function evaluate(li) {
+    const input = li.querySelector("input");
+    if (input.readOnly) return;
+    setStatus(li, check(input.value, byId[li.dataset.id].answers));
+  }
+
+  function focusNext(li) {
+    const next = items.slice(items.indexOf(li) + 1).concat(items)
+      .find(n => !n.classList.contains("hidden") && !n.querySelector("input").readOnly);
+    if (next) next.querySelector("input").focus();
+  }
+
+  function reveal(li) {
+    const input = li.querySelector("input");
+    input.value = byId[li.dataset.id].answers[0];
+    setStatus(li, "shown");
+  }
+
+  function updateStats() {
+    const n = items.length;
+    const count = cls => items.filter(li => li.classList.contains(cls)).length;
+    const ok = count("ok"), shown = count("shown"), bad = count("bad");
+    const missed = c.exercises.filter(x => state[x.id] && state[x.id].missed).length;
+    document.getElementById("stats").innerHTML =
+      `<b>${ok + shown}</b> / ${n} completadas · ${ok} correctas · ${shown} mostradas · ${bad} pendientes de corregir · ${missed} con algún fallo`;
+    document.getElementById("done").innerHTML = ok + shown === n
+      ? `<div class="done">¡Terminado! ${ok} de ${n} correctas${missed ? `, ${missed} con algún fallo. Marca <b>Solo fallos</b> y pulsa <b>Reiniciar</b> para repetirlas.` : "."}</div>`
+      : "";
+  }
+
+  for (const li of items) {
+    const input = li.querySelector("input");
+    const saved = state[li.dataset.id];
+    if (saved) { input.value = saved.value || ""; setStatus(li, saved.status, false); }
+    input.addEventListener("input", () => {
+      sizeInput(input);
+      // Mark correct the moment it matches; errors only show on leaving the field.
+      const r = check(input.value, byId[li.dataset.id].answers);
+      if (r === "ok") setStatus(li, "ok");
+      else if (li.classList.contains("bad") || li.classList.contains("accent")) setStatus(li, "", false);
+    });
+    input.addEventListener("blur", () => evaluate(li));
+    input.addEventListener("keydown", e => {
+      if (e.key === "Enter" && e.shiftKey) { e.preventDefault(); reveal(li); focusNext(li); }
+      else if (e.key === "Enter") { e.preventDefault(); evaluate(li); if (li.classList.contains("ok")) focusNext(li); }
+    });
+    li.querySelector(".reveal").addEventListener("click", () => reveal(li));
+  }
+
+  const only = document.getElementById("onlyMistakes");
+  only.addEventListener("change", () => {
+    for (const li of items) {
+      const s = state[li.dataset.id];
+      li.classList.toggle("hidden", only.checked && !(s && s.missed));
+    }
+  });
+
+  document.getElementById("reset").addEventListener("click", () => {
+    // With "Solo fallos" checked, only the missed sentences are cleared (and stay marked as missed).
+    if (only.checked) {
+      for (const li of items) if (!li.classList.contains("hidden")) {
+        li.querySelector("input").value = "";
+        state[li.dataset.id] = { value: "", status: "", missed: true };
+        setStatus(li, "", false);
+      }
+      store.save(c.id, state);
+    } else {
+      const btn = document.getElementById("reset");
+      if (!btn.dataset.armed) {
+        btn.dataset.armed = "1";
+        btn.textContent = "¿Borrar todo? Pulsa otra vez";
+        setTimeout(() => { delete btn.dataset.armed; btn.textContent = "Reiniciar"; }, 4000);
+        return;
+      }
+      store.clear(c.id);
+      renderCategory(id);
+      return;
+    }
+    focusNext(items[items.length - 1]);
+  });
+
+  document.getElementById("shuffle").addEventListener("click", () => {
+    const ids = c.exercises.map(x => x.id);
+    for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+    state._order = ids; store.save(c.id, state);
+    renderCategory(id);
+  });
+
+  updateStats();
+}
+
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>

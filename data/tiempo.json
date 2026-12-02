@@ -1,0 +1,112 @@
+{
+  "id": "tiempo",
+  "title": "Preposiciones de tiempo",
+  "description": "Preposiciones y locuciones para fechas, horas, partes del día, duración, frecuencia y momentos anteriores o posteriores.",
+  "source": "https://espanol.lingolia.com/es/gramatica/preposiciones#a-las-preposiciones-de-tiempo",
+  "rules": [
+    {
+      "title": "Fechas: a, en, de",
+      "items": [
+        { "rule": "**estamos a** + fecha o día de la semana", "examples": ["Hoy estamos **a** 5 de mayo.", "Estamos **a** jueves."] },
+        { "rule": "**caer en**: día de la semana en que cae una fecha", "examples": ["Este año Navidad cae **en** viernes."] },
+        { "rule": "**en** + mes, año, estación o siglo", "examples": ["Nací **en** diciembre de 2001.", "**En** el siglo XX hubo dos guerras mundiales."] },
+        { "rule": "**de** une día, mes y año en las fechas completas", "examples": ["El 12 **de** octubre **de** 1492."] }
+      ]
+    },
+    {
+      "title": "La hora y las partes del día",
+      "items": [
+        { "rule": "**a las** + hora exacta; **a mediodía**, **a medianoche**", "examples": ["La clase empieza **a** las nueve.", "Comemos **a** mediodía."] },
+        { "rule": "**sobre** / **hacia** + hora o fecha aproximada", "examples": ["Llegaré **sobre** las ocho.", "La iglesia se construyó **hacia** 1500."] },
+        { "rule": "**de la mañana / tarde / noche / madrugada** después de una hora", "examples": ["Me levanto a las siete **de** la mañana."] },
+        { "rule": "**de día**, **de noche**, **de madrugada** (sin artículo)", "examples": ["En verano salimos **de** noche."] },
+        { "rule": "**por la mañana / tarde / noche** (en Latinoamérica también **en la**)", "examples": ["Mañana **por** la tarde voy al cine."] }
+      ]
+    },
+    {
+      "title": "Duración y límites",
+      "items": [
+        { "rule": "**de** … **a** … y **desde** … **hasta** … (no se mezclan)", "examples": ["Trabajo **de** lunes **a** viernes.", "Abrimos **desde** las diez **hasta** las ocho."] },
+        { "rule": "**hasta**: límite final; **hasta que** + subjuntivo para el futuro", "examples": ["Espera **hasta** que vuelva."] },
+        { "rule": "**durante**: a lo largo de un periodo", "examples": ["Viví en Lima **durante** dos años."] },
+        { "rule": "**para**: plazo, fecha límite", "examples": ["Necesito el informe **para** el lunes."] }
+      ]
+    },
+    {
+      "title": "Desde, desde hace, hace",
+      "items": [
+        { "rule": "**desde** + momento de inicio (fecha, hora, suceso)", "examples": ["Vivo aquí **desde** 2018.", "No fumo **desde** que nació mi hija."] },
+        { "rule": "**desde hace** + periodo: acción que continúa hasta hoy (presente)", "examples": ["Estudio alemán **desde hace** tres años."] },
+        { "rule": "**hace** + periodo: momento del pasado (pretérito indefinido)", "examples": ["Conocí a Ana **hace** diez años."] },
+        { "rule": "En el pasado: **desde hacía** + periodo", "examples": ["No llovía **desde** hacía meses."] }
+      ]
+    },
+    {
+      "title": "Antes, después y a partir de un momento",
+      "items": [
+        { "rule": "**antes de** / **después de** + sustantivo o infinitivo; + **que** + subjuntivo", "examples": ["Lávate las manos **antes de** comer.", "Llámame **después de** que se vayan."] },
+        { "rule": "**a partir de**: desde un momento en adelante", "examples": ["**A partir de** mañana abrimos los domingos."] },
+        { "rule": "**dentro de** / **en** + periodo: tiempo que falta en el futuro", "examples": ["Vuelvo **dentro de** diez minutos."] },
+        { "rule": "**al cabo de**: tiempo transcurrido tras un suceso pasado", "examples": ["**Al cabo de** una hora, dejó de llover."] }
+      ]
+    },
+    {
+      "title": "Frecuencia",
+      "items": [
+        { "rule": "número de veces + **a la** semana / **al** día / **al** año (también **por**)", "examples": ["Voy al gimnasio tres veces **a** la semana.", "Tómalo dos veces **al** día."] }
+      ]
+    }
+  ],
+  "exercises": [
+    { "id": "tiempo-001", "sentence": "Hoy estamos ___ 14 de marzo y todavía no he presentado la declaración de la renta.", "answers": ["a"], "explanation": "estamos a + fecha" },
+    { "id": "tiempo-002", "sentence": "Estudio alemán ___ tres años, pero todavía me cuesta mucho mantener una conversación.", "answers": ["desde hace"], "explanation": "desde hace + periodo: acción que continúa en el presente" },
+    { "id": "tiempo-003", "sentence": "Mis abuelos se casaron ___ 1965, poco antes de emigrar a Alemania.", "answers": ["en"], "explanation": "en + año" },
+    { "id": "tiempo-004", "sentence": "La película empieza ___ las 21:30 en punto, así que no llegues tarde.", "answers": ["a"], "explanation": "a las + hora exacta" },
+    { "id": "tiempo-005", "sentence": "Mañana tengo que levantarme a las seis ___ la mañana para coger el primer tren a Sevilla.", "answers": ["de"], "explanation": "hora + de la mañana" },
+    { "id": "tiempo-006", "sentence": "Este año mi cumpleaños cae ___ sábado, así que haremos una fiesta en casa.", "answers": ["en"], "explanation": "caer en + día de la semana" },
+    { "id": "tiempo-007", "sentence": "Mi horario de trabajo es ___ lunes a viernes, de nueve a tres.", "answers": ["de"], "explanation": "de … a …: periodo con inicio y final" },
+    { "id": "tiempo-008", "sentence": "Conocí a mi mejor amiga ___ diez años, en un campamento de verano en Asturias.", "answers": ["hace"], "explanation": "hace + periodo con pretérito: momento pasado" },
+    { "id": "tiempo-009", "sentence": "Mi hermana va al gimnasio cuatro veces ___ la semana, aunque siempre dice que está agotada.", "answers": ["a"], "explanation": "frecuencia: veces a la semana" },
+    { "id": "tiempo-010", "sentence": "No te vayas ___ que llegue tu padre; quiere hablar contigo de algo importante.", "answers": ["hasta"], "explanation": "hasta que + subjuntivo: límite final futuro" },
+    { "id": "tiempo-011", "sentence": "El doctor está atendiendo una urgencia; volverá ___ media hora, espérelo aquí.", "answers": ["dentro de", "en"], "explanation": "dentro de / en + periodo: tiempo que falta" },
+    { "id": "tiempo-012", "sentence": "Llegué a casa ___ las tres, pero no sé la hora exacta porque se me había apagado el móvil.", "answers": ["sobre", "hacia", "a eso de", "alrededor de"], "explanation": "sobre / hacia + hora aproximada" },
+    { "id": "tiempo-013", "sentence": "En verano, en el sur de España, es mejor salir a pasear ___ noche, cuando ya no hace calor.", "answers": ["de"], "explanation": "de noche (sin artículo)" },
+    { "id": "tiempo-014", "sentence": "Necesito que me mandes el informe ___ el lunes como muy tarde.", "answers": ["para"], "explanation": "para: plazo, fecha límite" },
+    { "id": "tiempo-015", "sentence": "Vivo en este barrio ___ 2018 y todavía no conozco a los vecinos del quinto.", "answers": ["desde"], "explanation": "desde + momento de inicio" },
+    { "id": "tiempo-016", "sentence": "Empezó a llover a las cinco y, ___ un rato, el cielo se despejó por completo.", "answers": ["al cabo de", "después de", "tras"], "explanation": "al cabo de: tiempo transcurrido en el pasado" },
+    { "id": "tiempo-017", "sentence": "Siempre me lavo los dientes justo ___ acostarme, así me voy a la cama con la boca limpia.", "answers": ["antes de"], "explanation": "antes de + infinitivo" },
+    { "id": "tiempo-018", "sentence": "Mi bisabuelo nació ___ el siglo XIX y llegó a vivir más de cien años.", "answers": ["en"], "explanation": "en + siglo" },
+    { "id": "tiempo-019", "sentence": "Mañana ___ la mañana tengo cita con el dentista, así que llegaré tarde a la oficina.", "answers": ["por", "en"], "explanation": "por la mañana (en Latinoamérica también en la mañana)" },
+    { "id": "tiempo-020", "sentence": "Tómate esta pastilla tres veces ___ día, siempre después de las comidas.", "answers": ["al", "por"], "explanation": "frecuencia: veces al día" },
+    { "id": "tiempo-021", "sentence": "La tienda estará abierta desde las diez ___ las ocho de la tarde, sin cerrar a mediodía.", "answers": ["hasta"], "explanation": "desde … hasta …" },
+    { "id": "tiempo-022", "sentence": "Mi vecino estuvo taladrando la pared ___ toda la tarde y no pude concentrarme.", "answers": ["durante"], "explanation": "durante: a lo largo de un periodo" },
+    { "id": "tiempo-023", "sentence": "___ mañana, la biblioteca municipal abrirá también los domingos por la tarde.", "answers": ["a partir de", "desde"], "explanation": "a partir de: desde un momento en adelante" },
+    { "id": "tiempo-024", "sentence": "Los panaderos empiezan a trabajar ___ madrugada para que tengamos pan fresco por la mañana.", "answers": ["de"], "explanation": "de madrugada (sin artículo)" },
+    { "id": "tiempo-025", "sentence": "En Nochevieja, ___ medianoche en punto, nos comemos las doce uvas.", "answers": ["a"], "explanation": "a medianoche" },
+    { "id": "tiempo-026", "sentence": "Mi hijo nació el 3 ___ octubre de 2019, una noche de tormenta.", "answers": ["de"], "explanation": "de en las fechas completas" },
+    { "id": "tiempo-027", "sentence": "No he vuelto a fumar ___ que nació mi hija; fue la mejor decisión de mi vida.", "answers": ["desde"], "explanation": "desde que + suceso de inicio" },
+    { "id": "tiempo-028", "sentence": "El médico dice que no podré hacer deporte ___ el mes que viene, cuando me quiten la escayola.", "answers": ["hasta"], "explanation": "no … hasta: límite final" },
+    { "id": "tiempo-029", "sentence": "___ que se marcharan los invitados, fregamos los platos y nos fuimos directamente a la cama.", "answers": ["después de"], "explanation": "después de que + subjuntivo" },
+    { "id": "tiempo-030", "sentence": "El vuelo aterrizó a las cuatro ___ la madrugada y no había ni un taxi en el aeropuerto.", "answers": ["de"], "explanation": "hora + de la madrugada" },
+    { "id": "tiempo-031", "sentence": "Estamos ___ jueves y todavía no he terminado el trabajo de esta semana.", "answers": ["a", "en"], "explanation": "estamos a + día de la semana" },
+    { "id": "tiempo-032", "sentence": "Mi abuela trabajó en una fábrica textil ___ 1960 a 1995, cuando por fin se jubiló.", "answers": ["de"], "explanation": "de … a …: periodo con inicio y final" },
+    { "id": "tiempo-033", "sentence": "La catedral se construyó ___ el año 1200, aunque no se conoce la fecha exacta.", "answers": ["hacia", "sobre", "alrededor de", "en torno a"], "explanation": "hacia + fecha aproximada" },
+    { "id": "tiempo-034", "sentence": "No veo a Laura ___ el verano pasado, cuando coincidimos en una boda en Málaga.", "answers": ["desde"], "explanation": "desde + momento de inicio" },
+    { "id": "tiempo-035", "sentence": "___ unos años, seguramente casi todos tendremos coches eléctricos.", "answers": ["dentro de", "en"], "explanation": "dentro de + periodo: tiempo que falta" },
+    { "id": "tiempo-036", "sentence": "Los lunes como en casa ___ mediodía y vuelvo a la oficina a las cuatro.", "answers": ["a", "al"], "explanation": "a mediodía (también al mediodía)" },
+    { "id": "tiempo-037", "sentence": "Era la primera vez que nevaba en Sevilla ___ hacía más de cincuenta años.", "answers": ["desde"], "explanation": "desde hacía + periodo: referencia en el pasado" },
+    { "id": "tiempo-038", "sentence": "Mi hermano se casa ___ mayo y ya ha enviado todas las invitaciones.", "answers": ["en"], "explanation": "en + mes" },
+    { "id": "tiempo-039", "sentence": "¿Los ejercicios de matemáticas son ___ mañana o para el jueves?", "answers": ["para"], "explanation": "para: plazo, fecha límite" },
+    { "id": "tiempo-040", "sentence": "Llevo esperando el autobús ___ las ocho y todavía no ha pasado ninguno.", "answers": ["desde"], "explanation": "desde + hora de inicio" },
+    { "id": "tiempo-041", "sentence": "Recoge la ropa del tendedero ___ que empiece a llover, que ya está seca.", "answers": ["antes de"], "explanation": "antes de que + subjuntivo" },
+    { "id": "tiempo-042", "sentence": "___ la cena, salimos a dar un paseo por el puerto para bajar la comida.", "answers": ["después de", "tras"], "explanation": "después de + sustantivo" },
+    { "id": "tiempo-043", "sentence": "¿Cuántas veces ___ año vas a ver a tu familia a Colombia?", "answers": ["al", "por"], "explanation": "frecuencia: veces al año" },
+    { "id": "tiempo-044", "sentence": "Ya estamos ___ diciembre y todavía no hemos comprado ni un regalo de Navidad.", "answers": ["en"], "explanation": "estamos en + mes" },
+    { "id": "tiempo-045", "sentence": "Se mudaron a Canadá ___ poco, así que todavía no hablan bien inglés.", "answers": ["hace"], "explanation": "hace + periodo con pretérito: momento pasado" },
+    { "id": "tiempo-046", "sentence": "Estuvimos viajando por Perú ___ tres semanas y fue una experiencia inolvidable.", "answers": ["durante", "por"], "explanation": "durante + periodo" },
+    { "id": "tiempo-047", "sentence": "Por favor, no me llames ___ las diez de la noche, porque a esa hora ya estoy durmiendo.", "answers": ["después de", "a partir de"], "explanation": "después de / a partir de + hora" },
+    { "id": "tiempo-048", "sentence": "Esta oferta es válida ___ el 31 de diciembre o mientras queden existencias.", "answers": ["hasta"], "explanation": "hasta: límite final" },
+    { "id": "tiempo-049", "sentence": "Trabajo como enfermera ___ más de quince años y todavía me encanta mi profesión.", "answers": ["desde hace"], "explanation": "desde hace + periodo: acción que continúa en el presente" },
+    { "id": "tiempo-050", "sentence": "Abre las persianas, que ya es ___ día y entra una luz preciosa.", "answers": ["de"], "explanation": "de día (sin artículo)" }
+  ]
+}
