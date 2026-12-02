@@ -801,5 +801,1043 @@
       "explanation": "animar a (que): la preposición se mantiene ante que",
       "verb": "animar a"
     }
+  ],
+  "translations": [
+    {
+      "id": "verbos-1-t001",
+      "en": "I can't get used to the cold.",
+      "answers": [
+        "no me acostumbro al frío",
+        "no puedo acostumbrarme al frío",
+        "no me puedo acostumbrar al frío"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "get used",
+          "es": "acostumbrarse"
+        }
+      ],
+      "focus": "acostumbrarse a"
+    },
+    {
+      "id": "verbos-1-t002",
+      "en": "My grandmother taught me to swim.",
+      "answers": [
+        "mi abuela me enseñó a nadar"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "taught",
+          "es": "enseñar"
+        }
+      ],
+      "focus": "enseñar a"
+    },
+    {
+      "id": "verbos-1-t003",
+      "en": "We are learning to cook.",
+      "answers": [
+        "estamos aprendiendo a cocinar",
+        "aprendemos a cocinar"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "learning",
+          "es": "aprender"
+        }
+      ],
+      "focus": "aprender a"
+    },
+    {
+      "id": "verbos-1-t004",
+      "en": "It started to rain.",
+      "answers": [
+        "empezó a llover",
+        "comenzó a llover",
+        "ha empezado a llover",
+        "ha comenzado a llover",
+        "empezaba a llover",
+        "comenzaba a llover"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "started",
+          "es": "empezar"
+        }
+      ],
+      "focus": "empezar a"
+    },
+    {
+      "id": "verbos-1-t005",
+      "en": "Don't do it again.",
+      "answers": [
+        "no lo vuelvas a hacer",
+        "no vuelvas a hacerlo",
+        "no lo vuelva a hacer",
+        "no vuelva a hacerlo",
+        "no lo volváis a hacer",
+        "no volváis a hacerlo",
+        "no lo vuelvan a hacer",
+        "no vuelvan a hacerlo"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "again",
+          "es": "volver"
+        }
+      ],
+      "focus": "volver a"
+    },
+    {
+      "id": "verbos-1-t006",
+      "en": "Help me carry the boxes.",
+      "answers": [
+        "ayúdame a llevar las cajas",
+        "ayúdeme a llevar las cajas",
+        "ayudadme a llevar las cajas",
+        "ayúdenme a llevar las cajas"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "Help",
+          "es": "ayudar"
+        },
+        {
+          "word": "carry",
+          "es": "llevar"
+        }
+      ],
+      "focus": "ayudar a"
+    },
+    {
+      "id": "verbos-1-t007",
+      "en": "They encouraged me to sing.",
+      "answers": [
+        "me animaron a cantar",
+        "me animaban a cantar",
+        "me han animado a cantar"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "encouraged",
+          "es": "animar"
+        }
+      ],
+      "focus": "animar a"
+    },
+    {
+      "id": "verbos-1-t008",
+      "en": "I don't dare to tell him.",
+      "answers": [
+        "no me atrevo a decírselo",
+        "no me atrevo a decirle",
+        "no me atrevo a contárselo"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "dare",
+          "es": "atreverse"
+        }
+      ],
+      "focus": "atreverse a"
+    },
+    {
+      "id": "verbos-1-t009",
+      "en": "I finally decided on the red car.",
+      "answers": [
+        "al final me decidí por el coche rojo",
+        "por fin me decidí por el coche rojo",
+        "finalmente me decidí por el coche rojo",
+        "al final me he decidido por el coche rojo",
+        "por fin me he decidido por el coche rojo",
+        "finalmente me he decidido por el coche rojo"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "decided",
+          "es": "decidirse"
+        }
+      ],
+      "focus": "decidirse por"
+    },
+    {
+      "id": "verbos-1-t010",
+      "en": "He refused to pay.",
+      "answers": [
+        "se negó a pagar",
+        "se ha negado a pagar",
+        "se negaba a pagar"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "refused",
+          "es": "negarse"
+        }
+      ],
+      "focus": "negarse a"
+    },
+    {
+      "id": "verbos-1-t011",
+      "en": "You look like your mother.",
+      "answers": [
+        "te pareces a tu madre",
+        "se parece a su madre",
+        "os parecéis a vuestra madre",
+        "se parecen a su madre"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "look like",
+          "es": "parecerse"
+        }
+      ],
+      "focus": "parecerse a"
+    },
+    {
+      "id": "verbos-1-t012",
+      "en": "The house smells of smoke.",
+      "answers": [
+        "la casa huele a humo"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "smells",
+          "es": "oler"
+        },
+        {
+          "word": "smoke",
+          "es": "el humo"
+        }
+      ],
+      "focus": "oler a"
+    },
+    {
+      "id": "verbos-1-t013",
+      "en": "Did you attend the meeting?",
+      "answers": [
+        "asististe a la reunión",
+        "asistió a la reunión",
+        "asististeis a la reunión",
+        "asistieron a la reunión",
+        "has asistido a la reunión",
+        "ha asistido a la reunión",
+        "habéis asistido a la reunión",
+        "han asistido a la reunión"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "attend",
+          "es": "asistir"
+        }
+      ],
+      "focus": "asistir a"
+    },
+    {
+      "id": "verbos-1-t014",
+      "en": "Do you play chess?",
+      "answers": [
+        "juegas al ajedrez",
+        "juega al ajedrez",
+        "jugáis al ajedrez",
+        "juegan al ajedrez"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "play",
+          "es": "jugar"
+        },
+        {
+          "word": "chess",
+          "es": "el ajedrez"
+        }
+      ],
+      "focus": "jugar a"
+    },
+    {
+      "id": "verbos-1-t015",
+      "en": "Do you remember me?",
+      "answers": [
+        "te acuerdas de mí",
+        "se acuerda de mí",
+        "os acordáis de mí",
+        "se acuerdan de mí"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "remember",
+          "es": "acordarse"
+        }
+      ],
+      "focus": "acordarse de"
+    },
+    {
+      "id": "verbos-1-t016",
+      "en": "I forgot to buy bread.",
+      "answers": [
+        "me olvidé de comprar pan",
+        "me he olvidado de comprar pan",
+        "se me olvidó comprar pan",
+        "se me ha olvidado comprar pan",
+        "olvidé comprar pan",
+        "he olvidado comprar pan"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "forgot",
+          "es": "olvidarse"
+        }
+      ],
+      "focus": "olvidarse de"
+    },
+    {
+      "id": "verbos-1-t017",
+      "en": "I regret saying that.",
+      "answers": [
+        "me arrepiento de haber dicho eso",
+        "me arrepiento de decir eso"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "regret",
+          "es": "arrepentirse"
+        }
+      ],
+      "focus": "arrepentirse de"
+    },
+    {
+      "id": "verbos-1-t018",
+      "en": "I'm tired of waiting.",
+      "answers": [
+        "estoy cansado de esperar",
+        "estoy cansada de esperar",
+        "me he cansado de esperar",
+        "estoy harto de esperar",
+        "estoy harta de esperar"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "tired",
+          "es": "cansarse"
+        }
+      ],
+      "focus": "cansarse de"
+    },
+    {
+      "id": "verbos-1-t019",
+      "en": "He always complains about the food.",
+      "answers": [
+        "siempre se queja de la comida",
+        "se queja siempre de la comida"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "complains",
+          "es": "quejarse"
+        }
+      ],
+      "focus": "quejarse de"
+    },
+    {
+      "id": "verbos-1-t020",
+      "en": "It depends on the weather.",
+      "answers": [
+        "depende del tiempo"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "depends",
+          "es": "depender"
+        }
+      ],
+      "focus": "depender de"
+    },
+    {
+      "id": "verbos-1-t021",
+      "en": "She fell in love with her neighbour.",
+      "answers": [
+        "se enamoró de su vecino",
+        "se enamoró de su vecina",
+        "se ha enamorado de su vecino",
+        "se ha enamorado de su vecina"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "fell in love",
+          "es": "enamorarse"
+        }
+      ],
+      "focus": "enamorarse de"
+    },
+    {
+      "id": "verbos-1-t022",
+      "en": "I feel like going out tonight.",
+      "answers": [
+        "tengo ganas de salir esta noche",
+        "esta noche tengo ganas de salir",
+        "me apetece salir esta noche",
+        "esta noche me apetece salir"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "feel like",
+          "es": "tener ganas"
+        }
+      ],
+      "focus": "tener ganas de"
+    },
+    {
+      "id": "verbos-1-t023",
+      "en": "Please stop shouting.",
+      "answers": [
+        "deja de gritar por favor",
+        "por favor deja de gritar",
+        "deje de gritar por favor",
+        "por favor deje de gritar",
+        "dejad de gritar por favor",
+        "por favor dejad de gritar",
+        "dejen de gritar por favor",
+        "por favor dejen de gritar"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "stop",
+          "es": "dejar"
+        }
+      ],
+      "focus": "dejar de"
+    },
+    {
+      "id": "verbos-1-t024",
+      "en": "I have just arrived.",
+      "answers": [
+        "acabo de llegar"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "just",
+          "es": "acabar"
+        }
+      ],
+      "focus": "acabar de"
+    },
+    {
+      "id": "verbos-1-t025",
+      "en": "Try to sleep a little.",
+      "answers": [
+        "trata de dormir un poco",
+        "trate de dormir un poco",
+        "tratad de dormir un poco",
+        "traten de dormir un poco",
+        "intenta dormir un poco",
+        "intente dormir un poco",
+        "intentad dormir un poco",
+        "intenten dormir un poco"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "Try",
+          "es": "tratar"
+        }
+      ],
+      "focus": "tratar de"
+    },
+    {
+      "id": "verbos-1-t026",
+      "en": "I didn't realize the time.",
+      "answers": [
+        "no me di cuenta de la hora",
+        "no me he dado cuenta de la hora",
+        "no me había dado cuenta de la hora"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "realize",
+          "es": "darse cuenta"
+        }
+      ],
+      "focus": "darse cuenta de"
+    },
+    {
+      "id": "verbos-1-t027",
+      "en": "Did you say goodbye to your grandparents?",
+      "answers": [
+        "te despediste de tus abuelos",
+        "te has despedido de tus abuelos",
+        "se despidió de sus abuelos",
+        "se ha despedido de sus abuelos",
+        "os despedisteis de vuestros abuelos",
+        "os habéis despedido de vuestros abuelos",
+        "se despidieron de sus abuelos",
+        "se han despedido de sus abuelos"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "say goodbye",
+          "es": "despedirse"
+        }
+      ],
+      "focus": "despedirse de"
+    },
+    {
+      "id": "verbos-1-t028",
+      "en": "I'll take care of the drinks.",
+      "answers": [
+        "me encargo de las bebidas",
+        "me encargaré de las bebidas",
+        "me voy a encargar de las bebidas",
+        "voy a encargarme de las bebidas"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "take care",
+          "es": "encargarse"
+        }
+      ],
+      "focus": "encargarse de"
+    },
+    {
+      "id": "verbos-1-t029",
+      "en": "I trust you.",
+      "answers": [
+        "confío en ti",
+        "confío en usted",
+        "confío en vosotros",
+        "confío en vosotras",
+        "confío en ustedes"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "trust",
+          "es": "confiar"
+        }
+      ],
+      "focus": "confiar en"
+    },
+    {
+      "id": "verbos-1-t030",
+      "en": "Do you believe in ghosts?",
+      "answers": [
+        "crees en los fantasmas",
+        "cree en los fantasmas",
+        "creéis en los fantasmas",
+        "creen en los fantasmas",
+        "crees en fantasmas",
+        "cree en fantasmas",
+        "creéis en fantasmas",
+        "creen en fantasmas"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "believe",
+          "es": "creer"
+        },
+        {
+          "word": "ghosts",
+          "es": "el fantasma"
+        }
+      ],
+      "focus": "creer en"
+    },
+    {
+      "id": "verbos-1-t031",
+      "en": "What are you thinking about?",
+      "answers": [
+        "en qué estás pensando",
+        "en qué piensas",
+        "en qué está pensando",
+        "en qué piensa",
+        "en qué estáis pensando",
+        "en qué pensáis",
+        "en qué están pensando",
+        "en qué piensan"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "thinking",
+          "es": "pensar"
+        }
+      ],
+      "focus": "pensar en"
+    },
+    {
+      "id": "verbos-1-t032",
+      "en": "Did you notice her shoes?",
+      "answers": [
+        "te fijaste en sus zapatos",
+        "te has fijado en sus zapatos",
+        "se fijó en sus zapatos",
+        "se ha fijado en sus zapatos",
+        "os fijasteis en sus zapatos",
+        "os habéis fijado en sus zapatos",
+        "se fijaron en sus zapatos",
+        "se han fijado en sus zapatos"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "notice",
+          "es": "fijarse"
+        }
+      ],
+      "focus": "fijarse en"
+    },
+    {
+      "id": "verbos-1-t033",
+      "en": "We took part in the race.",
+      "answers": [
+        "participamos en la carrera",
+        "hemos participado en la carrera"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "took part",
+          "es": "participar"
+        },
+        {
+          "word": "race",
+          "es": "la carrera"
+        }
+      ],
+      "focus": "participar en"
+    },
+    {
+      "id": "verbos-1-t034",
+      "en": "The bus took an hour to arrive.",
+      "answers": [
+        "el autobús tardó una hora en llegar",
+        "el autobús ha tardado una hora en llegar"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "took",
+          "es": "tardar"
+        }
+      ],
+      "focus": "tardar en"
+    },
+    {
+      "id": "verbos-1-t035",
+      "en": "He insisted on paying.",
+      "answers": [
+        "insistió en pagar",
+        "ha insistido en pagar",
+        "insistía en pagar"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "insisted",
+          "es": "insistir"
+        }
+      ],
+      "focus": "insistir en"
+    },
+    {
+      "id": "verbos-1-t036",
+      "en": "We agreed to meet at eight.",
+      "answers": [
+        "quedamos en vernos a las ocho",
+        "hemos quedado en vernos a las ocho",
+        "quedamos en encontrarnos a las ocho",
+        "hemos quedado en encontrarnos a las ocho"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "agreed",
+          "es": "quedar"
+        }
+      ],
+      "focus": "quedar en"
+    },
+    {
+      "id": "verbos-1-t037",
+      "en": "The frog turned into a prince.",
+      "answers": [
+        "la rana se convirtió en príncipe",
+        "la rana se convirtió en un príncipe",
+        "la rana se transformó en príncipe",
+        "la rana se transformó en un príncipe"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "turned into",
+          "es": "convertirse"
+        },
+        {
+          "word": "frog",
+          "es": "la rana"
+        }
+      ],
+      "focus": "convertirse en"
+    },
+    {
+      "id": "verbos-1-t038",
+      "en": "She married Pablo.",
+      "answers": [
+        "se casó con pablo",
+        "se ha casado con pablo"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "married",
+          "es": "casarse"
+        }
+      ],
+      "focus": "casarse con"
+    },
+    {
+      "id": "verbos-1-t039",
+      "en": "She dreams of being an actress.",
+      "answers": [
+        "sueña con ser actriz"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "dreams",
+          "es": "soñar"
+        }
+      ],
+      "focus": "soñar con"
+    },
+    {
+      "id": "verbos-1-t040",
+      "en": "Can I count on you?",
+      "answers": [
+        "puedo contar contigo",
+        "puedo contar con usted",
+        "puedo contar con vosotros",
+        "puedo contar con vosotras",
+        "puedo contar con ustedes"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "count",
+          "es": "contar"
+        }
+      ],
+      "focus": "contar con"
+    },
+    {
+      "id": "verbos-1-t041",
+      "en": "I'm meeting Ana at six.",
+      "answers": [
+        "he quedado con ana a las seis",
+        "quedo con ana a las seis",
+        "voy a quedar con ana a las seis"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "meeting",
+          "es": "quedar"
+        }
+      ],
+      "focus": "quedar con"
+    },
+    {
+      "id": "verbos-1-t042",
+      "en": "I ran into Carlos yesterday.",
+      "answers": [
+        "ayer me encontré con carlos",
+        "me encontré con carlos ayer",
+        "ayer me encontré a carlos",
+        "me encontré a carlos ayer"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "ran into",
+          "es": "encontrarse"
+        }
+      ],
+      "focus": "encontrarse con"
+    },
+    {
+      "id": "verbos-1-t043",
+      "en": "We came across a problem.",
+      "answers": [
+        "tropezamos con un problema",
+        "hemos tropezado con un problema",
+        "nos encontramos con un problema",
+        "nos hemos encontrado con un problema",
+        "nos topamos con un problema",
+        "nos hemos topado con un problema"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "came across",
+          "es": "tropezar"
+        }
+      ],
+      "focus": "tropezar con"
+    },
+    {
+      "id": "verbos-1-t044",
+      "en": "I'll settle for a coffee.",
+      "answers": [
+        "me conformo con un café",
+        "me conformaré con un café"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "settle",
+          "es": "conformarse"
+        }
+      ],
+      "focus": "conformarse con"
+    },
+    {
+      "id": "verbos-1-t045",
+      "en": "Don't get angry with Pedro.",
+      "answers": [
+        "no te enfades con pedro",
+        "no se enfade con pedro",
+        "no os enfadéis con pedro",
+        "no se enfaden con pedro"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "get angry",
+          "es": "enfadarse"
+        }
+      ],
+      "focus": "enfadarse con"
+    },
+    {
+      "id": "verbos-1-t046",
+      "en": "Don't worry about me.",
+      "answers": [
+        "no te preocupes por mí",
+        "no se preocupe por mí",
+        "no os preocupéis por mí",
+        "no se preocupen por mí"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "worry",
+          "es": "preocuparse"
+        }
+      ],
+      "focus": "preocuparse por"
+    },
+    {
+      "id": "verbos-1-t047",
+      "en": "She is interested in politics.",
+      "answers": [
+        "se interesa por la política",
+        "se interesa en la política",
+        "le interesa la política"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "interested",
+          "es": "interesarse"
+        }
+      ],
+      "focus": "interesarse por"
+    },
+    {
+      "id": "verbos-1-t048",
+      "en": "They fought for their rights.",
+      "answers": [
+        "lucharon por sus derechos",
+        "han luchado por sus derechos",
+        "luchaban por sus derechos"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "fought",
+          "es": "luchar"
+        },
+        {
+          "word": "rights",
+          "es": "el derecho"
+        }
+      ],
+      "focus": "luchar por"
+    },
+    {
+      "id": "verbos-1-t049",
+      "en": "Who did you vote for?",
+      "answers": [
+        "por quién votaste",
+        "a quién votaste",
+        "por quién votó",
+        "a quién votó",
+        "por quién votasteis",
+        "a quién votasteis",
+        "por quién votaron",
+        "a quién votaron"
+      ],
+      "prep": [
+        "por",
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "vote",
+          "es": "votar"
+        }
+      ],
+      "focus": "votar por"
+    },
+    {
+      "id": "verbos-1-t050",
+      "en": "The company is betting on young people.",
+      "answers": [
+        "la empresa apuesta por los jóvenes",
+        "la empresa está apostando por los jóvenes"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "betting",
+          "es": "apostar"
+        }
+      ],
+      "focus": "apostar por"
+    }
   ]
 }

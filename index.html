@@ -41,11 +41,12 @@
   /* Home */
   .cats { list-style: none; padding: 0; margin: 20px 0; border-top: 1px solid var(--line); }
   .cats li { border-bottom: 1px solid var(--line); }
-  .cats a { display: flex; justify-content: space-between; gap: 16px; padding: 12px 4px;
-            text-decoration: none; color: var(--fg); }
-  .cats a:hover { background: var(--card); }
+  .cats li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 4px; }
+  .cats a.main { color: var(--fg); text-decoration: none; min-width: 0; }
+  .cats a.main:hover { color: var(--accent); }
   .cats .desc { display: block; color: var(--muted); font-size: .875rem; }
-  .cats .score { white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .cats .modes { display: flex; flex-direction: column; align-items: flex-end; gap: 2px;
+                 white-space: nowrap; font-size: .875rem; font-variant-numeric: tabular-nums; }
 
   /* Category */
   .crumb { font-size: .875rem; margin-bottom: 12px; display: block; }
@@ -87,6 +88,23 @@
   ol.ex li.shown .verdict { color: var(--shown); }
   ol.ex .verb { font-weight: 600; color: var(--fg); margin-right: 6px; }
   ol.ex .reveal { padding: 2px 8px; }
+  ol.ex li.bad .note .verb { display: none; }
+  ol.ex .accept { display: none; margin-left: 8px; padding: 0 8px; }
+  ol.ex li.bad .accept { display: inline-block; }
+
+  /* Translation rows: English sentence on top, full-width answer below. */
+  ol.ex li.tr .en { line-height: 1.8; min-width: 0; }
+  ol.ex li.tr input { grid-column: 2 / 3; width: 100%; min-width: 0; text-align: left; padding: 4px 8px; }
+  .hint { position: relative; border-bottom: 1px dotted var(--accent); cursor: help; }
+  .hint::after { content: attr(data-es); position: absolute; left: 0; bottom: 100%; z-index: 1;
+                 background: var(--fg); color: var(--bg); padding: 1px 8px; border-radius: 3px;
+                 font-size: .85rem; white-space: nowrap; visibility: hidden; }
+  .hint:hover::after, .hint.open::after, li.hints-on .hint::after { visibility: visible; }
+
+  nav.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 24px 0 8px; }
+  nav.tabs a { padding: 6px 14px; text-decoration: none; color: var(--muted); border: 1px solid transparent;
+               border-bottom: none; border-radius: 4px 4px 0 0; margin-bottom: -1px; }
+  nav.tabs a[aria-current] { color: var(--fg); font-weight: 600; background: var(--bg); border-color: var(--line); }
   .done { margin: 20px 0; padding: 12px 16px; border: 1px solid var(--ok); border-radius: 6px; background: var(--ok-bg); }
   kbd { font: .8rem ui-monospace, monospace; border: 1px solid var(--line); border-bottom-width: 2px;
         border-radius: 3px; padding: 0 4px; background: var(--card); }
@@ -106,10 +124,18 @@ const store = {
   clear(id) { try { localStorage.removeItem(this.key(id)); } catch {} },
 };
 
+// Two exercise sets per category: gap-fill ("exercises") and English→Spanish ("translations").
+const MODES = {
+  gap: { key: "exercises", hash: "", store: id => id },
+  tr: { key: "translations", hash: "-traducir", store: id => id + ":t" },
+};
+
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
-const norm = s => s.toLowerCase().replace(/[.,;:!?¿¡]/g, "").replace(/\s+/g, " ").trim();
+const norm = s => s.toLowerCase().replace(/[.,;:!?¿¡"«»“”()…—]/g, " ").replace(/\s+/g, " ").trim();
 const deaccent = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "");
+// A leading subject pronoun is optional in Spanish, so it is ignored on both sides.
+const normT = s => norm(s).replace(/^(yo|tú|él|ella|usted|nosotros|nosotras|vosotros|vosotras|ellos|ellas|ustedes) /, "");
 
 async function getJSON(path) {
   if (!cache[path]) {
@@ -120,18 +146,48 @@ async function getJSON(path) {
   return cache[path];
 }
 
-function check(value, answers) {
+function checkGap(value, x) {
   const v = norm(value);
-  if (!v) return "";
-  if (answers.some(a => norm(a) === v)) return "ok";
-  if (answers.some(a => deaccent(norm(a)) === deaccent(v))) return "accent";
-  return "bad";
+  if (!v) return { status: "" };
+  if (x.answers.some(a => norm(a) === v)) return { status: "ok" };
+  if (x.answers.some(a => deaccent(norm(a)) === deaccent(v))) return { status: "accent", msg: "Falta la tilde: " + x.answers[0] };
+  return { status: "bad" };
+}
+
+function checkTr(value, x) {
+  const v = normT(value);
+  if (!v) return { status: "" };
+  if (x.answers.some(a => normT(a) === v)) return { status: "ok" };
+  const near = x.answers.find(a => deaccent(normT(a)) === deaccent(v));
+  if (near) return { status: "accent", msg: "Revisa las tildes: " + near };
+  if (!x.prep || !x.prep.length) return { status: "bad" };
+  // conmigo/contigo/consigo count as containing "con".
+  const padded = (" " + deaccent(v) + " ").replace(/ con(migo|tigo|sigo)(?= )/g, " con $1");
+  const hasPrep = x.prep.some(p => padded.includes(" " + deaccent(norm(p)) + " "));
+  return { status: "bad", msg: hasPrep ? "✗ La preposición parece correcta; revisa el resto" : "✗ Revisa la preposición" };
+}
+
+function hintHTML(en, hints) {
+  const spans = [];
+  for (const h of hints || []) {
+    let i = en.indexOf(h.word);
+    while (i >= 0 && spans.some(s => i < s.end && i + h.word.length > s.start)) i = en.indexOf(h.word, i + 1);
+    if (i >= 0) spans.push({ start: i, end: i + h.word.length, es: h.es });
+  }
+  spans.sort((a, b) => a.start - b.start);
+  let out = "", pos = 0;
+  for (const s of spans) {
+    out += esc(en.slice(pos, s.start)) + `<span class="hint" data-es="${esc(s.es)}">${esc(en.slice(s.start, s.end))}</span>`;
+    pos = s.end;
+  }
+  return out + esc(en.slice(pos));
 }
 
 async function route() {
-  const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  let id = decodeURIComponent(location.hash.replace(/^#\/?/, "")), mode = "gap";
+  if (id.endsWith(MODES.tr.hash)) { id = id.slice(0, -MODES.tr.hash.length); mode = "tr"; }
   try {
-    if (id) await renderCategory(id); else await renderHome();
+    if (id) await renderCategory(id, mode); else await renderHome();
   } catch (e) {
     app.innerHTML = `<h1>Error</h1><p>${esc(e.message)}</p>
       <p class="muted">The app loads its exercises with <code>fetch</code>, which browsers block on <code>file://</code>.
@@ -145,42 +201,59 @@ async function renderHome() {
   document.title = "Preposiciones B1–B2";
   const ids = await getJSON("data/categories.json");
   const cats = await Promise.all(ids.map(id => getJSON(`data/${id}.json`).catch(() => null)));
+  const score = (c, mode) => {
+    const items = c[MODES[mode].key] || [];
+    const s = store.load(MODES[mode].store(c.id));
+    return `${items.filter(x => s[x.id] && s[x.id].status === "ok").length} / ${items.length}`;
+  };
   const rows = cats.map((c, i) => {
-    if (!c) return `<li><a><span>${esc(ids[i])} <span class="desc">No se pudo cargar data/${esc(ids[i])}.json</span></span></a></li>`;
-    const s = store.load(c.id);
-    const ok = c.exercises.filter(x => s[x.id] && s[x.id].status === "ok").length;
-    return `<li><a href="#${encodeURIComponent(c.id)}">
-      <span>${esc(c.title)}<span class="desc">${esc(c.description || "")}</span></span>
-      <span class="score">${ok} / ${c.exercises.length}</span></a></li>`;
+    if (!c) return `<li><span>${esc(ids[i])} <span class="desc">No se pudo cargar data/${esc(ids[i])}.json</span></span></li>`;
+    const h = encodeURIComponent(c.id);
+    return `<li><a class="main" href="#${h}">${esc(c.title)}<span class="desc">${esc(c.description || "")}</span></a>
+      <span class="modes"><a href="#${h}">Completar ${score(c, "gap")}</a>
+      ${(c.translations || []).length ? `<a href="#${h}${MODES.tr.hash}">Traducir ${score(c, "tr")}</a>` : ""}</span></li>`;
   }).join("");
   app.innerHTML = `<h1>Preposiciones B1–B2</h1>
-    <p class="muted">Cada tema empieza con un resumen de las reglas, seguido de ejercicios.
+    <p class="muted">Cada tema empieza con un resumen de las reglas, seguido de ejercicios para completar y para traducir.
     Basado en <a href="https://espanol.lingolia.com/es/gramatica/preposiciones">Lingolia</a>.</p>
     <ul class="cats">${rows}</ul>`;
 }
 
-async function renderCategory(id) {
+async function renderCategory(id, mode) {
   const c = await getJSON(`data/${encodeURIComponent(id)}.json`);
+  const M = MODES[mode];
+  const all = c[M.key] || [];
+  const skey = M.store(c.id);
+  const check = mode === "tr" ? checkTr : checkGap;
   document.title = c.title + " · Preposiciones";
-  const state = store.load(c.id);
-  let order = state._order && state._order.length === c.exercises.length ? state._order : c.exercises.map(x => x.id);
-  const byId = Object.fromEntries(c.exercises.map(x => [x.id, x]));
-  if (!order.every(k => byId[k])) order = c.exercises.map(x => x.id);
-  const rulesSeen = !!state._rulesSeen;
+  const state = store.load(skey);
+  const rulesState = mode === "gap" ? state : store.load(c.id);
+  const byId = Object.fromEntries(all.map(x => [x.id, x]));
+  let order = state._order && state._order.length === all.length ? state._order : all.map(x => x.id);
+  if (!order.every(k => byId[k])) order = all.map(x => x.id);
 
   const rules = (c.rules || []).map(sec => `<h3>${md(sec.title)}</h3>
     ${sec.intro ? `<p>${md(sec.intro)}</p>` : ""}
     <ul>${(sec.items || []).map(it => `<li>${md(it.rule)}${(it.examples || []).map(e =>
       `<br><span class="ex">${md(e)}</span>`).join("")}</li>`).join("")}</ul>`).join("");
 
+  const h = encodeURIComponent(c.id);
+  const help = mode === "tr"
+    ? `Traduce al español. Pasa el ratón por las palabras subrayadas para ver una pista
+       (o pulsa <kbd>Alt</kbd>+<kbd>H</kbd>). <kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar ·
+       <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta. Si tu traducción es correcta pero no se acepta, pulsa <b>Es correcta</b>.`
+    : `<kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente · <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta`;
+
   app.innerHTML = `<a class="crumb" href="#">← Todos los temas</a>
     <h1>${esc(c.title)}</h1>
     <p class="muted">${esc(c.description || "")}
       ${c.source ? ` <a class="small" href="${esc(c.source)}" target="_blank" rel="noopener">Fuente</a>` : ""}</p>
-    <details class="rules" ${rulesSeen ? "" : "open"}><summary>Reglas</summary>${rules}</details>
-    <h2>Ejercicios</h2>
-    <p class="small muted"><kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente ·
-      <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta</p>
+    <details class="rules" ${rulesState._rulesSeen ? "" : "open"}><summary>Reglas</summary>${rules}</details>
+    <nav class="tabs">
+      <a href="#${h}" ${mode === "gap" ? 'aria-current="page"' : ""}>Completar (${c.exercises.length})</a>
+      ${(c.translations || []).length ? `<a href="#${h}${MODES.tr.hash}" ${mode === "tr" ? 'aria-current="page"' : ""}>Traducir (${c.translations.length})</a>` : ""}
+    </nav>
+    <p class="small muted">${help}</p>
     <div class="bar">
       <span class="stats" id="stats"></span>
       <label class="toggle"><input type="checkbox" id="onlyMistakes"> Solo fallos</label>
@@ -191,31 +264,50 @@ async function renderCategory(id) {
     <div id="done"></div>`;
 
   app.querySelector("details.rules").addEventListener("toggle", () => {
-    state._rulesSeen = true; store.save(c.id, state);
+    rulesState._rulesSeen = true; store.save(c.id, rulesState);
   });
 
+  const inputAttrs = `type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"`;
   const list = document.getElementById("list");
   list.innerHTML = order.map((k, i) => {
     const x = byId[k];
+    const reveal = `<button class="reveal" tabindex="-1" title="Mostrar la respuesta (Shift+Enter)">Mostrar</button>`;
+    if (mode === "tr") {
+      return `<li class="tr" data-id="${esc(x.id)}">
+        <span class="num">${i + 1}</span>
+        <span class="en">${hintHTML(x.en, x.hints)}</span>
+        ${reveal}
+        <input ${inputAttrs} aria-label="Traducción ${i + 1}">
+        <div class="note"><span class="verdict"></span>${x.focus ? `<span class="verb">${esc(x.focus)}</span>` : ""}<span class="expl"></span>
+          <button class="accept" tabindex="-1">Es correcta</button></div>
+      </li>`;
+    }
     const [pre, post] = x.sentence.split("___");
     return `<li data-id="${esc(x.id)}">
       <span class="num">${i + 1}</span>
-      <span class="sent">${esc(pre)}<input type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
-        aria-label="Respuesta ${i + 1}">${esc(post)}</span>
-      <button class="reveal" tabindex="-1" title="Mostrar la respuesta (Shift+Enter)">Mostrar</button>
+      <span class="sent">${esc(pre)}<input ${inputAttrs} aria-label="Respuesta ${i + 1}">${esc(post)}</span>
+      ${reveal}
       <div class="note"><span class="verdict"></span>${x.verb ? `<span class="verb">${esc(x.verb)}</span>` : ""}<span class="expl">${esc(x.explanation || "")}</span></div>
     </li>`;
   }).join("");
 
   const items = [...list.children];
 
-  function setStatus(li, status, persist = true) {
+  function alternatives(x, value) {
+    const v = normT(value);
+    const others = x.answers.filter(a => normT(a) !== v).slice(0, 3);
+    return others.length ? "También: " + others.join(" · ") : "";
+  }
+
+  function setStatus(li, res, persist = true) {
     const x = byId[li.dataset.id];
     const input = li.querySelector("input");
+    const status = res.status;
     li.classList.remove("ok", "bad", "accent", "shown");
     if (status) li.classList.add(status);
-    const verdict = { ok: "✓", bad: "✗ Inténtalo otra vez", accent: "Falta la tilde: " + x.answers[0], shown: "Respuesta:" }[status] || "";
-    li.querySelector(".verdict").textContent = verdict;
+    li.querySelector(".verdict").textContent =
+      { ok: "✓", shown: "Respuesta:", accent: res.msg, bad: res.msg || "✗ Inténtalo otra vez" }[status] || "";
+    if (mode === "tr") li.querySelector(".expl").textContent = status === "ok" || status === "shown" ? alternatives(x, input.value) : "";
     const locked = status === "ok" || status === "shown";
     input.readOnly = locked;
     input.tabIndex = locked ? -1 : 0;
@@ -224,19 +316,19 @@ async function renderCategory(id) {
       const prev = state[x.id] || {};
       state[x.id] = { value: input.value, status,
                       missed: prev.missed || status === "bad" || status === "shown" || status === "accent" };
-      store.save(c.id, state);
+      store.save(skey, state);
     }
     updateStats();
   }
 
   function sizeInput(input) {
-    input.style.width = Math.max(6, input.value.length + 2) + "ch";
+    if (mode === "gap") input.style.width = Math.max(6, input.value.length + 2) + "ch";
   }
 
   function evaluate(li) {
     const input = li.querySelector("input");
     if (input.readOnly) return;
-    setStatus(li, check(input.value, byId[li.dataset.id].answers));
+    setStatus(li, check(input.value, byId[li.dataset.id]));
   }
 
   function focusNext(li) {
@@ -246,41 +338,58 @@ async function renderCategory(id) {
   }
 
   function reveal(li) {
-    const input = li.querySelector("input");
-    input.value = byId[li.dataset.id].answers[0];
-    setStatus(li, "shown");
+    li.querySelector("input").value = byId[li.dataset.id].answers[0];
+    setStatus(li, { status: "shown" });
   }
 
   function updateStats() {
     const n = items.length;
     const count = cls => items.filter(li => li.classList.contains(cls)).length;
     const ok = count("ok"), shown = count("shown"), bad = count("bad");
-    const missed = c.exercises.filter(x => state[x.id] && state[x.id].missed).length;
+    const missed = all.filter(x => state[x.id] && state[x.id].missed).length;
     document.getElementById("stats").innerHTML =
       `<b>${ok + shown}</b> / ${n} completadas · ${ok} correctas · ${shown} mostradas · ${bad} pendientes de corregir · ${missed} con algún fallo`;
-    document.getElementById("done").innerHTML = ok + shown === n
+    document.getElementById("done").innerHTML = n && ok + shown === n
       ? `<div class="done">¡Terminado! ${ok} de ${n} correctas${missed ? `, ${missed} con algún fallo. Marca <b>Solo fallos</b> y pulsa <b>Reiniciar</b> para repetirlas.` : "."}</div>`
       : "";
   }
 
   for (const li of items) {
     const input = li.querySelector("input");
+    const x = byId[li.dataset.id];
     const saved = state[li.dataset.id];
-    if (saved) { input.value = saved.value || ""; setStatus(li, saved.status, false); }
+    if (saved) {
+      input.value = saved.value || "";
+      setStatus(li, saved.status === "bad" || saved.status === "accent" ? check(input.value, x) : { status: saved.status }, false);
+    }
     input.addEventListener("input", () => {
       sizeInput(input);
       // Mark correct the moment it matches; errors only show on leaving the field.
-      const r = check(input.value, byId[li.dataset.id].answers);
-      if (r === "ok") setStatus(li, "ok");
-      else if (li.classList.contains("bad") || li.classList.contains("accent")) setStatus(li, "", false);
+      const r = check(input.value, x);
+      if (r.status === "ok") setStatus(li, r);
+      else if (li.classList.contains("bad") || li.classList.contains("accent")) setStatus(li, { status: "" }, false);
     });
     input.addEventListener("blur", () => evaluate(li));
     input.addEventListener("keydown", e => {
       if (e.key === "Enter" && e.shiftKey) { e.preventDefault(); reveal(li); focusNext(li); }
       else if (e.key === "Enter") { e.preventDefault(); evaluate(li); if (li.classList.contains("ok")) focusNext(li); }
+      else if (e.altKey && e.code === "KeyH") { e.preventDefault(); li.classList.toggle("hints-on"); }
     });
     li.querySelector(".reveal").addEventListener("click", () => reveal(li));
+    const accept = li.querySelector(".accept");
+    if (accept) accept.addEventListener("click", () => {
+      setStatus(li, { status: "ok" });
+      state[x.id].missed = false;
+      store.save(skey, state);
+      updateStats();
+      focusNext(li);
+    });
   }
+
+  // Touch screens have no hover: tapping a hint word toggles its gloss.
+  list.addEventListener("click", e => {
+    if (e.target.classList.contains("hint")) e.target.classList.toggle("open");
+  });
 
   const only = document.getElementById("onlyMistakes");
   only.addEventListener("change", () => {
@@ -296,9 +405,9 @@ async function renderCategory(id) {
       for (const li of items) if (!li.classList.contains("hidden")) {
         li.querySelector("input").value = "";
         state[li.dataset.id] = { value: "", status: "", missed: true };
-        setStatus(li, "", false);
+        setStatus(li, { status: "" }, false);
       }
-      store.save(c.id, state);
+      store.save(skey, state);
     } else {
       const btn = document.getElementById("reset");
       if (!btn.dataset.armed) {
@@ -307,18 +416,18 @@ async function renderCategory(id) {
         setTimeout(() => { delete btn.dataset.armed; btn.textContent = "Reiniciar"; }, 4000);
         return;
       }
-      store.clear(c.id);
-      renderCategory(id);
+      store.clear(skey);
+      renderCategory(id, mode);
       return;
     }
     focusNext(items[items.length - 1]);
   });
 
   document.getElementById("shuffle").addEventListener("click", () => {
-    const ids = c.exercises.map(x => x.id);
+    const ids = all.map(x => x.id);
     for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
-    state._order = ids; store.save(c.id, state);
-    renderCategory(id);
+    state._order = ids; store.save(skey, state);
+    renderCategory(id, mode);
   });
 
   updateStats();

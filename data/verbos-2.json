@@ -688,5 +688,1048 @@
       "explanation": "obsesionarse con (o por) algo",
       "verb": "obsesionarse con"
     }
+  ],
+  "translations": [
+    {
+      "id": "verbos-2-t001",
+      "en": "She aspires to be a doctor.",
+      "answers": [
+        "aspira a ser médica",
+        "aspira a ser doctora"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "aspires",
+          "es": "aspirar"
+        }
+      ],
+      "focus": "aspirar a"
+    },
+    {
+      "id": "verbos-2-t002",
+      "en": "We committed to finishing on time.",
+      "answers": [
+        "nos comprometimos a terminar a tiempo",
+        "nos comprometimos a acabar a tiempo",
+        "nos hemos comprometido a terminar a tiempo",
+        "nos hemos comprometido a acabar a tiempo"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "committed",
+          "es": "comprometerse"
+        }
+      ],
+      "focus": "comprometerse a"
+    },
+    {
+      "id": "verbos-2-t003",
+      "en": "He resigned himself to living alone.",
+      "answers": [
+        "se resignó a vivir solo",
+        "se ha resignado a vivir solo"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "resigned",
+          "es": "resignarse"
+        }
+      ],
+      "focus": "resignarse a"
+    },
+    {
+      "id": "verbos-2-t004",
+      "en": "Don't risk losing your job.",
+      "answers": [
+        "no te arriesgues a perder tu trabajo",
+        "no te arriesgues a perder el trabajo",
+        "no te arriesgues a perder tu empleo",
+        "no te arriesgues a perder el empleo",
+        "no se arriesgue a perder su trabajo",
+        "no se arriesgue a perder el trabajo",
+        "no se arriesgue a perder su empleo",
+        "no se arriesgue a perder el empleo"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "risk",
+          "es": "arriesgarse"
+        }
+      ],
+      "focus": "arriesgarse a"
+    },
+    {
+      "id": "verbos-2-t005",
+      "en": "She limited herself to listening.",
+      "answers": [
+        "se limitó a escuchar",
+        "se limitaba a escuchar",
+        "se ha limitado a escuchar"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "limited",
+          "es": "limitarse"
+        }
+      ],
+      "focus": "limitarse a"
+    },
+    {
+      "id": "verbos-2-t006",
+      "en": "Why do you oppose the plan?",
+      "answers": [
+        "por qué te opones al plan",
+        "por qué se opone al plan",
+        "por qué os oponéis al plan",
+        "por qué se oponen al plan"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "oppose",
+          "es": "oponerse"
+        }
+      ],
+      "focus": "oponerse a"
+    },
+    {
+      "id": "verbos-2-t007",
+      "en": "We had to turn to a lawyer.",
+      "answers": [
+        "tuvimos que recurrir a un abogado",
+        "hemos tenido que recurrir a un abogado",
+        "tuvimos que recurrir a una abogada",
+        "hemos tenido que recurrir a una abogada"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "turn",
+          "es": "recurrir"
+        }
+      ],
+      "focus": "recurrir a"
+    },
+    {
+      "id": "verbos-2-t008",
+      "en": "The boss agreed to our request.",
+      "answers": [
+        "el jefe accedió a nuestra petición",
+        "el jefe accedió a nuestra solicitud",
+        "el jefe ha accedido a nuestra petición",
+        "el jefe ha accedido a nuestra solicitud",
+        "la jefa accedió a nuestra petición",
+        "la jefa accedió a nuestra solicitud",
+        "la jefa ha accedido a nuestra petición",
+        "la jefa ha accedido a nuestra solicitud"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "agreed",
+          "es": "acceder"
+        },
+        {
+          "word": "request",
+          "es": "la petición"
+        }
+      ],
+      "focus": "acceder a"
+    },
+    {
+      "id": "verbos-2-t009",
+      "en": "He has to undergo surgery.",
+      "answers": [
+        "tiene que someterse a una operación",
+        "se tiene que someter a una operación",
+        "tiene que someterse a una intervención",
+        "se tiene que someter a una intervención"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "undergo",
+          "es": "someterse"
+        },
+        {
+          "word": "surgery",
+          "es": "la operación"
+        }
+      ],
+      "focus": "someterse a"
+    },
+    {
+      "id": "verbos-2-t010",
+      "en": "Have you adapted to the climate?",
+      "answers": [
+        "te has adaptado al clima",
+        "se ha adaptado al clima",
+        "os habéis adaptado al clima",
+        "se han adaptado al clima"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "adapted",
+          "es": "adaptarse"
+        }
+      ],
+      "focus": "adaptarse a"
+    },
+    {
+      "id": "verbos-2-t011",
+      "en": "The village lacks a hospital.",
+      "answers": [
+        "el pueblo carece de hospital",
+        "el pueblo carece de un hospital"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "lacks",
+          "es": "carecer"
+        }
+      ],
+      "focus": "carecer de"
+    },
+    {
+      "id": "verbos-2-t012",
+      "en": "We can't do without the car.",
+      "answers": [
+        "no podemos prescindir del coche"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "do without",
+          "es": "prescindir"
+        }
+      ],
+      "focus": "prescindir de"
+    },
+    {
+      "id": "verbos-2-t013",
+      "en": "Get rid of those old clothes!",
+      "answers": [
+        "deshazte de esa ropa vieja",
+        "deshágase de esa ropa vieja",
+        "deshaceos de esa ropa vieja",
+        "desháganse de esa ropa vieja"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "Get rid",
+          "es": "deshacerse"
+        }
+      ],
+      "focus": "deshacerse de"
+    },
+    {
+      "id": "verbos-2-t014",
+      "en": "I got out of doing the dishes.",
+      "answers": [
+        "me libré de fregar los platos",
+        "me he librado de fregar los platos",
+        "me libré de lavar los platos",
+        "me he librado de lavar los platos"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "got out",
+          "es": "librarse"
+        },
+        {
+          "word": "doing the dishes",
+          "es": "fregar los platos"
+        }
+      ],
+      "focus": "librarse de"
+    },
+    {
+      "id": "verbos-2-t015",
+      "en": "Don't abuse his trust.",
+      "answers": [
+        "no abuses de su confianza",
+        "no abuse de su confianza",
+        "no abuséis de su confianza",
+        "no abusen de su confianza"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "abuse",
+          "es": "abusar"
+        },
+        {
+          "word": "trust",
+          "es": "la confianza"
+        }
+      ],
+      "focus": "abusar de"
+    },
+    {
+      "id": "verbos-2-t016",
+      "en": "They took advantage of my kindness.",
+      "answers": [
+        "se aprovecharon de mi amabilidad",
+        "se aprovechaban de mi amabilidad",
+        "se han aprovechado de mi amabilidad",
+        "se aprovecharon de mi bondad",
+        "se aprovechaban de mi bondad",
+        "se han aprovechado de mi bondad"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "took advantage",
+          "es": "aprovecharse"
+        },
+        {
+          "word": "kindness",
+          "es": "la amabilidad"
+        }
+      ],
+      "focus": "aprovecharse de"
+    },
+    {
+      "id": "verbos-2-t017",
+      "en": "He always boasts about his money.",
+      "answers": [
+        "siempre se jacta de su dinero",
+        "se jacta siempre de su dinero"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "boasts",
+          "es": "jactarse"
+        }
+      ],
+      "focus": "jactarse de"
+    },
+    {
+      "id": "verbos-2-t018",
+      "en": "They didn't give up the attempt.",
+      "answers": [
+        "no desistieron del intento",
+        "no han desistido del intento",
+        "no desistían del intento"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "give up",
+          "es": "desistir"
+        },
+        {
+          "word": "attempt",
+          "es": "el intento"
+        }
+      ],
+      "focus": "desistir de"
+    },
+    {
+      "id": "verbos-2-t019",
+      "en": "Please refrain from smoking.",
+      "answers": [
+        "por favor, absténganse de fumar",
+        "absténganse de fumar, por favor",
+        "por favor, absténgase de fumar",
+        "absténgase de fumar, por favor",
+        "por favor, abstente de fumar",
+        "abstente de fumar, por favor",
+        "por favor, absteneos de fumar",
+        "absteneos de fumar, por favor"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "refrain",
+          "es": "abstenerse"
+        }
+      ],
+      "focus": "abstenerse de"
+    },
+    {
+      "id": "verbos-2-t020",
+      "en": "What does the exam consist of?",
+      "answers": [
+        "de qué consta el examen",
+        "de qué consta la prueba"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "consist",
+          "es": "constar"
+        }
+      ],
+      "focus": "constar de"
+    },
+    {
+      "id": "verbos-2-t021",
+      "en": "Nobody suspected the gardener.",
+      "answers": [
+        "nadie sospechó del jardinero",
+        "nadie sospechaba del jardinero",
+        "nadie ha sospechado del jardinero"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "suspected",
+          "es": "sospechar"
+        },
+        {
+          "word": "gardener",
+          "es": "el jardinero"
+        }
+      ],
+      "focus": "sospechar de"
+    },
+    {
+      "id": "verbos-2-t022",
+      "en": "She insists on paying the bill.",
+      "answers": [
+        "se empeña en pagar la cuenta"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "insists",
+          "es": "empeñarse"
+        }
+      ],
+      "focus": "empeñarse en"
+    },
+    {
+      "id": "verbos-2-t023",
+      "en": "The weather influences my mood.",
+      "answers": [
+        "el tiempo influye en mi estado de ánimo",
+        "el tiempo influye en mi humor",
+        "el tiempo influye sobre mi estado de ánimo",
+        "el tiempo influye sobre mi humor",
+        "el clima influye en mi estado de ánimo",
+        "el clima influye en mi humor",
+        "el clima influye sobre mi estado de ánimo",
+        "el clima influye sobre mi humor"
+      ],
+      "prep": [
+        "en",
+        "sobre"
+      ],
+      "hints": [
+        {
+          "word": "influences",
+          "es": "influir"
+        },
+        {
+          "word": "mood",
+          "es": "el estado de ánimo"
+        }
+      ],
+      "focus": "influir en"
+    },
+    {
+      "id": "verbos-2-t024",
+      "en": "He made a serious mistake.",
+      "answers": [
+        "incurrió en un grave error",
+        "incurrió en un error grave",
+        "ha incurrido en un grave error",
+        "ha incurrido en un error grave"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "made",
+          "es": "incurrir"
+        }
+      ],
+      "focus": "incurrir en"
+    },
+    {
+      "id": "verbos-2-t025",
+      "en": "The film is based on a true story.",
+      "answers": [
+        "la película se basa en una historia real",
+        "la película está basada en una historia real",
+        "la película se basa en hechos reales",
+        "la película está basada en hechos reales"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "based",
+          "es": "basarse"
+        }
+      ],
+      "focus": "basarse en"
+    },
+    {
+      "id": "verbos-2-t026",
+      "en": "My sister specialized in criminal law.",
+      "answers": [
+        "mi hermana se especializó en derecho penal",
+        "mi hermana se ha especializado en derecho penal"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "specialized",
+          "es": "especializarse"
+        },
+        {
+          "word": "criminal law",
+          "es": "el derecho penal"
+        }
+      ],
+      "focus": "especializarse en"
+    },
+    {
+      "id": "verbos-2-t027",
+      "en": "Don't get involved in politics.",
+      "answers": [
+        "no te involucres en política",
+        "no te involucres en la política",
+        "no se involucre en política",
+        "no se involucre en la política",
+        "no os involucréis en política",
+        "no os involucréis en la política",
+        "no se involucren en política",
+        "no se involucren en la política"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "involved",
+          "es": "involucrarse"
+        }
+      ],
+      "focus": "involucrarse en"
+    },
+    {
+      "id": "verbos-2-t028",
+      "en": "I didn't notice the stain.",
+      "answers": [
+        "no reparé en la mancha",
+        "no he reparado en la mancha"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "notice",
+          "es": "reparar"
+        },
+        {
+          "word": "stain",
+          "es": "la mancha"
+        }
+      ],
+      "focus": "reparar en"
+    },
+    {
+      "id": "verbos-2-t029",
+      "en": "She didn't hesitate to help us.",
+      "answers": [
+        "no vaciló en ayudarnos",
+        "no ha vacilado en ayudarnos"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "hesitate",
+          "es": "vacilar"
+        }
+      ],
+      "focus": "vacilar en"
+    },
+    {
+      "id": "verbos-2-t030",
+      "en": "We agree on almost everything.",
+      "answers": [
+        "coincidimos en casi todo"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "agree",
+          "es": "coincidir"
+        }
+      ],
+      "focus": "coincidir en"
+    },
+    {
+      "id": "verbos-2-t031",
+      "en": "The protest ended in violence.",
+      "answers": [
+        "la protesta desembocó en violencia",
+        "la protesta desembocó en la violencia",
+        "la manifestación desembocó en violencia",
+        "la manifestación desembocó en la violencia"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "ended",
+          "es": "desembocar"
+        }
+      ],
+      "focus": "desembocar en"
+    },
+    {
+      "id": "verbos-2-t032",
+      "en": "Did you find the solution?",
+      "answers": [
+        "diste con la solución",
+        "has dado con la solución",
+        "dio con la solución",
+        "ha dado con la solución",
+        "disteis con la solución",
+        "habéis dado con la solución",
+        "dieron con la solución",
+        "han dado con la solución"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "find",
+          "es": "dar"
+        }
+      ],
+      "focus": "dar con"
+    },
+    {
+      "id": "verbos-2-t033",
+      "en": "I bumped into my ex yesterday.",
+      "answers": [
+        "ayer me topé con mi ex",
+        "me topé con mi ex ayer"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "bumped",
+          "es": "toparse"
+        }
+      ],
+      "focus": "toparse con"
+    },
+    {
+      "id": "verbos-2-t034",
+      "en": "He threatened to leave.",
+      "answers": [
+        "amenazó con irse",
+        "amenazó con marcharse",
+        "amenazaba con irse",
+        "amenazaba con marcharse",
+        "ha amenazado con irse",
+        "ha amenazado con marcharse"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "threatened",
+          "es": "amenazar"
+        }
+      ],
+      "focus": "amenazar con"
+    },
+    {
+      "id": "verbos-2-t035",
+      "en": "A phone call is enough.",
+      "answers": [
+        "basta con una llamada",
+        "con una llamada basta",
+        "basta con una llamada telefónica",
+        "con una llamada telefónica basta",
+        "basta con una llamada de teléfono",
+        "con una llamada de teléfono basta"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "is enough",
+          "es": "bastar"
+        }
+      ],
+      "focus": "bastar con"
+    },
+    {
+      "id": "verbos-2-t036",
+      "en": "We always fulfil our obligations.",
+      "answers": [
+        "siempre cumplimos con nuestras obligaciones",
+        "cumplimos siempre con nuestras obligaciones"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "fulfil",
+          "es": "cumplir"
+        }
+      ],
+      "focus": "cumplir con"
+    },
+    {
+      "id": "verbos-2-t037",
+      "en": "Stop picking on your brother!",
+      "answers": [
+        "deja de meterte con tu hermano",
+        "deje de meterse con su hermano",
+        "dejad de meteros con vuestro hermano",
+        "dejen de meterse con su hermano"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "picking on",
+          "es": "meterse"
+        }
+      ],
+      "focus": "meterse con"
+    },
+    {
+      "id": "verbos-2-t038",
+      "en": "The kids grew fond of the dog.",
+      "answers": [
+        "los niños se encariñaron con el perro",
+        "los niños se han encariñado con el perro"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "grew fond",
+          "es": "encariñarse"
+        }
+      ],
+      "focus": "encariñarse con"
+    },
+    {
+      "id": "verbos-2-t039",
+      "en": "Don't get obsessed with your weight.",
+      "answers": [
+        "no te obsesiones con tu peso",
+        "no te obsesiones con el peso",
+        "no se obsesione con su peso",
+        "no se obsesione con el peso",
+        "no te obsesiones por tu peso",
+        "no te obsesiones por el peso",
+        "no se obsesione por su peso",
+        "no se obsesione por el peso"
+      ],
+      "prep": [
+        "con",
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "obsessed",
+          "es": "obsesionarse"
+        },
+        {
+          "word": "weight",
+          "es": "el peso"
+        }
+      ],
+      "focus": "obsesionarse con"
+    },
+    {
+      "id": "verbos-2-t040",
+      "en": "We stand with the workers.",
+      "answers": [
+        "nos solidarizamos con los trabajadores"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "stand",
+          "es": "solidarizarse"
+        }
+      ],
+      "focus": "solidarizarse con"
+    },
+    {
+      "id": "verbos-2-t041",
+      "en": "Will you collaborate with us?",
+      "answers": [
+        "colaborarás con nosotros",
+        "vas a colaborar con nosotros",
+        "colaborará con nosotros",
+        "va a colaborar con nosotros",
+        "colaboraréis con nosotros",
+        "vais a colaborar con nosotros",
+        "colaborarán con nosotros",
+        "van a colaborar con nosotros"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "collaborate",
+          "es": "colaborar"
+        }
+      ],
+      "focus": "colaborar con"
+    },
+    {
+      "id": "verbos-2-t042",
+      "en": "The city is betting on tourism.",
+      "answers": [
+        "la ciudad apuesta por el turismo",
+        "la ciudad está apostando por el turismo"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "betting",
+          "es": "apostar"
+        }
+      ],
+      "focus": "apostar por"
+    },
+    {
+      "id": "verbos-2-t043",
+      "en": "I opted for the train.",
+      "answers": [
+        "me decanté por el tren",
+        "me he decantado por el tren"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "opted",
+          "es": "decantarse"
+        }
+      ],
+      "focus": "decantarse por"
+    },
+    {
+      "id": "verbos-2-t044",
+      "en": "I lean towards the second option.",
+      "answers": [
+        "me inclino por la segunda opción"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "lean",
+          "es": "inclinarse"
+        }
+      ],
+      "focus": "inclinarse por"
+    },
+    {
+      "id": "verbos-2-t045",
+      "en": "He strives to improve every day.",
+      "answers": [
+        "se esfuerza por mejorar cada día",
+        "se esfuerza por mejorar todos los días",
+        "se esfuerza en mejorar cada día",
+        "se esfuerza en mejorar todos los días"
+      ],
+      "prep": [
+        "por",
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "strives",
+          "es": "esforzarse"
+        }
+      ],
+      "focus": "esforzarse por"
+    },
+    {
+      "id": "verbos-2-t046",
+      "en": "She ended up accepting the offer.",
+      "answers": [
+        "acabó por aceptar la oferta",
+        "ha acabado por aceptar la oferta",
+        "terminó por aceptar la oferta",
+        "ha terminado por aceptar la oferta"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "ended up",
+          "es": "acabar"
+        }
+      ],
+      "focus": "acabar por"
+    },
+    {
+      "id": "verbos-2-t047",
+      "en": "I apologize for the delay.",
+      "answers": [
+        "me disculpo por el retraso",
+        "me disculpo por la tardanza"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "apologize",
+          "es": "disculparse"
+        },
+        {
+          "word": "delay",
+          "es": "el retraso"
+        }
+      ],
+      "focus": "disculparse por"
+    },
+    {
+      "id": "verbos-2-t048",
+      "en": "We congratulated her on her promotion.",
+      "answers": [
+        "la felicitamos por su ascenso",
+        "le felicitamos por su ascenso",
+        "la hemos felicitado por su ascenso",
+        "le hemos felicitado por su ascenso"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "congratulated",
+          "es": "felicitar"
+        },
+        {
+          "word": "promotion",
+          "es": "el ascenso"
+        }
+      ],
+      "focus": "felicitar por"
+    },
+    {
+      "id": "verbos-2-t049",
+      "en": "The police watch over our safety.",
+      "answers": [
+        "la policía vela por nuestra seguridad"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "watch over",
+          "es": "velar"
+        }
+      ],
+      "focus": "velar por"
+    },
+    {
+      "id": "verbos-2-t050",
+      "en": "The party advocates peace.",
+      "answers": [
+        "el partido aboga por la paz"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "advocates",
+          "es": "abogar"
+        }
+      ],
+      "focus": "abogar por"
+    }
   ]
 }

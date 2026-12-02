@@ -978,5 +978,1054 @@
       "explanation": "quejarse a alguien = ante quien se protesta (a + el)",
       "verb": "quejarse a"
     }
+  ],
+  "translations": [
+    {
+      "id": "verbos-3-t001",
+      "en": "I'm glad about the news.",
+      "answers": [
+        "me alegro de la noticia",
+        "me alegro de las noticias"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "glad",
+          "es": "alegrarse"
+        },
+        {
+          "word": "news",
+          "es": "la noticia"
+        }
+      ],
+      "focus": "alegrarse de"
+    },
+    {
+      "id": "verbos-3-t002",
+      "en": "I'm happy for my sister.",
+      "answers": [
+        "me alegro por mi hermana"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "happy",
+          "es": "alegrarse"
+        }
+      ],
+      "focus": "alegrarse por"
+    },
+    {
+      "id": "verbos-3-t003",
+      "en": "My neighbour helped me paint the kitchen.",
+      "answers": [
+        "mi vecino me ayudó a pintar la cocina",
+        "mi vecina me ayudó a pintar la cocina",
+        "mi vecino me ha ayudado a pintar la cocina",
+        "mi vecina me ha ayudado a pintar la cocina"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "helped",
+          "es": "ayudar"
+        },
+        {
+          "word": "neighbour",
+          "es": "el vecino"
+        }
+      ],
+      "focus": "ayudar a + infinitivo"
+    },
+    {
+      "id": "verbos-3-t004",
+      "en": "Help me with the suitcases!",
+      "answers": [
+        "ayúdame con las maletas",
+        "ayúdeme con las maletas",
+        "ayudadme con las maletas",
+        "ayúdenme con las maletas"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "Help",
+          "es": "ayudar"
+        },
+        {
+          "word": "suitcases",
+          "es": "la maleta"
+        }
+      ],
+      "focus": "ayudar con + sustantivo"
+    },
+    {
+      "id": "verbos-3-t005",
+      "en": "I've arranged to meet Ana tonight.",
+      "answers": [
+        "he quedado con ana esta noche",
+        "esta noche he quedado con ana",
+        "he quedado con ana para esta noche",
+        "he quedado esta noche con ana"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "arranged to meet",
+          "es": "quedar"
+        }
+      ],
+      "focus": "quedar con (citarse)"
+    },
+    {
+      "id": "verbos-3-t006",
+      "en": "We agreed to call each other tomorrow.",
+      "answers": [
+        "quedamos en llamarnos mañana",
+        "hemos quedado en llamarnos mañana"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "agreed",
+          "es": "quedar"
+        }
+      ],
+      "focus": "quedar en (acordar)"
+    },
+    {
+      "id": "verbos-3-t007",
+      "en": "You can keep the book.",
+      "answers": [
+        "puedes quedarte con el libro",
+        "te puedes quedar con el libro",
+        "puede quedarse con el libro",
+        "se puede quedar con el libro",
+        "podéis quedaros con el libro",
+        "os podéis quedar con el libro",
+        "pueden quedarse con el libro",
+        "se pueden quedar con el libro"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "keep",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "quedarse con (conservar)"
+    },
+    {
+      "id": "verbos-3-t008",
+      "en": "Today I'm staying at home.",
+      "answers": [
+        "hoy me quedo en casa",
+        "me quedo en casa hoy",
+        "hoy me voy a quedar en casa",
+        "hoy voy a quedarme en casa",
+        "me voy a quedar en casa hoy",
+        "voy a quedarme en casa hoy"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "staying",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "quedarse en (permanecer)"
+    },
+    {
+      "id": "verbos-3-t009",
+      "en": "Is Lucía dating Pablo?",
+      "answers": [
+        "lucía sale con pablo",
+        "lucía está saliendo con pablo",
+        "sale lucía con pablo",
+        "está saliendo lucía con pablo",
+        "sale con pablo lucía",
+        "está saliendo con pablo lucía"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "dating",
+          "es": "salir"
+        }
+      ],
+      "focus": "salir con (relación)"
+    },
+    {
+      "id": "verbos-3-t010",
+      "en": "She left the office at six.",
+      "answers": [
+        "salió de la oficina a las seis",
+        "a las seis salió de la oficina",
+        "salía de la oficina a las seis",
+        "a las seis salía de la oficina"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "salir"
+        }
+      ],
+      "focus": "salir de (abandonar un lugar)"
+    },
+    {
+      "id": "verbos-3-t011",
+      "en": "You take after your father.",
+      "answers": [
+        "has salido a tu padre",
+        "sales a tu padre",
+        "ha salido a su padre",
+        "sale a su padre"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "take after",
+          "es": "salir"
+        }
+      ],
+      "focus": "salir a (parecerse)"
+    },
+    {
+      "id": "verbos-3-t012",
+      "en": "My aunt is coming to see us.",
+      "answers": [
+        "mi tía viene a vernos",
+        "mi tía nos viene a ver",
+        "mi tía va a venir a vernos",
+        "mi tía nos va a venir a ver",
+        "mi tía vendrá a vernos",
+        "mi tía nos vendrá a ver"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "coming",
+          "es": "venir"
+        }
+      ],
+      "focus": "venir a (finalidad)"
+    },
+    {
+      "id": "verbos-3-t013",
+      "en": "Where are you coming from?",
+      "answers": [
+        "de dónde vienes",
+        "de dónde viene",
+        "de dónde venís",
+        "de dónde vienen"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "coming",
+          "es": "venir"
+        }
+      ],
+      "focus": "venir de (procedencia)"
+    },
+    {
+      "id": "verbos-3-t014",
+      "en": "Do you play tennis?",
+      "answers": [
+        "juegas al tenis",
+        "juega al tenis",
+        "jugáis al tenis",
+        "juegan al tenis",
+        "juegas a tenis",
+        "juega a tenis",
+        "jugáis a tenis",
+        "juegan a tenis"
+      ],
+      "prep": [
+        "al",
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "play",
+          "es": "jugar"
+        }
+      ],
+      "focus": "jugar a + deporte"
+    },
+    {
+      "id": "verbos-3-t015",
+      "en": "The children are playing with the dog.",
+      "answers": [
+        "los niños están jugando con el perro",
+        "los niños juegan con el perro"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "playing",
+          "es": "jugar"
+        }
+      ],
+      "focus": "jugar con + objeto o ser"
+    },
+    {
+      "id": "verbos-3-t016",
+      "en": "I need to talk to my boss.",
+      "answers": [
+        "necesito hablar con mi jefe",
+        "necesito hablar con mi jefa",
+        "tengo que hablar con mi jefe",
+        "tengo que hablar con mi jefa"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "talk",
+          "es": "hablar"
+        },
+        {
+          "word": "boss",
+          "es": "el jefe"
+        }
+      ],
+      "focus": "hablar con (interlocutor)"
+    },
+    {
+      "id": "verbos-3-t017",
+      "en": "We talked about politics.",
+      "answers": [
+        "hablamos de política",
+        "hablamos sobre política",
+        "hemos hablado de política",
+        "hemos hablado sobre política",
+        "hablábamos de política",
+        "hablábamos sobre política"
+      ],
+      "prep": [
+        "de",
+        "sobre"
+      ],
+      "hints": [
+        {
+          "word": "talked",
+          "es": "hablar"
+        }
+      ],
+      "focus": "hablar de / sobre (tema)"
+    },
+    {
+      "id": "verbos-3-t018",
+      "en": "Write to your grandmother!",
+      "answers": [
+        "escribe a tu abuela",
+        "escríbele a tu abuela",
+        "escriba a su abuela",
+        "escríbale a su abuela",
+        "escribid a vuestra abuela",
+        "escribidle a vuestra abuela",
+        "escriban a su abuela",
+        "escríbanle a su abuela"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "Write",
+          "es": "escribir"
+        }
+      ],
+      "focus": "escribir a (destinatario)"
+    },
+    {
+      "id": "verbos-3-t019",
+      "en": "She writes about cinema.",
+      "answers": [
+        "escribe sobre cine",
+        "escribe sobre el cine",
+        "escribe de cine"
+      ],
+      "prep": [
+        "sobre",
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "writes",
+          "es": "escribir"
+        }
+      ],
+      "focus": "escribir sobre (tema)"
+    },
+    {
+      "id": "verbos-3-t020",
+      "en": "He complained to the waiter.",
+      "answers": [
+        "se quejó al camarero",
+        "se ha quejado al camarero"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "complained",
+          "es": "quejarse"
+        },
+        {
+          "word": "waiter",
+          "es": "el camarero"
+        }
+      ],
+      "focus": "quejarse a (ante quién)"
+    },
+    {
+      "id": "verbos-3-t021",
+      "en": "They always complain about the noise.",
+      "answers": [
+        "siempre se quejan del ruido",
+        "se quejan siempre del ruido"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "complain",
+          "es": "quejarse"
+        }
+      ],
+      "focus": "quejarse de (motivo)"
+    },
+    {
+      "id": "verbos-3-t022",
+      "en": "I laugh a lot with my nephew.",
+      "answers": [
+        "me río mucho con mi sobrino"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "laugh",
+          "es": "reírse"
+        },
+        {
+          "word": "nephew",
+          "es": "el sobrino"
+        }
+      ],
+      "focus": "reírse con (divertirse)"
+    },
+    {
+      "id": "verbos-3-t023",
+      "en": "Don't laugh at him!",
+      "answers": [
+        "no te rías de él",
+        "no se ría de él",
+        "no os riáis de él",
+        "no se rían de él"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "laugh",
+          "es": "reírse"
+        }
+      ],
+      "focus": "reírse de (burlarse)"
+    },
+    {
+      "id": "verbos-3-t024",
+      "en": "She got angry with her brother.",
+      "answers": [
+        "se enfadó con su hermano",
+        "se ha enfadado con su hermano"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "got angry",
+          "es": "enfadarse"
+        }
+      ],
+      "focus": "enfadarse con + persona"
+    },
+    {
+      "id": "verbos-3-t025",
+      "en": "Don't get angry over nothing.",
+      "answers": [
+        "no te enfades por nada",
+        "no se enfade por nada",
+        "no os enfadéis por nada",
+        "no se enfaden por nada"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "get angry",
+          "es": "enfadarse"
+        }
+      ],
+      "focus": "enfadarse por + motivo"
+    },
+    {
+      "id": "verbos-3-t026",
+      "en": "I think about you every day.",
+      "answers": [
+        "pienso en ti todos los días",
+        "pienso en ti cada día",
+        "todos los días pienso en ti",
+        "cada día pienso en ti"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "think",
+          "es": "pensar"
+        }
+      ],
+      "focus": "pensar en (tener en mente)"
+    },
+    {
+      "id": "verbos-3-t027",
+      "en": "What do you think of my new car?",
+      "answers": [
+        "qué piensas de mi coche nuevo",
+        "qué piensas de mi nuevo coche",
+        "qué piensa de mi coche nuevo",
+        "qué piensa de mi nuevo coche",
+        "qué pensáis de mi coche nuevo",
+        "qué pensáis de mi nuevo coche",
+        "qué piensan de mi coche nuevo",
+        "qué piensan de mi nuevo coche"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "think",
+          "es": "pensar"
+        }
+      ],
+      "focus": "pensar de (opinión)"
+    },
+    {
+      "id": "verbos-3-t028",
+      "en": "I tried to sleep.",
+      "answers": [
+        "traté de dormir",
+        "trataba de dormir",
+        "he tratado de dormir"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "tried",
+          "es": "tratar"
+        }
+      ],
+      "focus": "tratar de (intentar)"
+    },
+    {
+      "id": "verbos-3-t029",
+      "en": "It's not about the money.",
+      "answers": [
+        "no se trata del dinero",
+        "no se trata de dinero"
+      ],
+      "prep": [
+        "del",
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "about",
+          "es": "tratarse"
+        }
+      ],
+      "focus": "tratarse de (ser cuestión de)"
+    },
+    {
+      "id": "verbos-3-t030",
+      "en": "I deal with customers every day.",
+      "answers": [
+        "trato con clientes todos los días",
+        "trato con clientes cada día",
+        "todos los días trato con clientes",
+        "cada día trato con clientes",
+        "trato con los clientes todos los días",
+        "trato con los clientes cada día"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "deal with",
+          "es": "tratar"
+        },
+        {
+          "word": "customers",
+          "es": "el cliente"
+        }
+      ],
+      "focus": "tratar con (relacionarse)"
+    },
+    {
+      "id": "verbos-3-t031",
+      "en": "He treats his employees badly.",
+      "answers": [
+        "trata mal a sus empleados",
+        "trata a sus empleados mal"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "treats",
+          "es": "tratar"
+        },
+        {
+          "word": "employees",
+          "es": "el empleado"
+        }
+      ],
+      "focus": "tratar a alguien bien / mal"
+    },
+    {
+      "id": "verbos-3-t032",
+      "en": "I've just arrived.",
+      "answers": [
+        "acabo de llegar"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "just",
+          "es": "acabar"
+        }
+      ],
+      "focus": "acabar de (pasado reciente)"
+    },
+    {
+      "id": "verbos-3-t033",
+      "en": "We must put an end to poverty.",
+      "answers": [
+        "hay que acabar con la pobreza",
+        "tenemos que acabar con la pobreza",
+        "debemos acabar con la pobreza"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "put an end",
+          "es": "acabar"
+        },
+        {
+          "word": "poverty",
+          "es": "la pobreza"
+        }
+      ],
+      "focus": "acabar con (eliminar)"
+    },
+    {
+      "id": "verbos-3-t034",
+      "en": "He ended up accepting the offer.",
+      "answers": [
+        "acabó por aceptar la oferta",
+        "acabó aceptando la oferta",
+        "ha acabado por aceptar la oferta",
+        "ha acabado aceptando la oferta"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "ended up",
+          "es": "acabar"
+        }
+      ],
+      "focus": "acabar por (finalmente)"
+    },
+    {
+      "id": "verbos-3-t035",
+      "en": "I finally found the keys.",
+      "answers": [
+        "por fin di con las llaves",
+        "al final di con las llaves",
+        "finalmente di con las llaves",
+        "por fin he dado con las llaves",
+        "al final he dado con las llaves",
+        "finalmente he dado con las llaves"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "found",
+          "es": "dar"
+        }
+      ],
+      "focus": "dar con (encontrar)"
+    },
+    {
+      "id": "verbos-3-t036",
+      "en": "My bedroom looks onto the street.",
+      "answers": [
+        "mi habitación da a la calle",
+        "mi dormitorio da a la calle",
+        "mi cuarto da a la calle"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "looks onto",
+          "es": "dar"
+        }
+      ],
+      "focus": "dar a (orientación)"
+    },
+    {
+      "id": "verbos-3-t037",
+      "en": "My dad has got into yoga.",
+      "answers": [
+        "a mi padre le ha dado por el yoga",
+        "a mi padre le ha dado por hacer yoga",
+        "a mi padre le dio por el yoga",
+        "a mi padre le dio por hacer yoga",
+        "le ha dado por el yoga a mi padre"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "got into",
+          "es": "dar"
+        }
+      ],
+      "focus": "darle a alguien por (afición repentina)"
+    },
+    {
+      "id": "verbos-3-t038",
+      "en": "You can count on us.",
+      "answers": [
+        "puedes contar con nosotros",
+        "puede contar con nosotros",
+        "podéis contar con nosotros",
+        "pueden contar con nosotros",
+        "puedes contar con nosotras",
+        "puede contar con nosotras",
+        "podéis contar con nosotras",
+        "pueden contar con nosotras"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "count on",
+          "es": "contar"
+        }
+      ],
+      "focus": "contar con (confiar en)"
+    },
+    {
+      "id": "verbos-3-t039",
+      "en": "I haven't told my parents yet.",
+      "answers": [
+        "todavía no se lo he contado a mis padres",
+        "aún no se lo he contado a mis padres",
+        "no se lo he contado a mis padres todavía",
+        "no se lo he contado a mis padres aún",
+        "no se lo he contado todavía a mis padres",
+        "no se lo he contado aún a mis padres"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "told",
+          "es": "contar"
+        }
+      ],
+      "focus": "contar algo a alguien"
+    },
+    {
+      "id": "verbos-3-t040",
+      "en": "She stopped smoking.",
+      "answers": [
+        "dejó de fumar",
+        "ha dejado de fumar"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "stopped",
+          "es": "dejar"
+        }
+      ],
+      "focus": "dejar de + infinitivo"
+    },
+    {
+      "id": "verbos-3-t041",
+      "en": "The boy started running.",
+      "answers": [
+        "el niño echó a correr",
+        "el niño se echó a correr",
+        "el chico echó a correr",
+        "el chico se echó a correr"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "started",
+          "es": "echar"
+        }
+      ],
+      "focus": "echar(se) a + infinitivo"
+    },
+    {
+      "id": "verbos-3-t042",
+      "en": "I miss my mother's cooking.",
+      "answers": [
+        "echo de menos la comida de mi madre"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "miss",
+          "es": "echar"
+        }
+      ],
+      "focus": "echar de menos"
+    },
+    {
+      "id": "verbos-3-t043",
+      "en": "Pablo broke up with his girlfriend.",
+      "answers": [
+        "pablo rompió con su novia",
+        "pablo ha roto con su novia"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "broke up",
+          "es": "romper"
+        }
+      ],
+      "focus": "romper con (terminar una relación)"
+    },
+    {
+      "id": "verbos-3-t044",
+      "en": "She burst into tears.",
+      "answers": [
+        "rompió a llorar",
+        "se echó a llorar"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "burst into",
+          "es": "romper"
+        }
+      ],
+      "focus": "romper a + infinitivo"
+    },
+    {
+      "id": "verbos-3-t045",
+      "en": "Do you believe in ghosts?",
+      "answers": [
+        "crees en los fantasmas",
+        "cree en los fantasmas",
+        "creéis en los fantasmas",
+        "creen en los fantasmas",
+        "crees en fantasmas",
+        "cree en fantasmas",
+        "creéis en fantasmas",
+        "creen en fantasmas"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "believe",
+          "es": "creer"
+        },
+        {
+          "word": "ghosts",
+          "es": "el fantasma"
+        }
+      ],
+      "focus": "creer en (tener fe)"
+    },
+    {
+      "id": "verbos-3-t046",
+      "en": "I don't believe your brother.",
+      "answers": [
+        "no creo a tu hermano",
+        "no le creo a tu hermano",
+        "no creo a su hermano",
+        "no le creo a su hermano",
+        "no creo a vuestro hermano",
+        "no le creo a vuestro hermano"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "believe",
+          "es": "creer"
+        }
+      ],
+      "focus": "creer a alguien"
+    },
+    {
+      "id": "verbos-3-t047",
+      "en": "We got on the wrong train.",
+      "answers": [
+        "nos equivocamos de tren",
+        "nos hemos equivocado de tren"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "wrong",
+          "es": "equivocarse"
+        }
+      ],
+      "focus": "equivocarse de (elegir mal)"
+    },
+    {
+      "id": "verbos-3-t048",
+      "en": "I made a mistake in the last question.",
+      "answers": [
+        "me equivoqué en la última pregunta",
+        "me he equivocado en la última pregunta"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "made a mistake",
+          "es": "equivocarse"
+        }
+      ],
+      "focus": "equivocarse en (cometer un error)"
+    },
+    {
+      "id": "verbos-3-t049",
+      "en": "Don't interfere in my affairs.",
+      "answers": [
+        "no te metas en mis asuntos",
+        "no se meta en mis asuntos",
+        "no os metáis en mis asuntos",
+        "no se metan en mis asuntos"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "interfere",
+          "es": "meterse"
+        },
+        {
+          "word": "affairs",
+          "es": "el asunto"
+        }
+      ],
+      "focus": "meterse en (entrometerse)"
+    },
+    {
+      "id": "verbos-3-t050",
+      "en": "They always pick on the new boy.",
+      "answers": [
+        "siempre se meten con el chico nuevo",
+        "se meten siempre con el chico nuevo",
+        "siempre se meten con el niño nuevo",
+        "se meten siempre con el niño nuevo"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "pick on",
+          "es": "meterse"
+        }
+      ],
+      "focus": "meterse con (provocar)"
+    }
   ]
 }

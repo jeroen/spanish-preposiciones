@@ -742,5 +742,857 @@
       "explanation": "con respecto a = sobre (tema).",
       "verb": "con respecto a"
     }
+  ],
+  "translations": [
+    {
+      "id": "locuciones-t001",
+      "en": "We went out despite the rain.",
+      "answers": [
+        "salimos a pesar de la lluvia",
+        "salimos pese a la lluvia",
+        "hemos salido a pesar de la lluvia",
+        "hemos salido pese a la lluvia",
+        "a pesar de la lluvia, salimos",
+        "a pesar de la lluvia, hemos salido",
+        "pese a la lluvia, salimos",
+        "pese a la lluvia, hemos salido"
+      ],
+      "prep": [
+        "a pesar de",
+        "pese a"
+      ],
+      "hints": [
+        {
+          "word": "despite",
+          "es": "pesar"
+        },
+        {
+          "word": "went out",
+          "es": "salir"
+        },
+        {
+          "word": "rain",
+          "es": "la lluvia"
+        }
+      ],
+      "focus": "a pesar de"
+    },
+    {
+      "id": "locuciones-t002",
+      "en": "Despite the traffic, they arrived on time.",
+      "answers": [
+        "a pesar del tráfico, llegaron a tiempo",
+        "a pesar del tráfico, han llegado a tiempo",
+        "pese al tráfico, llegaron a tiempo",
+        "pese al tráfico, han llegado a tiempo",
+        "llegaron a tiempo a pesar del tráfico",
+        "llegaron a tiempo pese al tráfico",
+        "han llegado a tiempo a pesar del tráfico",
+        "han llegado a tiempo pese al tráfico"
+      ],
+      "prep": [
+        "a pesar del",
+        "pese al"
+      ],
+      "hints": [
+        {
+          "word": "Despite",
+          "es": "pesar"
+        },
+        {
+          "word": "traffic",
+          "es": "el tráfico"
+        },
+        {
+          "word": "on time",
+          "es": "a tiempo"
+        }
+      ],
+      "focus": "a pesar de"
+    },
+    {
+      "id": "locuciones-t003",
+      "en": "The road is closed because of the snow.",
+      "answers": [
+        "la carretera está cerrada debido a la nieve",
+        "la carretera está cerrada a causa de la nieve",
+        "la carretera está cerrada por culpa de la nieve",
+        "debido a la nieve, la carretera está cerrada",
+        "a causa de la nieve, la carretera está cerrada",
+        "por culpa de la nieve, la carretera está cerrada"
+      ],
+      "prep": [
+        "debido a",
+        "a causa de",
+        "por culpa de"
+      ],
+      "hints": [
+        {
+          "word": "because",
+          "es": "causa / debido"
+        },
+        {
+          "word": "road",
+          "es": "la carretera"
+        },
+        {
+          "word": "snow",
+          "es": "la nieve"
+        }
+      ],
+      "focus": "a causa de / debido a"
+    },
+    {
+      "id": "locuciones-t004",
+      "en": "We missed the bus because of the traffic.",
+      "answers": [
+        "perdimos el autobús por culpa del tráfico",
+        "perdimos el autobús a causa del tráfico",
+        "perdimos el autobús debido al tráfico",
+        "hemos perdido el autobús por culpa del tráfico",
+        "hemos perdido el autobús a causa del tráfico",
+        "hemos perdido el autobús debido al tráfico",
+        "por culpa del tráfico, perdimos el autobús",
+        "por culpa del tráfico, hemos perdido el autobús",
+        "a causa del tráfico, perdimos el autobús",
+        "a causa del tráfico, hemos perdido el autobús",
+        "debido al tráfico, perdimos el autobús",
+        "debido al tráfico, hemos perdido el autobús"
+      ],
+      "prep": [
+        "por culpa del",
+        "a causa del",
+        "debido al"
+      ],
+      "hints": [
+        {
+          "word": "because",
+          "es": "culpa / causa / debido"
+        },
+        {
+          "word": "missed",
+          "es": "perder"
+        },
+        {
+          "word": "traffic",
+          "es": "el tráfico"
+        }
+      ],
+      "focus": "por culpa de"
+    },
+    {
+      "id": "locuciones-t005",
+      "en": "I passed thanks to your help.",
+      "answers": [
+        "aprobé gracias a tu ayuda",
+        "aprobé gracias a su ayuda",
+        "he aprobado gracias a tu ayuda",
+        "he aprobado gracias a su ayuda",
+        "gracias a tu ayuda, aprobé",
+        "gracias a tu ayuda, he aprobado",
+        "gracias a su ayuda, aprobé",
+        "gracias a su ayuda, he aprobado"
+      ],
+      "prep": [
+        "gracias a"
+      ],
+      "hints": [
+        {
+          "word": "thanks",
+          "es": "gracias"
+        },
+        {
+          "word": "passed",
+          "es": "aprobar"
+        },
+        {
+          "word": "help",
+          "es": "la ayuda"
+        }
+      ],
+      "focus": "gracias a"
+    },
+    {
+      "id": "locuciones-t006",
+      "en": "Thanks to him, we won.",
+      "answers": [
+        "gracias a él, ganamos",
+        "gracias a él, hemos ganado",
+        "ganamos gracias a él",
+        "hemos ganado gracias a él"
+      ],
+      "prep": [
+        "gracias a"
+      ],
+      "hints": [
+        {
+          "word": "Thanks",
+          "es": "gracias"
+        },
+        {
+          "word": "won",
+          "es": "ganar"
+        }
+      ],
+      "focus": "gracias a"
+    },
+    {
+      "id": "locuciones-t007",
+      "en": "Why do you drink tea instead of coffee?",
+      "answers": [
+        "por qué tomas té en vez de café",
+        "por qué tomas té en lugar de café",
+        "por qué bebes té en vez de café",
+        "por qué bebes té en lugar de café",
+        "por qué toma té en vez de café",
+        "por qué toma té en lugar de café",
+        "por qué bebe té en vez de café",
+        "por qué bebe té en lugar de café"
+      ],
+      "prep": [
+        "en vez de",
+        "en lugar de"
+      ],
+      "hints": [
+        {
+          "word": "instead",
+          "es": "vez / lugar"
+        },
+        {
+          "word": "tea",
+          "es": "el té"
+        }
+      ],
+      "focus": "en vez de / en lugar de"
+    },
+    {
+      "id": "locuciones-t008",
+      "en": "Instead of complaining, help me.",
+      "answers": [
+        "en vez de quejarte, ayúdame",
+        "en lugar de quejarte, ayúdame",
+        "ayúdame en vez de quejarte",
+        "ayúdame en lugar de quejarte",
+        "en vez de quejarse, ayúdeme",
+        "en lugar de quejarse, ayúdeme",
+        "ayúdeme en vez de quejarse",
+        "ayúdeme en lugar de quejarse"
+      ],
+      "prep": [
+        "en vez de",
+        "en lugar de"
+      ],
+      "hints": [
+        {
+          "word": "Instead",
+          "es": "vez / lugar"
+        },
+        {
+          "word": "complaining",
+          "es": "quejarse"
+        }
+      ],
+      "focus": "en vez de / en lugar de"
+    },
+    {
+      "id": "locuciones-t009",
+      "en": "Ana came instead of her brother.",
+      "answers": [
+        "ana vino en vez de su hermano",
+        "ana vino en lugar de su hermano",
+        "vino ana en vez de su hermano",
+        "vino ana en lugar de su hermano",
+        "ana ha venido en vez de su hermano",
+        "ana ha venido en lugar de su hermano",
+        "ha venido ana en vez de su hermano",
+        "ha venido ana en lugar de su hermano",
+        "en vez de su hermano, vino ana",
+        "en vez de su hermano, ha venido ana",
+        "en lugar de su hermano, vino ana",
+        "en lugar de su hermano, ha venido ana"
+      ],
+      "prep": [
+        "en vez de",
+        "en lugar de"
+      ],
+      "hints": [
+        {
+          "word": "instead",
+          "es": "vez / lugar"
+        }
+      ],
+      "focus": "en vez de / en lugar de"
+    },
+    {
+      "id": "locuciones-t010",
+      "en": "As for the price, it's reasonable.",
+      "answers": [
+        "en cuanto al precio, es razonable",
+        "con respecto al precio, es razonable",
+        "respecto al precio, es razonable"
+      ],
+      "prep": [
+        "en cuanto al",
+        "respecto al"
+      ],
+      "hints": [
+        {
+          "word": "As for",
+          "es": "cuanto / respecto"
+        },
+        {
+          "word": "price",
+          "es": "el precio"
+        }
+      ],
+      "focus": "en cuanto a"
+    },
+    {
+      "id": "locuciones-t011",
+      "en": "Regarding your email, I agree.",
+      "answers": [
+        "con respecto a tu correo, estoy de acuerdo",
+        "con respecto a su correo, estoy de acuerdo",
+        "respecto a tu correo, estoy de acuerdo",
+        "respecto a su correo, estoy de acuerdo",
+        "en cuanto a tu correo, estoy de acuerdo",
+        "en cuanto a su correo, estoy de acuerdo",
+        "en relación con tu correo, estoy de acuerdo",
+        "en relación con su correo, estoy de acuerdo",
+        "con relación a tu correo, estoy de acuerdo",
+        "con relación a su correo, estoy de acuerdo"
+      ],
+      "prep": [
+        "respecto a",
+        "en cuanto a",
+        "en relación con",
+        "con relación a"
+      ],
+      "hints": [
+        {
+          "word": "Regarding",
+          "es": "respecto / cuanto"
+        },
+        {
+          "word": "email",
+          "es": "el correo"
+        },
+        {
+          "word": "agree",
+          "es": "estar de acuerdo"
+        }
+      ],
+      "focus": "con respecto a"
+    },
+    {
+      "id": "locuciones-t012",
+      "en": "I found the flat through my brother.",
+      "answers": [
+        "encontré el piso a través de mi hermano",
+        "encontré el piso por medio de mi hermano",
+        "he encontrado el piso a través de mi hermano",
+        "he encontrado el piso por medio de mi hermano",
+        "a través de mi hermano, encontré el piso",
+        "a través de mi hermano, he encontrado el piso",
+        "por medio de mi hermano, encontré el piso",
+        "por medio de mi hermano, he encontrado el piso"
+      ],
+      "prep": [
+        "a través de",
+        "por medio de"
+      ],
+      "hints": [
+        {
+          "word": "through",
+          "es": "través / medio"
+        },
+        {
+          "word": "found",
+          "es": "encontrar"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "a través de"
+    },
+    {
+      "id": "locuciones-t013",
+      "en": "In case of fire, use the stairs.",
+      "answers": [
+        "en caso de incendio, usa las escaleras",
+        "en caso de incendio, utiliza las escaleras",
+        "en caso de incendio, use las escaleras",
+        "en caso de incendio, utilice las escaleras",
+        "usa las escaleras en caso de incendio",
+        "utiliza las escaleras en caso de incendio",
+        "use las escaleras en caso de incendio",
+        "utilice las escaleras en caso de incendio"
+      ],
+      "prep": [
+        "en caso de"
+      ],
+      "hints": [
+        {
+          "word": "In case",
+          "es": "caso"
+        },
+        {
+          "word": "fire",
+          "es": "el incendio"
+        },
+        {
+          "word": "stairs",
+          "es": "las escaleras"
+        }
+      ],
+      "focus": "en caso de"
+    },
+    {
+      "id": "locuciones-t014",
+      "en": "Take an umbrella in case of rain.",
+      "answers": [
+        "llévate un paraguas en caso de lluvia",
+        "coge un paraguas en caso de lluvia",
+        "llévese un paraguas en caso de lluvia",
+        "coja un paraguas en caso de lluvia",
+        "en caso de lluvia, llévate un paraguas",
+        "en caso de lluvia, coge un paraguas",
+        "en caso de lluvia, llévese un paraguas",
+        "en caso de lluvia, coja un paraguas"
+      ],
+      "prep": [
+        "en caso de"
+      ],
+      "hints": [
+        {
+          "word": "Take",
+          "es": "llevarse"
+        },
+        {
+          "word": "umbrella",
+          "es": "el paraguas"
+        },
+        {
+          "word": "case",
+          "es": "caso"
+        },
+        {
+          "word": "rain",
+          "es": "la lluvia"
+        }
+      ],
+      "focus": "en caso de"
+    },
+    {
+      "id": "locuciones-t015",
+      "en": "After a few minutes, he came back.",
+      "answers": [
+        "al cabo de unos minutos, volvió",
+        "al cabo de unos minutos, regresó",
+        "al cabo de algunos minutos, volvió",
+        "al cabo de algunos minutos, regresó",
+        "volvió al cabo de unos minutos",
+        "volvió al cabo de algunos minutos",
+        "regresó al cabo de unos minutos",
+        "regresó al cabo de algunos minutos"
+      ],
+      "prep": [
+        "al cabo de"
+      ],
+      "hints": [
+        {
+          "word": "After",
+          "es": "cabo"
+        },
+        {
+          "word": "came back",
+          "es": "volver"
+        }
+      ],
+      "focus": "al cabo de"
+    },
+    {
+      "id": "locuciones-t016",
+      "en": "There's a pharmacy opposite my house.",
+      "answers": [
+        "hay una farmacia frente a mi casa",
+        "hay una farmacia enfrente de mi casa",
+        "frente a mi casa hay una farmacia",
+        "enfrente de mi casa hay una farmacia"
+      ],
+      "prep": [
+        "frente a",
+        "enfrente de"
+      ],
+      "hints": [
+        {
+          "word": "opposite",
+          "es": "frente"
+        },
+        {
+          "word": "pharmacy",
+          "es": "la farmacia"
+        }
+      ],
+      "focus": "frente a"
+    },
+    {
+      "id": "locuciones-t017",
+      "en": "What can we do in the face of this crisis?",
+      "answers": [
+        "qué podemos hacer frente a esta crisis",
+        "qué se puede hacer frente a esta crisis"
+      ],
+      "prep": [
+        "frente a"
+      ],
+      "hints": [
+        {
+          "word": "face",
+          "es": "frente"
+        },
+        {
+          "word": "crisis",
+          "es": "la crisis"
+        }
+      ],
+      "focus": "frente a"
+    },
+    {
+      "id": "locuciones-t018",
+      "en": "From Monday, the shop opens at nine.",
+      "answers": [
+        "a partir del lunes, la tienda abre a las nueve",
+        "a partir del lunes, la tienda abrirá a las nueve",
+        "a partir del lunes, la tienda va a abrir a las nueve",
+        "la tienda abre a las nueve a partir del lunes",
+        "la tienda abrirá a las nueve a partir del lunes",
+        "la tienda va a abrir a las nueve a partir del lunes"
+      ],
+      "prep": [
+        "a partir del"
+      ],
+      "hints": [
+        {
+          "word": "From",
+          "es": "partir"
+        },
+        {
+          "word": "shop",
+          "es": "la tienda"
+        }
+      ],
+      "focus": "a partir de"
+    },
+    {
+      "id": "locuciones-t019",
+      "en": "Are you for or against the project?",
+      "answers": [
+        "estás a favor o en contra del proyecto",
+        "está a favor o en contra del proyecto",
+        "estáis a favor o en contra del proyecto"
+      ],
+      "prep": [
+        "a favor",
+        "en contra del"
+      ],
+      "hints": [
+        {
+          "word": "for",
+          "es": "favor"
+        },
+        {
+          "word": "against",
+          "es": "contra"
+        }
+      ],
+      "focus": "a favor de / en contra de"
+    },
+    {
+      "id": "locuciones-t020",
+      "en": "Everyone voted in favour of the proposal.",
+      "answers": [
+        "todos votaron a favor de la propuesta",
+        "todos han votado a favor de la propuesta",
+        "todo el mundo votó a favor de la propuesta",
+        "todo el mundo ha votado a favor de la propuesta"
+      ],
+      "prep": [
+        "a favor de"
+      ],
+      "hints": [
+        {
+          "word": "favour",
+          "es": "favor"
+        },
+        {
+          "word": "voted",
+          "es": "votar"
+        },
+        {
+          "word": "proposal",
+          "es": "la propuesta"
+        }
+      ],
+      "focus": "a favor de"
+    },
+    {
+      "id": "locuciones-t021",
+      "en": "I'll help you in exchange for a dinner.",
+      "answers": [
+        "te ayudo a cambio de una cena",
+        "te ayudaré a cambio de una cena",
+        "te voy a ayudar a cambio de una cena",
+        "voy a ayudarte a cambio de una cena",
+        "le ayudo a cambio de una cena",
+        "le ayudaré a cambio de una cena",
+        "le voy a ayudar a cambio de una cena",
+        "voy a ayudarle a cambio de una cena"
+      ],
+      "prep": [
+        "a cambio de"
+      ],
+      "hints": [
+        {
+          "word": "exchange",
+          "es": "cambio"
+        },
+        {
+          "word": "dinner",
+          "es": "la cena"
+        }
+      ],
+      "focus": "a cambio de"
+    },
+    {
+      "id": "locuciones-t022",
+      "en": "Everyone came, with the exception of Luis.",
+      "answers": [
+        "vinieron todos, a excepción de luis",
+        "vinieron todos, con excepción de luis",
+        "todos vinieron, a excepción de luis",
+        "todos vinieron, con excepción de luis",
+        "han venido todos, a excepción de luis",
+        "han venido todos, con excepción de luis",
+        "todos han venido, a excepción de luis",
+        "todos han venido, con excepción de luis"
+      ],
+      "prep": [
+        "a excepción de",
+        "con excepción de"
+      ],
+      "hints": [
+        {
+          "word": "exception",
+          "es": "excepción"
+        }
+      ],
+      "focus": "a excepción de"
+    },
+    {
+      "id": "locuciones-t023",
+      "en": "Prices rose throughout the year.",
+      "answers": [
+        "los precios subieron a lo largo del año",
+        "los precios han subido a lo largo del año",
+        "a lo largo del año, los precios subieron",
+        "a lo largo del año, los precios han subido"
+      ],
+      "prep": [
+        "a lo largo del"
+      ],
+      "hints": [
+        {
+          "word": "throughout",
+          "es": "largo"
+        },
+        {
+          "word": "rose",
+          "es": "subir"
+        },
+        {
+          "word": "Prices",
+          "es": "los precios"
+        }
+      ],
+      "focus": "a lo largo de"
+    },
+    {
+      "id": "locuciones-t024",
+      "en": "She came together with her parents.",
+      "answers": [
+        "vino junto con sus padres",
+        "vino junto a sus padres",
+        "ha venido junto con sus padres",
+        "ha venido junto a sus padres"
+      ],
+      "prep": [
+        "junto con",
+        "junto a"
+      ],
+      "hints": [
+        {
+          "word": "together",
+          "es": "junto"
+        }
+      ],
+      "focus": "junto con"
+    },
+    {
+      "id": "locuciones-t025",
+      "en": "When it comes to cooking, he's the best.",
+      "answers": [
+        "a la hora de cocinar, es el mejor",
+        "a la hora de cocinar, él es el mejor",
+        "es el mejor a la hora de cocinar"
+      ],
+      "prep": [
+        "a la hora de"
+      ],
+      "hints": [
+        {
+          "word": "When it comes to",
+          "es": "hora"
+        },
+        {
+          "word": "cooking",
+          "es": "cocinar"
+        }
+      ],
+      "focus": "a la hora de"
+    },
+    {
+      "id": "locuciones-t026",
+      "en": "For lack of time, we didn't go.",
+      "answers": [
+        "a falta de tiempo, no fuimos",
+        "a falta de tiempo, no hemos ido",
+        "por falta de tiempo, no fuimos",
+        "por falta de tiempo, no hemos ido",
+        "no fuimos por falta de tiempo",
+        "no fuimos a falta de tiempo",
+        "no hemos ido por falta de tiempo",
+        "no hemos ido a falta de tiempo"
+      ],
+      "prep": [
+        "a falta de",
+        "por falta de"
+      ],
+      "hints": [
+        {
+          "word": "lack",
+          "es": "falta"
+        }
+      ],
+      "focus": "a falta de"
+    },
+    {
+      "id": "locuciones-t027",
+      "en": "He left in search of work.",
+      "answers": [
+        "se fue en busca de trabajo",
+        "se marchó en busca de trabajo",
+        "salió en busca de trabajo",
+        "se ha ido en busca de trabajo",
+        "se ha marchado en busca de trabajo"
+      ],
+      "prep": [
+        "en busca de"
+      ],
+      "hints": [
+        {
+          "word": "search",
+          "es": "busca"
+        },
+        {
+          "word": "left",
+          "es": "irse"
+        }
+      ],
+      "focus": "en busca de"
+    },
+    {
+      "id": "locuciones-t028",
+      "en": "We save money in order to buy a flat.",
+      "answers": [
+        "ahorramos dinero con el fin de comprar un piso",
+        "ahorramos dinero con el fin de comprarnos un piso",
+        "ahorramos dinero a fin de comprar un piso",
+        "ahorramos dinero a fin de comprarnos un piso"
+      ],
+      "prep": [
+        "con el fin de",
+        "a fin de"
+      ],
+      "hints": [
+        {
+          "word": "in order to",
+          "es": "fin"
+        },
+        {
+          "word": "save",
+          "es": "ahorrar"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "con el fin de / a fin de"
+    },
+    {
+      "id": "locuciones-t029",
+      "en": "Prices vary depending on the season.",
+      "answers": [
+        "los precios varían en función de la temporada",
+        "los precios varían dependiendo de la temporada"
+      ],
+      "prep": [
+        "en función de",
+        "dependiendo de"
+      ],
+      "hints": [
+        {
+          "word": "depending",
+          "es": "función"
+        },
+        {
+          "word": "vary",
+          "es": "variar"
+        },
+        {
+          "word": "season",
+          "es": "la temporada"
+        }
+      ],
+      "focus": "en función de"
+    },
+    {
+      "id": "locuciones-t030",
+      "en": "What changed as a result of the accident?",
+      "answers": [
+        "qué cambió a raíz del accidente",
+        "qué cambió como consecuencia del accidente",
+        "qué ha cambiado a raíz del accidente",
+        "qué ha cambiado como consecuencia del accidente"
+      ],
+      "prep": [
+        "a raíz del",
+        "como consecuencia del"
+      ],
+      "hints": [
+        {
+          "word": "result",
+          "es": "raíz"
+        },
+        {
+          "word": "changed",
+          "es": "cambiar"
+        }
+      ],
+      "focus": "a raíz de"
+    }
   ]
 }

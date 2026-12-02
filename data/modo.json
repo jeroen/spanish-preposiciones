@@ -549,5 +549,588 @@
       ],
       "explanation": "de buena gana: con gusto"
     }
+  ],
+  "translations": [
+    {
+      "id": "modo-t001",
+      "en": "We go to school on foot.",
+      "answers": [
+        "vamos al colegio a pie",
+        "vamos a pie al colegio",
+        "vamos a la escuela a pie",
+        "vamos a pie a la escuela",
+        "vamos al cole a pie",
+        "vamos a pie al cole"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "school",
+          "es": "el colegio"
+        }
+      ],
+      "focus": "a pie"
+    },
+    {
+      "id": "modo-t002",
+      "en": "She writes the letters by hand.",
+      "answers": [
+        "escribe las cartas a mano",
+        "escribe a mano las cartas"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [],
+      "focus": "a mano"
+    },
+    {
+      "id": "modo-t003",
+      "en": "Did you come by train?",
+      "answers": [
+        "viniste en tren",
+        "has venido en tren",
+        "vino en tren",
+        "ha venido en tren",
+        "vinisteis en tren",
+        "habéis venido en tren",
+        "vinieron en tren",
+        "han venido en tren"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [],
+      "focus": "en + transporte con motor"
+    },
+    {
+      "id": "modo-t004",
+      "en": "We spoke by phone yesterday.",
+      "answers": [
+        "ayer hablamos por teléfono",
+        "hablamos por teléfono ayer",
+        "hablamos ayer por teléfono"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "por teléfono"
+    },
+    {
+      "id": "modo-t005",
+      "en": "Drive carefully!",
+      "answers": [
+        "conduce con cuidado",
+        "conduzca con cuidado",
+        "conducid con cuidado",
+        "conduzcan con cuidado"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "Drive",
+          "es": "conducir"
+        }
+      ],
+      "focus": "con cuidado"
+    },
+    {
+      "id": "modo-t006",
+      "en": "I drink coffee without sugar.",
+      "answers": [
+        "tomo el café sin azúcar",
+        "tomo café sin azúcar",
+        "bebo el café sin azúcar",
+        "bebo café sin azúcar"
+      ],
+      "prep": [
+        "sin"
+      ],
+      "hints": [
+        {
+          "word": "sugar",
+          "es": "el azúcar"
+        }
+      ],
+      "focus": "sin + sustantivo"
+    },
+    {
+      "id": "modo-t007",
+      "en": "He left without saying goodbye.",
+      "answers": [
+        "se fue sin despedirse",
+        "se marchó sin despedirse",
+        "se fue sin decir adiós",
+        "se marchó sin decir adiós",
+        "se ha ido sin despedirse",
+        "se ha marchado sin despedirse",
+        "se ha ido sin decir adiós",
+        "se ha marchado sin decir adiós"
+      ],
+      "prep": [
+        "sin"
+      ],
+      "hints": [
+        {
+          "word": "saying goodbye",
+          "es": "despedirse"
+        }
+      ],
+      "focus": "sin + infinitivo"
+    },
+    {
+      "id": "modo-t008",
+      "en": "According to the doctor, it's nothing serious.",
+      "answers": [
+        "según el médico, no es nada grave",
+        "no es nada grave, según el médico",
+        "según la médica, no es nada grave",
+        "según el doctor, no es nada grave",
+        "según la doctora, no es nada grave"
+      ],
+      "prep": [
+        "según"
+      ],
+      "hints": [
+        {
+          "word": "serious",
+          "es": "grave"
+        }
+      ],
+      "focus": "según"
+    },
+    {
+      "id": "modo-t009",
+      "en": "She knows the song by heart.",
+      "answers": [
+        "se sabe la canción de memoria",
+        "se sabe de memoria la canción",
+        "sabe la canción de memoria",
+        "sabe de memoria la canción"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de memoria"
+    },
+    {
+      "id": "modo-t010",
+      "en": "We stood during the whole concert.",
+      "answers": [
+        "estuvimos de pie todo el concierto",
+        "estuvimos de pie durante todo el concierto",
+        "estábamos de pie todo el concierto",
+        "estábamos de pie durante todo el concierto",
+        "hemos estado de pie todo el concierto",
+        "hemos estado de pie durante todo el concierto"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de pie"
+    },
+    {
+      "id": "modo-t011",
+      "en": "Despite the rain, we went out.",
+      "answers": [
+        "a pesar de la lluvia, salimos",
+        "salimos a pesar de la lluvia",
+        "a pesar de la lluvia, hemos salido",
+        "hemos salido a pesar de la lluvia"
+      ],
+      "prep": [
+        "a pesar de"
+      ],
+      "hints": [
+        {
+          "word": "went out",
+          "es": "salir"
+        }
+      ],
+      "focus": "a pesar de"
+    },
+    {
+      "id": "modo-t012",
+      "en": "I passed the exam thanks to my sister.",
+      "answers": [
+        "aprobé el examen gracias a mi hermana",
+        "he aprobado el examen gracias a mi hermana",
+        "gracias a mi hermana, aprobé el examen",
+        "gracias a mi hermana, he aprobado el examen"
+      ],
+      "prep": [
+        "gracias a"
+      ],
+      "hints": [
+        {
+          "word": "passed",
+          "es": "aprobar"
+        }
+      ],
+      "focus": "gracias a"
+    },
+    {
+      "id": "modo-t013",
+      "en": "I didn't do it on purpose.",
+      "answers": [
+        "no lo hice a propósito",
+        "no lo he hecho a propósito"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [],
+      "focus": "a propósito"
+    },
+    {
+      "id": "modo-t014",
+      "en": "He said it as a joke.",
+      "answers": [
+        "lo dijo en broma",
+        "lo ha dicho en broma",
+        "lo decía en broma"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "joke",
+          "es": "la broma"
+        }
+      ],
+      "focus": "en broma"
+    },
+    {
+      "id": "modo-t015",
+      "en": "Speak in a low voice.",
+      "answers": [
+        "habla en voz baja",
+        "hable en voz baja",
+        "hablad en voz baja",
+        "hablen en voz baja"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "voice",
+          "es": "la voz"
+        }
+      ],
+      "focus": "en voz baja"
+    },
+    {
+      "id": "modo-t016",
+      "en": "Read the text out loud.",
+      "answers": [
+        "lee el texto en voz alta",
+        "lee en voz alta el texto",
+        "lea el texto en voz alta",
+        "lea en voz alta el texto",
+        "leed el texto en voz alta",
+        "leed en voz alta el texto",
+        "lean el texto en voz alta",
+        "lean en voz alta el texto"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [],
+      "focus": "en voz alta"
+    },
+    {
+      "id": "modo-t017",
+      "en": "They travelled by plane.",
+      "answers": [
+        "viajaron en avión",
+        "han viajado en avión",
+        "viajaban en avión"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "plane",
+          "es": "el avión"
+        }
+      ],
+      "focus": "en + transporte con motor"
+    },
+    {
+      "id": "modo-t018",
+      "en": "I go to work by bike.",
+      "answers": [
+        "voy a trabajar en bici",
+        "voy a trabajar en bicicleta",
+        "voy en bici a trabajar",
+        "voy en bicicleta a trabajar",
+        "voy al trabajo en bici",
+        "voy al trabajo en bicicleta",
+        "voy en bici al trabajo",
+        "voy en bicicleta al trabajo"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [],
+      "focus": "en bici"
+    },
+    {
+      "id": "modo-t019",
+      "en": "They arrived on horseback.",
+      "answers": [
+        "llegaron a caballo",
+        "han llegado a caballo",
+        "llegaban a caballo"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "horseback",
+          "es": "el caballo"
+        }
+      ],
+      "focus": "a caballo"
+    },
+    {
+      "id": "modo-t020",
+      "en": "Cut the bread with this knife.",
+      "answers": [
+        "corta el pan con este cuchillo",
+        "corte el pan con este cuchillo",
+        "cortad el pan con este cuchillo",
+        "corten el pan con este cuchillo"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "knife",
+          "es": "el cuchillo"
+        }
+      ],
+      "focus": "con + instrumento"
+    },
+    {
+      "id": "modo-t021",
+      "en": "She looked at me with surprise.",
+      "answers": [
+        "me miró con sorpresa",
+        "me miraba con sorpresa",
+        "me ha mirado con sorpresa"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [],
+      "focus": "con + emoción"
+    },
+    {
+      "id": "modo-t022",
+      "en": "They saw each other in secret.",
+      "answers": [
+        "se veían a escondidas",
+        "se vieron a escondidas",
+        "se han visto a escondidas",
+        "se veían en secreto",
+        "se vieron en secreto",
+        "se han visto en secreto"
+      ],
+      "prep": [
+        "a",
+        "en"
+      ],
+      "hints": [],
+      "focus": "a escondidas"
+    },
+    {
+      "id": "modo-t023",
+      "en": "Little by little, I'm learning Spanish.",
+      "answers": [
+        "poco a poco estoy aprendiendo español",
+        "poco a poco aprendo español",
+        "poco a poco voy aprendiendo español",
+        "estoy aprendiendo español poco a poco",
+        "aprendo español poco a poco",
+        "voy aprendiendo español poco a poco"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [],
+      "focus": "poco a poco"
+    },
+    {
+      "id": "modo-t024",
+      "en": "They left in a hurry.",
+      "answers": [
+        "salieron a toda prisa",
+        "se fueron a toda prisa",
+        "se marcharon a toda prisa",
+        "han salido a toda prisa",
+        "se han ido a toda prisa",
+        "salieron con prisa",
+        "se fueron con prisa",
+        "se marcharon con prisa"
+      ],
+      "prep": [
+        "a",
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "hurry",
+          "es": "la prisa"
+        }
+      ],
+      "focus": "a toda prisa"
+    },
+    {
+      "id": "modo-t025",
+      "en": "She did it reluctantly.",
+      "answers": [
+        "lo hizo de mala gana",
+        "lo ha hecho de mala gana",
+        "lo hacía de mala gana",
+        "lo hizo a regañadientes",
+        "lo ha hecho a regañadientes",
+        "lo hacía a regañadientes"
+      ],
+      "prep": [
+        "de",
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "reluctantly",
+          "es": "mala gana"
+        }
+      ],
+      "focus": "de mala gana"
+    },
+    {
+      "id": "modo-t026",
+      "en": "She prayed on her knees.",
+      "answers": [
+        "rezaba de rodillas",
+        "rezó de rodillas",
+        "ha rezado de rodillas"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "prayed",
+          "es": "rezar"
+        },
+        {
+          "word": "knees",
+          "es": "las rodillas"
+        }
+      ],
+      "focus": "de rodillas"
+    },
+    {
+      "id": "modo-t027",
+      "en": "We came in on tiptoe.",
+      "answers": [
+        "entramos de puntillas",
+        "hemos entrado de puntillas",
+        "entrábamos de puntillas"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "tiptoe",
+          "es": "las puntillas"
+        }
+      ],
+      "focus": "de puntillas"
+    },
+    {
+      "id": "modo-t028",
+      "en": "The door closed suddenly.",
+      "answers": [
+        "la puerta se cerró de golpe",
+        "la puerta se cerró de repente",
+        "la puerta se cerró de pronto",
+        "la puerta se ha cerrado de golpe",
+        "la puerta se ha cerrado de repente",
+        "la puerta se ha cerrado de pronto",
+        "de repente se cerró la puerta",
+        "de golpe se cerró la puerta"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de golpe"
+    },
+    {
+      "id": "modo-t029",
+      "en": "The data was obtained through a survey.",
+      "answers": [
+        "los datos se obtuvieron mediante una encuesta",
+        "los datos se obtuvieron a través de una encuesta",
+        "los datos se obtuvieron por medio de una encuesta",
+        "los datos se han obtenido mediante una encuesta",
+        "los datos se han obtenido a través de una encuesta",
+        "los datos se han obtenido por medio de una encuesta",
+        "los datos fueron obtenidos mediante una encuesta"
+      ],
+      "prep": [
+        "mediante",
+        "a través de",
+        "por medio de"
+      ],
+      "hints": [
+        {
+          "word": "obtained",
+          "es": "obtener"
+        },
+        {
+          "word": "survey",
+          "es": "la encuesta"
+        }
+      ],
+      "focus": "mediante"
+    },
+    {
+      "id": "modo-t030",
+      "en": "I met her through a friend.",
+      "answers": [
+        "la conocí a través de un amigo",
+        "la conocí a través de una amiga",
+        "la conocí por medio de un amigo",
+        "la conocí por medio de una amiga"
+      ],
+      "prep": [
+        "a través de",
+        "por medio de"
+      ],
+      "hints": [
+        {
+          "word": "met",
+          "es": "conocer"
+        }
+      ],
+      "focus": "a través de"
+    }
   ]
 }

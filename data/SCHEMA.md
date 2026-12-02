@@ -36,3 +36,28 @@ Rules:
 - `verb` is set only for verb/adjective/noun + preposition combinations; it gives the infinitive form of the whole combination ("arrepentirse de").
 - In `rules`, `**text**` marks bold. No other markup.
 - Exercise ids are `<category-id>-NNN`, zero-padded, consecutive.
+
+## Translation exercises
+
+Each category file also has a `translations` array: short English sentences to translate into Spanish.
+
+```json
+"translations": [
+  {
+    "id": "verbos-1-t001",
+    "en": "She trusted him.",
+    "answers": ["confiaba en él", "confió en él", "ha confiado en él"],
+    "prep": ["en"],
+    "hints": [{ "word": "trusted", "es": "confiar" }],
+    "focus": "confiar en"
+  }
+]
+```
+
+Rules:
+- `en` is a short, natural English sentence (3–10 words), a bit simpler than the gap-fill sentences.
+- `answers` lists every reasonable Spanish translation: lowercase, no final punctuation, no ¿¡, and with no leading subject pronoun (the app ignores a leading yo/tú/él/ella/usted/nosotros/… on both sides). Cover the real ambiguities: past tense (indefinido / imperfecto / perfecto where natural), "you" as tú / usted / vosotros / ustedes, clitic placement (te voy a llamar / voy a llamarte), and common synonyms. The canonical answer comes first.
+- `prep` lists the preposition(s) the answer must contain (lowercase; include contractions such as "al" if those are what appears). The app uses it to say "check the preposition" when an answer is wrong.
+- `hints` gives glosses shown when hovering an English word. `word` must occur literally (case-sensitive) in `en`. For the key verb, `es` is the Spanish infinitive WITHOUT its preposition ("confiar", not "confiar en"), so the learner still has to produce the preposition. Other hints may gloss harder vocabulary (nouns with article: "la huelga").
+- `focus` names the combination or rule being practised, shown after answering.
+- Ids are `<category-id>-tNNN`, zero-padded, consecutive.

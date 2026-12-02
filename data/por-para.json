@@ -573,5 +573,541 @@
       "explanation": "felicitar por = motivo",
       "verb": "felicitar por"
     }
+  ],
+  "translations": [
+    {
+      "id": "por-para-t001",
+      "en": "Thanks for your help.",
+      "answers": [
+        "gracias por tu ayuda",
+        "gracias por su ayuda",
+        "gracias por vuestra ayuda",
+        "muchas gracias por tu ayuda",
+        "muchas gracias por su ayuda"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "dar las gracias por"
+    },
+    {
+      "id": "por-para-t002",
+      "en": "This gift is for you.",
+      "answers": [
+        "este regalo es para ti",
+        "este regalo es para usted",
+        "este regalo es para vosotros",
+        "este regalo es para vosotras",
+        "este regalo es para ustedes"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "gift",
+          "es": "el regalo"
+        }
+      ],
+      "focus": "para = destinatario"
+    },
+    {
+      "id": "por-para-t003",
+      "en": "I bought it for ten euros.",
+      "answers": [
+        "lo compré por diez euros",
+        "la compré por diez euros",
+        "lo he comprado por diez euros",
+        "la he comprado por diez euros"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "por = precio"
+    },
+    {
+      "id": "por-para-t004",
+      "en": "We walked through the park.",
+      "answers": [
+        "paseamos por el parque",
+        "caminamos por el parque",
+        "anduvimos por el parque",
+        "hemos paseado por el parque",
+        "hemos caminado por el parque",
+        "paseábamos por el parque",
+        "caminábamos por el parque"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "walked",
+          "es": "pasear"
+        }
+      ],
+      "focus": "por = lugar por donde se pasa"
+    },
+    {
+      "id": "por-para-t005",
+      "en": "I need the report for Friday.",
+      "answers": [
+        "necesito el informe para el viernes"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "report",
+          "es": "el informe"
+        }
+      ],
+      "focus": "para = plazo"
+    },
+    {
+      "id": "por-para-t006",
+      "en": "The train for Seville leaves at nine.",
+      "answers": [
+        "el tren para sevilla sale a las nueve",
+        "el tren para sevilla sale a las 9",
+        "el tren para sevilla parte a las nueve"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "Seville",
+          "es": "Sevilla"
+        }
+      ],
+      "focus": "para = destino"
+    },
+    {
+      "id": "por-para-t007",
+      "en": "She studies German to work in Berlin.",
+      "answers": [
+        "estudia alemán para trabajar en berlín"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [],
+      "focus": "para + infinitivo = finalidad"
+    },
+    {
+      "id": "por-para-t008",
+      "en": "We stayed home because of the rain.",
+      "answers": [
+        "nos quedamos en casa por la lluvia",
+        "nos hemos quedado en casa por la lluvia",
+        "nos quedamos en casa por culpa de la lluvia",
+        "nos hemos quedado en casa por culpa de la lluvia"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "stayed",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "por = causa"
+    },
+    {
+      "id": "por-para-t009",
+      "en": "I worry about you.",
+      "answers": [
+        "me preocupo por ti",
+        "me preocupo por usted",
+        "me preocupo por vosotros",
+        "me preocupo por vosotras",
+        "me preocupo por ustedes"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "worry",
+          "es": "preocuparse"
+        }
+      ],
+      "focus": "preocuparse por"
+    },
+    {
+      "id": "por-para-t010",
+      "en": "They fought for their rights.",
+      "answers": [
+        "lucharon por sus derechos",
+        "luchaban por sus derechos",
+        "han luchado por sus derechos"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "fought",
+          "es": "luchar"
+        },
+        {
+          "word": "rights",
+          "es": "los derechos"
+        }
+      ],
+      "focus": "luchar por"
+    },
+    {
+      "id": "por-para-t011",
+      "en": "Who did you vote for?",
+      "answers": [
+        "por quién votaste",
+        "por quién votó",
+        "por quién votasteis",
+        "por quién votaron",
+        "por quién has votado",
+        "por quién ha votado",
+        "por quién habéis votado",
+        "por quién han votado"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "vote",
+          "es": "votar"
+        }
+      ],
+      "focus": "votar por"
+    },
+    {
+      "id": "por-para-t012",
+      "en": "What is this for?",
+      "answers": [
+        "para qué sirve esto",
+        "para qué es esto"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [],
+      "focus": "servir para"
+    },
+    {
+      "id": "por-para-t013",
+      "en": "This knife is for cutting bread.",
+      "answers": [
+        "este cuchillo es para cortar pan",
+        "este cuchillo es para cortar el pan",
+        "este cuchillo sirve para cortar pan",
+        "este cuchillo sirve para cortar el pan"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "knife",
+          "es": "el cuchillo"
+        }
+      ],
+      "focus": "para = finalidad"
+    },
+    {
+      "id": "por-para-t014",
+      "en": "We are preparing for the exam.",
+      "answers": [
+        "nos preparamos para el examen",
+        "nos estamos preparando para el examen",
+        "estamos preparándonos para el examen"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "preparing",
+          "es": "prepararse"
+        }
+      ],
+      "focus": "prepararse para"
+    },
+    {
+      "id": "por-para-t015",
+      "en": "The book was written by a woman.",
+      "answers": [
+        "el libro fue escrito por una mujer",
+        "el libro ha sido escrito por una mujer"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "por = agente de la pasiva"
+    },
+    {
+      "id": "por-para-t016",
+      "en": "For me, it's the best film.",
+      "answers": [
+        "para mí es la mejor película",
+        "para mí es la mejor peli"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [],
+      "focus": "para mí = opinión"
+    },
+    {
+      "id": "por-para-t017",
+      "en": "It's hot for December.",
+      "answers": [
+        "hace calor para ser diciembre",
+        "hace calor para diciembre",
+        "hace calor para estar en diciembre"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [],
+      "focus": "para ser = contraste con lo esperado"
+    },
+    {
+      "id": "por-para-t018",
+      "en": "He's very tall for his age.",
+      "answers": [
+        "es muy alto para su edad"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [],
+      "focus": "para = comparación con lo esperado"
+    },
+    {
+      "id": "por-para-t019",
+      "en": "At last it's summer!",
+      "answers": [
+        "por fin es verano",
+        "por fin estamos en verano",
+        "por fin ha llegado el verano"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "por fin"
+    },
+    {
+      "id": "por-para-t020",
+      "en": "Take an umbrella just in case.",
+      "answers": [
+        "llévate un paraguas por si acaso",
+        "lleva un paraguas por si acaso",
+        "llévese un paraguas por si acaso",
+        "lleve un paraguas por si acaso",
+        "coge un paraguas por si acaso",
+        "coja un paraguas por si acaso"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "umbrella",
+          "es": "el paraguas"
+        }
+      ],
+      "focus": "por si acaso"
+    },
+    {
+      "id": "por-para-t021",
+      "en": "I will love you forever.",
+      "answers": [
+        "te querré para siempre",
+        "te voy a querer para siempre",
+        "voy a quererte para siempre",
+        "te amaré para siempre",
+        "te voy a amar para siempre",
+        "voy a amarte para siempre"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [],
+      "focus": "para siempre"
+    },
+    {
+      "id": "por-para-t022",
+      "en": "We pay twenty euros per person.",
+      "answers": [
+        "pagamos veinte euros por persona",
+        "pagamos 20 euros por persona"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "por = distribución"
+    },
+    {
+      "id": "por-para-t023",
+      "en": "He sent the letter by post.",
+      "answers": [
+        "mandó la carta por correo",
+        "envió la carta por correo",
+        "ha mandado la carta por correo",
+        "ha enviado la carta por correo"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "post",
+          "es": "el correo"
+        }
+      ],
+      "focus": "por = medio"
+    },
+    {
+      "id": "por-para-t024",
+      "en": "Can you sign for me?",
+      "answers": [
+        "puedes firmar por mí",
+        "puede firmar por mí",
+        "podéis firmar por mí",
+        "pueden firmar por mí"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "sign",
+          "es": "firmar"
+        }
+      ],
+      "focus": "por = en lugar de"
+    },
+    {
+      "id": "por-para-t025",
+      "en": "She works for a big company.",
+      "answers": [
+        "trabaja para una gran empresa",
+        "trabaja para una empresa grande"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "company",
+          "es": "la empresa"
+        }
+      ],
+      "focus": "trabajar para"
+    },
+    {
+      "id": "por-para-t026",
+      "en": "I work in the mornings.",
+      "answers": [
+        "trabajo por las mañanas",
+        "trabajo por la mañana"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "por = partes del día"
+    },
+    {
+      "id": "por-para-t027",
+      "en": "I apologise for the delay.",
+      "answers": [
+        "me disculpo por el retraso",
+        "pido perdón por el retraso",
+        "pido disculpas por el retraso"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "apologise",
+          "es": "disculparse"
+        },
+        {
+          "word": "delay",
+          "es": "el retraso"
+        }
+      ],
+      "focus": "disculparse por"
+    },
+    {
+      "id": "por-para-t028",
+      "en": "Two chapters are left to read.",
+      "answers": [
+        "quedan dos capítulos por leer",
+        "faltan dos capítulos por leer",
+        "nos quedan dos capítulos por leer",
+        "nos faltan dos capítulos por leer"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "chapters",
+          "es": "los capítulos"
+        },
+        {
+          "word": "left",
+          "es": "quedar"
+        }
+      ],
+      "focus": "quedar por + infinitivo"
+    },
+    {
+      "id": "por-para-t029",
+      "en": "I'm not in the mood for jokes.",
+      "answers": [
+        "no estoy para bromas",
+        "no estoy de humor para bromas"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "jokes",
+          "es": "las bromas"
+        }
+      ],
+      "focus": "no estar para bromas"
+    },
+    {
+      "id": "por-para-t030",
+      "en": "The homework is for Monday.",
+      "answers": [
+        "los deberes son para el lunes"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "homework",
+          "es": "los deberes"
+        }
+      ],
+      "focus": "para = plazo"
+    }
   ]
 }

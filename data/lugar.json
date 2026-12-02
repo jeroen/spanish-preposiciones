@@ -630,5 +630,518 @@
       ],
       "explanation": "al lado de / junto a = contiguo"
     }
+  ],
+  "translations": [
+    {
+      "id": "lugar-t001",
+      "en": "Where are you from?",
+      "answers": [
+        "de dónde eres",
+        "de dónde es",
+        "de dónde sois",
+        "de dónde son"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de = origen"
+    },
+    {
+      "id": "lugar-t002",
+      "en": "From my window I can see the sea.",
+      "answers": [
+        "desde mi ventana veo el mar",
+        "desde mi ventana puedo ver el mar",
+        "veo el mar desde mi ventana",
+        "puedo ver el mar desde mi ventana"
+      ],
+      "prep": [
+        "desde"
+      ],
+      "hints": [],
+      "focus": "desde = punto de partida"
+    },
+    {
+      "id": "lugar-t003",
+      "en": "What time did you leave the office?",
+      "answers": [
+        "a qué hora saliste de la oficina",
+        "a qué hora salió de la oficina",
+        "a qué hora salisteis de la oficina",
+        "a qué hora salieron de la oficina",
+        "a qué hora has salido de la oficina",
+        "a qué hora ha salido de la oficina",
+        "a qué hora habéis salido de la oficina",
+        "a qué hora han salido de la oficina"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "leave",
+          "es": "salir"
+        }
+      ],
+      "focus": "salir de"
+    },
+    {
+      "id": "lugar-t004",
+      "en": "We arrived at the hotel very late.",
+      "answers": [
+        "llegamos al hotel muy tarde",
+        "hemos llegado al hotel muy tarde"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "arrived",
+          "es": "llegar"
+        }
+      ],
+      "focus": "llegar a"
+    },
+    {
+      "id": "lugar-t005",
+      "en": "We're going to the beach on Saturday.",
+      "answers": [
+        "vamos a la playa el sábado",
+        "el sábado vamos a la playa",
+        "vamos a ir a la playa el sábado",
+        "el sábado vamos a ir a la playa"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [],
+      "focus": "ir a = destino"
+    },
+    {
+      "id": "lugar-t006",
+      "en": "He was running towards the exit.",
+      "answers": [
+        "corría hacia la salida",
+        "iba corriendo hacia la salida",
+        "estaba corriendo hacia la salida"
+      ],
+      "prep": [
+        "hacia"
+      ],
+      "hints": [
+        {
+          "word": "exit",
+          "es": "la salida"
+        }
+      ],
+      "focus": "hacia = dirección"
+    },
+    {
+      "id": "lugar-t007",
+      "en": "We walked as far as the lighthouse.",
+      "answers": [
+        "caminamos hasta el faro",
+        "anduvimos hasta el faro",
+        "fuimos andando hasta el faro",
+        "fuimos caminando hasta el faro",
+        "hemos caminado hasta el faro",
+        "hemos ido andando hasta el faro"
+      ],
+      "prep": [
+        "hasta"
+      ],
+      "hints": [
+        {
+          "word": "walked",
+          "es": "caminar"
+        },
+        {
+          "word": "lighthouse",
+          "es": "el faro"
+        }
+      ],
+      "focus": "hasta = límite del recorrido"
+    },
+    {
+      "id": "lugar-t008",
+      "en": "The train leaves for Seville at eight.",
+      "answers": [
+        "el tren sale para sevilla a las ocho",
+        "el tren sale hacia sevilla a las ocho",
+        "el tren sale a las ocho para sevilla",
+        "el tren sale a las ocho hacia sevilla",
+        "el tren para sevilla sale a las ocho"
+      ],
+      "prep": [
+        "para",
+        "hacia"
+      ],
+      "hints": [
+        {
+          "word": "leaves",
+          "es": "salir"
+        }
+      ],
+      "focus": "salir para = destino"
+    },
+    {
+      "id": "lugar-t009",
+      "en": "My parents live in a small village.",
+      "answers": [
+        "mis padres viven en un pueblo pequeño",
+        "mis padres viven en un pequeño pueblo",
+        "mis padres viven en un pueblecito"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "village",
+          "es": "el pueblo"
+        }
+      ],
+      "focus": "en = lugar donde se está"
+    },
+    {
+      "id": "lugar-t010",
+      "en": "My brother lives somewhere around the centre.",
+      "answers": [
+        "mi hermano vive por el centro",
+        "mi hermano vive por la zona del centro"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [],
+      "focus": "por = lugar aproximado"
+    },
+    {
+      "id": "lugar-t011",
+      "en": "We passed through Burgos.",
+      "answers": [
+        "pasamos por burgos",
+        "hemos pasado por burgos"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "passed",
+          "es": "pasar"
+        }
+      ],
+      "focus": "pasar por"
+    },
+    {
+      "id": "lugar-t012",
+      "en": "We flew to Lima via Madrid.",
+      "answers": [
+        "volamos a lima vía madrid",
+        "hemos volado a lima vía madrid",
+        "volamos a lima pasando por madrid",
+        "volamos a lima con escala en madrid"
+      ],
+      "prep": [
+        "vía"
+      ],
+      "hints": [
+        {
+          "word": "flew",
+          "es": "volar"
+        }
+      ],
+      "focus": "vía = pasando por"
+    },
+    {
+      "id": "lugar-t013",
+      "en": "The book is on the table.",
+      "answers": [
+        "el libro está sobre la mesa",
+        "el libro está encima de la mesa",
+        "el libro está en la mesa"
+      ],
+      "prep": [
+        "sobre",
+        "encima de",
+        "en"
+      ],
+      "hints": [],
+      "focus": "sobre / encima de"
+    },
+    {
+      "id": "lugar-t014",
+      "en": "We slept under the stars.",
+      "answers": [
+        "dormimos bajo las estrellas",
+        "hemos dormido bajo las estrellas"
+      ],
+      "prep": [
+        "bajo"
+      ],
+      "hints": [],
+      "focus": "bajo = debajo de"
+    },
+    {
+      "id": "lugar-t015",
+      "en": "The shoes are under the sofa.",
+      "answers": [
+        "los zapatos están debajo del sofá",
+        "los zapatos están bajo el sofá"
+      ],
+      "prep": [
+        "debajo del",
+        "bajo"
+      ],
+      "hints": [],
+      "focus": "debajo de (de + el = del)"
+    },
+    {
+      "id": "lugar-t016",
+      "en": "The pharmacy is between the bank and the bar.",
+      "answers": [
+        "la farmacia está entre el banco y el bar",
+        "la farmacia queda entre el banco y el bar"
+      ],
+      "prep": [
+        "entre"
+      ],
+      "hints": [],
+      "focus": "entre"
+    },
+    {
+      "id": "lugar-t017",
+      "en": "The sun disappeared behind the mountains.",
+      "answers": [
+        "el sol desapareció tras las montañas",
+        "el sol desapareció detrás de las montañas",
+        "el sol desaparecía tras las montañas",
+        "el sol desaparecía detrás de las montañas",
+        "el sol se escondió tras las montañas",
+        "el sol se escondió detrás de las montañas"
+      ],
+      "prep": [
+        "tras",
+        "detrás de"
+      ],
+      "hints": [
+        {
+          "word": "disappeared",
+          "es": "desaparecer"
+        }
+      ],
+      "focus": "tras = detrás de"
+    },
+    {
+      "id": "lugar-t018",
+      "en": "There's a car in front of the house.",
+      "answers": [
+        "hay un coche delante de la casa",
+        "delante de la casa hay un coche"
+      ],
+      "prep": [
+        "delante de"
+      ],
+      "hints": [],
+      "focus": "delante de"
+    },
+    {
+      "id": "lugar-t019",
+      "en": "The bank is opposite the church.",
+      "answers": [
+        "el banco está enfrente de la iglesia",
+        "el banco está frente a la iglesia",
+        "el banco está en frente de la iglesia",
+        "el banco queda enfrente de la iglesia",
+        "el banco queda frente a la iglesia"
+      ],
+      "prep": [
+        "enfrente de",
+        "frente a"
+      ],
+      "hints": [],
+      "focus": "enfrente de / frente a"
+    },
+    {
+      "id": "lugar-t020",
+      "en": "Is there a supermarket next to the hotel?",
+      "answers": [
+        "hay un supermercado al lado del hotel",
+        "hay un supermercado junto al hotel"
+      ],
+      "prep": [
+        "al lado del",
+        "junto al"
+      ],
+      "hints": [],
+      "focus": "al lado de / junto a"
+    },
+    {
+      "id": "lugar-t021",
+      "en": "Do you live near the beach?",
+      "answers": [
+        "vives cerca de la playa",
+        "vive cerca de la playa",
+        "vivís cerca de la playa",
+        "viven cerca de la playa"
+      ],
+      "prep": [
+        "cerca de"
+      ],
+      "hints": [],
+      "focus": "cerca de"
+    },
+    {
+      "id": "lugar-t022",
+      "en": "There are trees along the river.",
+      "answers": [
+        "hay árboles a lo largo del río",
+        "a lo largo del río hay árboles"
+      ],
+      "prep": [
+        "a lo largo del"
+      ],
+      "hints": [],
+      "focus": "a lo largo de"
+    },
+    {
+      "id": "lugar-t023",
+      "en": "The keys are inside the box.",
+      "answers": [
+        "las llaves están dentro de la caja",
+        "las llaves están en la caja"
+      ],
+      "prep": [
+        "dentro de",
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "keys",
+          "es": "las llaves"
+        }
+      ],
+      "focus": "dentro de / en"
+    },
+    {
+      "id": "lugar-t024",
+      "en": "The children are playing outside the house.",
+      "answers": [
+        "los niños están jugando fuera de la casa",
+        "los niños juegan fuera de la casa",
+        "los niños están jugando fuera de casa",
+        "los niños juegan fuera de casa"
+      ],
+      "prep": [
+        "fuera de"
+      ],
+      "hints": [],
+      "focus": "fuera de"
+    },
+    {
+      "id": "lugar-t025",
+      "en": "France is north of Spain.",
+      "answers": [
+        "francia está al norte de españa"
+      ],
+      "prep": [
+        "al norte de"
+      ],
+      "hints": [],
+      "focus": "al norte de = situación respecto a otro lugar"
+    },
+    {
+      "id": "lugar-t026",
+      "en": "Is Bilbao in the north of Spain?",
+      "answers": [
+        "está bilbao en el norte de españa",
+        "bilbao está en el norte de españa"
+      ],
+      "prep": [
+        "en el norte de"
+      ],
+      "hints": [],
+      "focus": "en el norte de = dentro de la zona"
+    },
+    {
+      "id": "lugar-t027",
+      "en": "We were driving south.",
+      "answers": [
+        "conducíamos hacia el sur",
+        "íbamos hacia el sur",
+        "íbamos en coche hacia el sur"
+      ],
+      "prep": [
+        "hacia"
+      ],
+      "hints": [
+        {
+          "word": "driving",
+          "es": "conducir"
+        }
+      ],
+      "focus": "hacia el sur = dirección"
+    },
+    {
+      "id": "lugar-t028",
+      "en": "When did you move to Valencia?",
+      "answers": [
+        "cuándo te mudaste a valencia",
+        "cuándo se mudó a valencia",
+        "cuándo os mudasteis a valencia",
+        "cuándo se mudaron a valencia"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "move",
+          "es": "mudarse"
+        }
+      ],
+      "focus": "mudarse a"
+    },
+    {
+      "id": "lugar-t029",
+      "en": "She went into the shop.",
+      "answers": [
+        "entró en la tienda",
+        "ha entrado en la tienda"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "went into",
+          "es": "entrar"
+        }
+      ],
+      "focus": "entrar en"
+    },
+    {
+      "id": "lugar-t030",
+      "en": "I got off the train in Zaragoza.",
+      "answers": [
+        "bajé del tren en zaragoza",
+        "me bajé del tren en zaragoza",
+        "he bajado del tren en zaragoza",
+        "me he bajado del tren en zaragoza"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "got off",
+          "es": "bajar"
+        }
+      ],
+      "focus": "bajar de"
+    }
   ]
 }

@@ -590,5 +590,495 @@
       "explanation": "expresión fija: irse de vacaciones",
       "verb": "irse de vacaciones"
     }
+  ],
+  "translations": [
+    {
+      "id": "de-t001",
+      "en": "My sister's car is red.",
+      "answers": [
+        "el coche de mi hermana es rojo",
+        "el coche de mi hermana es de color rojo"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de: posesión"
+    },
+    {
+      "id": "de-t002",
+      "en": "I bought a wooden table.",
+      "answers": [
+        "compré una mesa de madera",
+        "he comprado una mesa de madera",
+        "me compré una mesa de madera",
+        "me he comprado una mesa de madera"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "wooden",
+          "es": "la madera"
+        }
+      ],
+      "focus": "de: material"
+    },
+    {
+      "id": "de-t003",
+      "en": "She is from Argentina.",
+      "answers": [
+        "es de argentina"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de: origen"
+    },
+    {
+      "id": "de-t004",
+      "en": "I'd like a cup of coffee.",
+      "answers": [
+        "quería una taza de café",
+        "quisiera una taza de café",
+        "me gustaría una taza de café"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "cup",
+          "es": "la taza"
+        }
+      ],
+      "focus": "de: contenido"
+    },
+    {
+      "id": "de-t005",
+      "en": "This is the teacher's book.",
+      "answers": [
+        "este es el libro del profesor",
+        "este es el libro de la profesora"
+      ],
+      "prep": [
+        "del",
+        "de"
+      ],
+      "hints": [],
+      "focus": "de: posesión (de + el = del)"
+    },
+    {
+      "id": "de-t006",
+      "en": "We're starving.",
+      "answers": [
+        "nos morimos de hambre",
+        "nos estamos muriendo de hambre",
+        "estamos muertos de hambre"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "starving",
+          "es": "morirse"
+        }
+      ],
+      "focus": "morirse de hambre: causa"
+    },
+    {
+      "id": "de-t007",
+      "en": "He was shaking with cold.",
+      "answers": [
+        "temblaba de frío",
+        "estaba temblando de frío",
+        "tiritaba de frío",
+        "estaba tiritando de frío"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "shaking",
+          "es": "temblar"
+        }
+      ],
+      "focus": "de: causa de una reacción física"
+    },
+    {
+      "id": "de-t008",
+      "en": "She cried with joy.",
+      "answers": [
+        "lloró de alegría",
+        "lloraba de alegría",
+        "lloró de felicidad",
+        "lloraba de felicidad"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "joy",
+          "es": "la alegría"
+        }
+      ],
+      "focus": "de: causa de una reacción física"
+    },
+    {
+      "id": "de-t009",
+      "en": "He works as a waiter.",
+      "answers": [
+        "trabaja de camarero",
+        "trabaja como camarero"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "waiter",
+          "es": "el camarero"
+        }
+      ],
+      "focus": "trabajar de: profesión"
+    },
+    {
+      "id": "de-t010",
+      "en": "This book is hard to understand.",
+      "answers": [
+        "este libro es difícil de entender",
+        "este libro es difícil de comprender",
+        "es difícil entender este libro"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "adjetivo + de + infinitivo"
+    },
+    {
+      "id": "de-t011",
+      "en": "Suddenly the lights went out.",
+      "answers": [
+        "de repente se fue la luz",
+        "de repente se apagaron las luces",
+        "de repente se apagó la luz",
+        "de pronto se fue la luz",
+        "de pronto se apagaron las luces",
+        "de pronto se apagó la luz"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "went out",
+          "es": "apagarse"
+        }
+      ],
+      "focus": "de repente / de pronto"
+    },
+    {
+      "id": "de-t012",
+      "en": "I was standing all day.",
+      "answers": [
+        "estuve de pie todo el día",
+        "estaba de pie todo el día",
+        "he estado de pie todo el día"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de pie: posición"
+    },
+    {
+      "id": "de-t013",
+      "en": "They are on holiday in Italy.",
+      "answers": [
+        "están de vacaciones en italia"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "estar de vacaciones"
+    },
+    {
+      "id": "de-t014",
+      "en": "She called me again.",
+      "answers": [
+        "me llamó de nuevo",
+        "me ha llamado de nuevo",
+        "me volvió a llamar",
+        "volvió a llamarme",
+        "me ha vuelto a llamar",
+        "ha vuelto a llamarme",
+        "me llamó otra vez",
+        "me ha llamado otra vez"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de nuevo"
+    },
+    {
+      "id": "de-t015",
+      "en": "I need sports clothes.",
+      "answers": [
+        "necesito ropa de deporte",
+        "necesito ropa deportiva"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de: finalidad o uso"
+    },
+    {
+      "id": "de-t016",
+      "en": "My grandmother has an old sewing machine.",
+      "answers": [
+        "mi abuela tiene una máquina de coser antigua",
+        "mi abuela tiene una máquina de coser vieja",
+        "mi abuela tiene una vieja máquina de coser",
+        "mi abuela tiene una antigua máquina de coser"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "sewing",
+          "es": "coser"
+        }
+      ],
+      "focus": "de: finalidad o uso"
+    },
+    {
+      "id": "de-t017",
+      "en": "He gave her a gold ring.",
+      "answers": [
+        "le regaló un anillo de oro",
+        "le dio un anillo de oro",
+        "le ha regalado un anillo de oro",
+        "le ha dado un anillo de oro"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "ring",
+          "es": "el anillo"
+        }
+      ],
+      "focus": "de: material"
+    },
+    {
+      "id": "de-t018",
+      "en": "Buy a kilo of tomatoes, please.",
+      "answers": [
+        "compra un kilo de tomates por favor",
+        "compre un kilo de tomates por favor",
+        "comprad un kilo de tomates por favor",
+        "compren un kilo de tomates por favor"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de: cantidad y medida"
+    },
+    {
+      "id": "de-t019",
+      "en": "Who is the girl with green eyes?",
+      "answers": [
+        "quién es la chica de los ojos verdes",
+        "quién es la chica de ojos verdes",
+        "quién es la chica con los ojos verdes",
+        "quién es la chica con ojos verdes"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de: rasgo que identifica"
+    },
+    {
+      "id": "de-t020",
+      "en": "She is the best in the class.",
+      "answers": [
+        "es la mejor de la clase",
+        "es la mejor de clase"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de tras el superlativo"
+    },
+    {
+      "id": "de-t021",
+      "en": "It was the worst day of my life.",
+      "answers": [
+        "fue el peor día de mi vida",
+        "ha sido el peor día de mi vida"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de tras el superlativo"
+    },
+    {
+      "id": "de-t022",
+      "en": "They live in a two-storey house.",
+      "answers": [
+        "viven en una casa de dos plantas",
+        "viven en una casa de dos pisos"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "storey",
+          "es": "la planta"
+        }
+      ],
+      "focus": "de: característica"
+    },
+    {
+      "id": "de-t023",
+      "en": "I lost my maths book.",
+      "answers": [
+        "perdí mi libro de matemáticas",
+        "he perdido mi libro de matemáticas",
+        "perdí el libro de matemáticas",
+        "he perdido el libro de matemáticas"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de: contenido o tema"
+    },
+    {
+      "id": "de-t024",
+      "en": "He was dressed as a pirate.",
+      "answers": [
+        "iba disfrazado de pirata",
+        "estaba disfrazado de pirata",
+        "iba vestido de pirata",
+        "estaba vestido de pirata"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "dressed",
+          "es": "disfrazado"
+        }
+      ],
+      "focus": "disfrazado de: papel"
+    },
+    {
+      "id": "de-t025",
+      "en": "I said it as a joke.",
+      "answers": [
+        "lo dije de broma",
+        "lo dije en broma",
+        "lo he dicho de broma",
+        "lo he dicho en broma"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "joke",
+          "es": "la broma"
+        }
+      ],
+      "focus": "de broma"
+    },
+    {
+      "id": "de-t026",
+      "en": "I know her by sight.",
+      "answers": [
+        "la conozco de vista"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "conocer de vista"
+    },
+    {
+      "id": "de-t027",
+      "en": "I know the poem by heart.",
+      "answers": [
+        "me sé el poema de memoria",
+        "sé el poema de memoria"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "saber de memoria"
+    },
+    {
+      "id": "de-t028",
+      "en": "I'm from Córdoba, but I live in Seville.",
+      "answers": [
+        "soy de córdoba pero vivo en sevilla"
+      ],
+      "prep": [
+        "de",
+        "en"
+      ],
+      "hints": [],
+      "focus": "de (origen) / en (lugar donde se está)"
+    },
+    {
+      "id": "de-t029",
+      "en": "What do you think of my brother?",
+      "answers": [
+        "qué piensas de mi hermano",
+        "qué opinas de mi hermano",
+        "qué piensa de mi hermano",
+        "qué opina de mi hermano",
+        "qué pensáis de mi hermano",
+        "qué opináis de mi hermano",
+        "qué piensan de mi hermano",
+        "qué opinan de mi hermano"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "pensar de: opinión"
+    },
+    {
+      "id": "de-t030",
+      "en": "We bought a second-hand car.",
+      "answers": [
+        "compramos un coche de segunda mano",
+        "hemos comprado un coche de segunda mano"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [],
+      "focus": "de segunda mano"
+    }
   ]
 }

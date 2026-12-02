@@ -645,5 +645,994 @@
       "explanation": "ideal para: finalidad",
       "verb": "ideal para"
     }
+  ],
+  "translations": [
+    {
+      "id": "adjetivos-sustantivos-t001",
+      "en": "I'm used to the noise.",
+      "answers": [
+        "estoy acostumbrado al ruido",
+        "estoy acostumbrada al ruido",
+        "me he acostumbrado al ruido"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "used",
+          "es": "acostumbrado"
+        },
+        {
+          "word": "noise",
+          "es": "el ruido"
+        }
+      ],
+      "focus": "acostumbrado a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t002",
+      "en": "Is he willing to pay more?",
+      "answers": [
+        "está dispuesto a pagar más"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "willing",
+          "es": "dispuesto"
+        }
+      ],
+      "focus": "dispuesto a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t003",
+      "en": "My father is a big football fan.",
+      "answers": [
+        "mi padre es muy aficionado al fútbol",
+        "mi padre es un gran aficionado al fútbol"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "fan",
+          "es": "aficionado"
+        }
+      ],
+      "focus": "aficionado a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t004",
+      "en": "This house is similar to mine.",
+      "answers": [
+        "esta casa es parecida a la mía",
+        "esta casa es similar a la mía",
+        "esta casa se parece a la mía"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "similar",
+          "es": "parecido"
+        }
+      ],
+      "focus": "parecido a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t005",
+      "en": "He is faithful to his wife.",
+      "answers": [
+        "es fiel a su mujer",
+        "es fiel a su esposa"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "faithful",
+          "es": "fiel"
+        }
+      ],
+      "focus": "fiel a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t006",
+      "en": "I'm allergic to cats.",
+      "answers": [
+        "soy alérgico a los gatos",
+        "soy alérgica a los gatos",
+        "tengo alergia a los gatos"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "allergic",
+          "es": "alérgico"
+        }
+      ],
+      "focus": "alérgico a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t007",
+      "en": "She is addicted to coffee.",
+      "answers": [
+        "es adicta al café"
+      ],
+      "prep": [
+        "al"
+      ],
+      "hints": [
+        {
+          "word": "addicted",
+          "es": "adicto"
+        }
+      ],
+      "focus": "adicto a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t008",
+      "en": "Children have the right to play.",
+      "answers": [
+        "los niños tienen derecho a jugar"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "right",
+          "es": "el derecho"
+        }
+      ],
+      "focus": "derecho a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t009",
+      "en": "There's no answer to that question.",
+      "answers": [
+        "no hay respuesta a esa pregunta",
+        "no hay respuesta a esta pregunta",
+        "no hay una respuesta a esa pregunta",
+        "esa pregunta no tiene respuesta"
+      ],
+      "prep": [
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "answer",
+          "es": "la respuesta"
+        }
+      ],
+      "focus": "respuesta a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t010",
+      "en": "I'm fed up with this job.",
+      "answers": [
+        "estoy harto de este trabajo",
+        "estoy harta de este trabajo"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "fed up",
+          "es": "harto"
+        }
+      ],
+      "focus": "harto de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t011",
+      "en": "We're tired of waiting.",
+      "answers": [
+        "estamos cansados de esperar",
+        "estamos cansadas de esperar"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "tired",
+          "es": "cansado"
+        }
+      ],
+      "focus": "cansado de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t012",
+      "en": "I'm not capable of lying.",
+      "answers": [
+        "no soy capaz de mentir"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "capable",
+          "es": "capaz"
+        },
+        {
+          "word": "lying",
+          "es": "mentir"
+        }
+      ],
+      "focus": "capaz de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t013",
+      "en": "He is very sure of himself.",
+      "answers": [
+        "está muy seguro de sí mismo",
+        "es muy seguro de sí mismo"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "sure",
+          "es": "seguro"
+        }
+      ],
+      "focus": "seguro de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t014",
+      "en": "They weren't aware of the problem.",
+      "answers": [
+        "no eran conscientes del problema",
+        "no fueron conscientes del problema",
+        "no estaban conscientes del problema"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "aware",
+          "es": "consciente"
+        }
+      ],
+      "focus": "consciente de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t015",
+      "en": "Her parents are proud of her.",
+      "answers": [
+        "sus padres están orgullosos de ella",
+        "sus padres se sienten orgullosos de ella"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "proud",
+          "es": "orgulloso"
+        }
+      ],
+      "focus": "orgulloso de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t016",
+      "en": "Who is responsible for the project?",
+      "answers": [
+        "quién es el responsable del proyecto",
+        "quién es responsable del proyecto",
+        "quién es la responsable del proyecto"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "responsible",
+          "es": "responsable"
+        }
+      ],
+      "focus": "responsable de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t017",
+      "en": "The street was full of people.",
+      "answers": [
+        "la calle estaba llena de gente",
+        "la calle estaba llena de personas"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "full",
+          "es": "lleno"
+        }
+      ],
+      "focus": "lleno de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t018",
+      "en": "I don't feel like going out tonight.",
+      "answers": [
+        "no tengo ganas de salir esta noche",
+        "esta noche no tengo ganas de salir"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "feel like",
+          "es": "las ganas"
+        }
+      ],
+      "focus": "ganas de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t019",
+      "en": "It's the government's fault.",
+      "answers": [
+        "es culpa del gobierno",
+        "la culpa es del gobierno"
+      ],
+      "prep": [
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "fault",
+          "es": "la culpa"
+        }
+      ],
+      "focus": "culpa de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t020",
+      "en": "We have no intention of selling the house.",
+      "answers": [
+        "no tenemos intención de vender la casa",
+        "no tenemos ninguna intención de vender la casa",
+        "no tenemos la intención de vender la casa"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "intention",
+          "es": "la intención"
+        }
+      ],
+      "focus": "intención de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t021",
+      "en": "There's no obligation to buy anything.",
+      "answers": [
+        "no hay obligación de comprar nada",
+        "no hay ninguna obligación de comprar nada"
+      ],
+      "prep": [
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "obligation",
+          "es": "la obligación"
+        }
+      ],
+      "focus": "obligación de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t022",
+      "en": "She's not interested in that job.",
+      "answers": [
+        "no está interesada en ese trabajo",
+        "no le interesa ese trabajo"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "interested",
+          "es": "interesado"
+        }
+      ],
+      "focus": "interesado en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t023",
+      "en": "He's an expert in wine.",
+      "answers": [
+        "es experto en vinos",
+        "es un experto en vinos",
+        "es experto en vino",
+        "es un experto en vino"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "expert",
+          "es": "experto"
+        }
+      ],
+      "focus": "experto en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t024",
+      "en": "This shop is specialized in cheese.",
+      "answers": [
+        "esta tienda está especializada en quesos",
+        "esta tienda está especializada en queso",
+        "esta tienda se especializa en quesos",
+        "esta tienda se especializa en queso"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "specialized",
+          "es": "especializado"
+        }
+      ],
+      "focus": "especializado en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t025",
+      "en": "My sister is a law graduate.",
+      "answers": [
+        "mi hermana es licenciada en derecho",
+        "mi hermana está licenciada en derecho",
+        "mi hermana es graduada en derecho"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "graduate",
+          "es": "licenciado"
+        },
+        {
+          "word": "law",
+          "es": "el derecho"
+        }
+      ],
+      "focus": "licenciado en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t026",
+      "en": "We have confidence in the new coach.",
+      "answers": [
+        "tenemos confianza en el nuevo entrenador",
+        "tenemos confianza en el entrenador nuevo",
+        "confiamos en el nuevo entrenador",
+        "confiamos en el entrenador nuevo"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "confidence",
+          "es": "la confianza"
+        },
+        {
+          "word": "coach",
+          "es": "el entrenador"
+        }
+      ],
+      "focus": "confianza en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t027",
+      "en": "She has lost faith in politicians.",
+      "answers": [
+        "ha perdido la fe en los políticos",
+        "perdió la fe en los políticos"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "faith",
+          "es": "la fe"
+        }
+      ],
+      "focus": "fe en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t028",
+      "en": "Thanks for your participation in the survey.",
+      "answers": [
+        "gracias por tu participación en la encuesta",
+        "gracias por su participación en la encuesta",
+        "gracias por vuestra participación en la encuesta",
+        "gracias por participar en la encuesta"
+      ],
+      "prep": [
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "participation",
+          "es": "la participación"
+        },
+        {
+          "word": "survey",
+          "es": "la encuesta"
+        }
+      ],
+      "focus": "participación en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t029",
+      "en": "My boss is happy with my work.",
+      "answers": [
+        "mi jefe está contento con mi trabajo",
+        "mi jefe está satisfecho con mi trabajo"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "happy",
+          "es": "contento"
+        }
+      ],
+      "focus": "contento con"
+    },
+    {
+      "id": "adjetivos-sustantivos-t030",
+      "en": "The waiter was very kind to us.",
+      "answers": [
+        "el camarero fue muy amable con nosotros",
+        "el camarero fue muy amable con nosotras",
+        "el camarero ha sido muy amable con nosotros",
+        "el camarero ha sido muy amable con nosotras",
+        "el camarero estuvo muy amable con nosotros",
+        "el camarero estuvo muy amable con nosotras"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "kind",
+          "es": "amable"
+        }
+      ],
+      "focus": "amable con"
+    },
+    {
+      "id": "adjetivos-sustantivos-t031",
+      "en": "She was married to a Frenchman.",
+      "answers": [
+        "estaba casada con un francés",
+        "estuvo casada con un francés"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "married",
+          "es": "casado"
+        }
+      ],
+      "focus": "casado con"
+    },
+    {
+      "id": "adjetivos-sustantivos-t032",
+      "en": "The company is committed to the environment.",
+      "answers": [
+        "la empresa está comprometida con el medio ambiente",
+        "la empresa está comprometida con el medioambiente"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "committed",
+          "es": "comprometido"
+        },
+        {
+          "word": "environment",
+          "es": "el medio ambiente"
+        }
+      ],
+      "focus": "comprometido con"
+    },
+    {
+      "id": "adjetivos-sustantivos-t033",
+      "en": "He is obsessed with his phone.",
+      "answers": [
+        "está obsesionado con el móvil",
+        "está obsesionado con su móvil",
+        "está obsesionado por el móvil",
+        "está obsesionado por su móvil"
+      ],
+      "prep": [
+        "con",
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "obsessed",
+          "es": "obsesionado"
+        },
+        {
+          "word": "phone",
+          "es": "el móvil"
+        }
+      ],
+      "focus": "obsesionado con/por"
+    },
+    {
+      "id": "adjetivos-sustantivos-t034",
+      "en": "I have a good relationship with my boss.",
+      "answers": [
+        "tengo buena relación con mi jefe",
+        "tengo una buena relación con mi jefe",
+        "tengo buena relación con mi jefa",
+        "tengo una buena relación con mi jefa"
+      ],
+      "prep": [
+        "con"
+      ],
+      "hints": [
+        {
+          "word": "relationship",
+          "es": "la relación"
+        }
+      ],
+      "focus": "relación con"
+    },
+    {
+      "id": "adjetivos-sustantivos-t035",
+      "en": "My mother is worried about me.",
+      "answers": [
+        "mi madre está preocupada por mí"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "worried",
+          "es": "preocupado"
+        }
+      ],
+      "focus": "preocupado por"
+    },
+    {
+      "id": "adjetivos-sustantivos-t036",
+      "en": "This city is known for its wine.",
+      "answers": [
+        "esta ciudad es conocida por su vino",
+        "esta ciudad es famosa por su vino"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "known",
+          "es": "conocido"
+        }
+      ],
+      "focus": "conocido por"
+    },
+    {
+      "id": "adjetivos-sustantivos-t037",
+      "en": "There is great concern about the drought.",
+      "answers": [
+        "hay mucha preocupación por la sequía",
+        "hay una gran preocupación por la sequía",
+        "hay gran preocupación por la sequía"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "concern",
+          "es": "la preocupación"
+        },
+        {
+          "word": "drought",
+          "es": "la sequía"
+        }
+      ],
+      "focus": "preocupación por"
+    },
+    {
+      "id": "adjetivos-sustantivos-t038",
+      "en": "She has a fascination with insects.",
+      "answers": [
+        "siente fascinación por los insectos",
+        "tiene fascinación por los insectos",
+        "tiene una fascinación por los insectos",
+        "siente una fascinación por los insectos"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "fascination",
+          "es": "la fascinación"
+        }
+      ],
+      "focus": "fascinación por"
+    },
+    {
+      "id": "adjetivos-sustantivos-t039",
+      "en": "The fight for equality continues.",
+      "answers": [
+        "la lucha por la igualdad continúa",
+        "la lucha por la igualdad sigue"
+      ],
+      "prep": [
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "fight",
+          "es": "la lucha"
+        },
+        {
+          "word": "equality",
+          "es": "la igualdad"
+        }
+      ],
+      "focus": "lucha por"
+    },
+    {
+      "id": "adjetivos-sustantivos-t040",
+      "en": "This film isn't suitable for children.",
+      "answers": [
+        "esta película no es apta para niños",
+        "esta película no es apta para los niños",
+        "esta película no es adecuada para niños",
+        "esta película no es adecuada para los niños"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "suitable",
+          "es": "apto"
+        }
+      ],
+      "focus": "apto para"
+    },
+    {
+      "id": "adjetivos-sustantivos-t041",
+      "en": "This app is useful for learning words.",
+      "answers": [
+        "esta aplicación es útil para aprender palabras",
+        "esta app es útil para aprender palabras"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "useful",
+          "es": "útil"
+        }
+      ],
+      "focus": "útil para"
+    },
+    {
+      "id": "adjetivos-sustantivos-t042",
+      "en": "Patience is necessary for this job.",
+      "answers": [
+        "la paciencia es necesaria para este trabajo",
+        "hace falta paciencia para este trabajo"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "necessary",
+          "es": "necesario"
+        },
+        {
+          "word": "Patience",
+          "es": "la paciencia"
+        }
+      ],
+      "focus": "necesario para"
+    },
+    {
+      "id": "adjetivos-sustantivos-t043",
+      "en": "Fruit is good for your health.",
+      "answers": [
+        "la fruta es buena para la salud",
+        "la fruta es buena para tu salud",
+        "la fruta es buena para su salud"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "good",
+          "es": "bueno"
+        }
+      ],
+      "focus": "bueno para"
+    },
+    {
+      "id": "adjetivos-sustantivos-t044",
+      "en": "We aren't ready for the exam.",
+      "answers": [
+        "no estamos preparados para el examen",
+        "no estamos preparadas para el examen",
+        "no estamos listos para el examen",
+        "no estamos listas para el examen"
+      ],
+      "prep": [
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "ready",
+          "es": "preparado"
+        }
+      ],
+      "focus": "preparado para"
+    },
+    {
+      "id": "adjetivos-sustantivos-t045",
+      "en": "My son is afraid of the dark.",
+      "answers": [
+        "mi hijo tiene miedo a la oscuridad",
+        "mi hijo tiene miedo de la oscuridad",
+        "a mi hijo le da miedo la oscuridad"
+      ],
+      "prep": [
+        "a",
+        "de"
+      ],
+      "hints": [
+        {
+          "word": "afraid",
+          "es": "el miedo"
+        },
+        {
+          "word": "the dark",
+          "es": "la oscuridad"
+        }
+      ],
+      "focus": "miedo a/de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t046",
+      "en": "Are they satisfied with the hotel?",
+      "answers": [
+        "están satisfechos con el hotel",
+        "están satisfechas con el hotel",
+        "están satisfechos del hotel",
+        "están satisfechas del hotel"
+      ],
+      "prep": [
+        "con",
+        "del"
+      ],
+      "hints": [
+        {
+          "word": "satisfied",
+          "es": "satisfecho"
+        }
+      ],
+      "focus": "satisfecho con/de"
+    },
+    {
+      "id": "adjetivos-sustantivos-t047",
+      "en": "He shows great interest in music.",
+      "answers": [
+        "muestra mucho interés por la música",
+        "muestra mucho interés en la música",
+        "muestra gran interés por la música",
+        "muestra gran interés en la música",
+        "muestra un gran interés por la música",
+        "muestra un gran interés en la música"
+      ],
+      "prep": [
+        "por",
+        "en"
+      ],
+      "hints": [
+        {
+          "word": "interest",
+          "es": "el interés"
+        }
+      ],
+      "focus": "interés por/en"
+    },
+    {
+      "id": "adjetivos-sustantivos-t048",
+      "en": "Her love for animals is enormous.",
+      "answers": [
+        "su amor por los animales es enorme",
+        "su amor a los animales es enorme"
+      ],
+      "prep": [
+        "por",
+        "a"
+      ],
+      "hints": [
+        {
+          "word": "love",
+          "es": "el amor"
+        }
+      ],
+      "focus": "amor por/a"
+    },
+    {
+      "id": "adjetivos-sustantivos-t049",
+      "en": "We found a solution to the problem.",
+      "answers": [
+        "encontramos una solución al problema",
+        "encontramos una solución para el problema",
+        "hemos encontrado una solución al problema",
+        "hemos encontrado una solución para el problema"
+      ],
+      "prep": [
+        "al",
+        "para"
+      ],
+      "hints": [
+        {
+          "word": "solution",
+          "es": "la solución"
+        }
+      ],
+      "focus": "solución a/para"
+    },
+    {
+      "id": "adjetivos-sustantivos-t050",
+      "en": "What's the difference between por and para?",
+      "answers": [
+        "cuál es la diferencia entre por y para",
+        "qué diferencia hay entre por y para"
+      ],
+      "prep": [
+        "entre"
+      ],
+      "hints": [
+        {
+          "word": "difference",
+          "es": "la diferencia"
+        }
+      ],
+      "focus": "diferencia entre"
+    }
   ]
 }
