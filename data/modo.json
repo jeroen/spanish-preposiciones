@@ -1132,5 +1132,10 @@
       ],
       "focus": "a través de"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/modo.mp4",
+    "captions": "video/modo.vtt",
+    "poster": "video/modo-poster.png"
+  }
 }

@@ -120,14 +120,14 @@
       "title": "Expresiones fijas",
       "items": [
         {
-          "rule": "con **por**: por fin, por cierto, por si acaso, por lo menos, por supuesto, por desgracia, por suerte, por lo visto, por eso",
+          "rule": "Expresiones con **por**: por fin, por cierto, por si acaso, por lo menos, por supuesto, por desgracia, por suerte, por lo visto, por eso",
           "examples": [
             "**Por** fin ha llegado el verano.",
             "Llévate un jersey **por** si acaso."
           ]
         },
         {
-          "rule": "con **para**: para colmo, para nada, para siempre, para variar, no es para tanto, no estar para bromas",
+          "rule": "Expresiones con **para**: para colmo, para nada, para siempre, para variar, no es para tanto, no estar para bromas",
           "examples": [
             "Llegó tarde, **para** variar.",
             "Tranquilo, no es **para** tanto."
@@ -1109,5 +1109,10 @@
       ],
       "focus": "para = plazo"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/por-para.mp4",
+    "captions": "video/por-para.vtt",
+    "poster": "video/por-para-poster.png"
+  }
 }

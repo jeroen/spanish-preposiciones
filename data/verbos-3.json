@@ -2027,5 +2027,10 @@
       ],
       "focus": "meterse con (provocar)"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/verbos-3.mp4",
+    "captions": "video/verbos-3.vtt",
+    "poster": "video/verbos-3-poster.png"
+  }
 }

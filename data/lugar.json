@@ -1143,5 +1143,10 @@
       ],
       "focus": "bajar de"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/lugar.mp4",
+    "captions": "video/lugar.vtt",
+    "poster": "video/lugar-poster.png"
+  }
 }

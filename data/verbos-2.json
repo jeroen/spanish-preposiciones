@@ -1731,5 +1731,10 @@
       ],
       "focus": "abogar por"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/verbos-2.mp4",
+    "captions": "video/verbos-2.vtt",
+    "poster": "video/verbos-2-poster.png"
+  }
 }

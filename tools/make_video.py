@@ -69,7 +69,8 @@ def plain(s):
 
 def spoken(s):
     """Text for the voice: no markup, slashes and parentheses become pauses, + and = are read out."""
-    s = plain(s).replace("/", ",").replace(" = ", ", ").replace("+", " más ")
+    s = re.sub(r"\(=[^)]*\)", "", plain(s))  # glosses like "(= sobre)" are only shown, not read
+    s = s.replace("/", ",").replace(" = ", ", ").replace("+", " más ")
     s = re.sub(r"[()]", ",", s)
     s = re.sub(r"\s*,[\s,]*", ", ", s)
     return re.sub(r"\s+", " ", s).strip(" ,")
@@ -79,7 +80,8 @@ def spoken_parts(head):
     """What to say for a headline, as (text, gap after) pairs.
 
     A verb + preposition headline is read as separate words ("quedarse." "en."), which sounds
-    clearer than a two-word mini-sentence. Any other headline is read as one line.
+    clearer than a two-word mini-sentence; so are adjectives and nouns ("harto." "de.").
+    Prepositional phrases ("a causa de") and any other headline are read as one line.
     """
     combos = re.findall(r"\*\*(.+?)\*\*", head)
     if not head.startswith("**") or not all(re.fullmatch(r"[a-záéíóúüñ() ]+", c) for c in combos):
@@ -88,7 +90,7 @@ def spoken_parts(head):
     for combo in combos:
         words = re.sub(r"\((\w+)\)", r"\1", combo).split()  # echar(se) → echarse
         n = len(words)
-        while n > 0 and words[n - 1] in PREPS:
+        while n > 0 and words[n - 1] in PREPS and words[0] not in PREPS:
             n -= 1
         for chunk in (" ".join(words[:n]), " ".join(words[n:])):
             if chunk:
@@ -108,8 +110,9 @@ def inline(s):
 def headline(s):
     """Like inline(), and the prepositions inside bold parts are coloured."""
     def mark(m):
-        words = m.group(1).split(" ")
-        return "<b>" + " ".join(f'<span class="p">{w}</span>' if w in PREPS else w for w in words) + "</b>"
+        # Whole words only, so "a/de," colours both prepositions but "alguien" stays black.
+        return "<b>" + re.sub(r"\b\w+\b", lambda w: f'<span class="p">{w[0]}</span>' if w[0] in PREPS else w[0],
+                              m.group(1)) + "</b>"
     return re.sub(r"<b>(.+?)</b>", mark, inline(s))
 
 
@@ -158,18 +161,19 @@ def max_volume(path):
 def tts(text, out, token):
     """Write speech for text to out (WAV for Google, AIFF for `say`), reusing cached audio.
 
-    Google sometimes returns near-silence for a one-word input such as "de.", and the same
-    request succeeds when repeated, so silent results are retried.
+    Google sometimes returns near-silence for a one-word input such as "de." or "que.". A
+    repeated request often succeeds, and dropping the final period almost always does, so
+    silent results are retried, alternating with the period-less spelling.
     """
     key = hashlib.sha1(f"{VOICE}|{RATE}|{text}".encode()).hexdigest()
     cached = CACHE / f"{key}{out.suffix}"
     CACHE.mkdir(exist_ok=True)
-    for _ in range(6):
+    for attempt in range(8):
         if cached.exists() and max_volume(cached) > -25:
             shutil.copy(cached, out)
             return
         if GOOGLE:
-            body = {"input": {"text": text}, "voice": {"languageCode": VOICE[:5], "name": VOICE},
+            body = {"input": {"text": text if attempt % 2 == 0 else text.rstrip(".")}, "voice": {"languageCode": VOICE[:5], "name": VOICE},
                     "audioConfig": {"audioEncoding": "LINEAR16", "speakingRate": float(RATE)}}
             req = Request("https://texttospeech.googleapis.com/v1/text:synthesize", data=json.dumps(body).encode(),
                           headers={"Authorization": f"Bearer {token}", "x-goog-user-project": PROJECT,

@@ -1186,5 +1186,10 @@
       "hints": [],
       "focus": "para + fecha límite"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/tiempo.mp4",
+    "captions": "video/tiempo.vtt",
+    "poster": "video/tiempo-poster.png"
+  }
 }

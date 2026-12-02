@@ -1080,5 +1080,10 @@
       "hints": [],
       "focus": "de segunda mano"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/de.mp4",
+    "captions": "video/de.vtt",
+    "poster": "video/de-poster.png"
+  }
 }

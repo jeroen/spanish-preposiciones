@@ -1634,5 +1634,10 @@
       ],
       "focus": "diferencia entre"
     }
-  ]
+  ],
+  "video": {
+    "src": "video/adjetivos-sustantivos.mp4",
+    "captions": "video/adjetivos-sustantivos.vtt",
+    "poster": "video/adjetivos-sustantivos-poster.png"
+  }
 }
