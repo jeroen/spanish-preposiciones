@@ -2,14 +2,21 @@
 """Render a narrated study video from a category's rules.
 
     python3 tools/make_video.py verbos-1
+    VOICE=Mónica python3 tools/make_video.py verbos-1   # offline, with the macOS voice
 
 For every rule item the video first shows and speaks the combination ("acordarse de"),
-then adds and speaks the example sentence. Needs macOS `say` (voice Mónica), ffmpeg and
-Google Chrome (used headless to draw the slides). Writes video/<id>.mp4, a .vtt transcript
-and a poster image, and sets the "video" key in data/<id>.json.
+then adds and speaks the example sentence. Speech comes from Google Cloud Text-to-Speech
+(voice es-ES-Chirp3-HD-Laomedeia, token from `gcloud auth print-access-token`, project from
+GOOGLE_CLOUD_PROJECT) or, for a voice name without a language prefix, from macOS `say`.
+Generated speech is cached in .tts-cache/, so re-rendering only requests new lines.
+Also needs ffmpeg and Google Chrome (used headless to draw the slides). Writes
+video/<id>.mp4, a .vtt transcript and a poster image, and sets the "video" key in data/<id>.json.
 """
+import base64
+import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -17,10 +24,16 @@ import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-VOICE, RATE = "Mónica", "150"  # words per minute; slower than the default for learners
+VOICE = os.environ.get("VOICE", "es-ES-Chirp3-HD-Laomedeia")
+GOOGLE = re.match(r"^[a-z]{2}-[A-Z]{2}-", VOICE) is not None  # Google names look like es-ES-…
+PROJECT = os.environ.get("GOOGLE_CLOUD_PROJECT", "ladron-de-la-mancha")
+# Slightly slower than normal for learners: a factor for Google, words per minute for `say`.
+RATE = os.environ.get("RATE", "0.9" if GOOGLE else "150")
+CACHE = ROOT / ".tts-cache"
 W, H = 1280, 720
 PREPS = {"a", "al", "de", "del", "en", "con", "por", "para", "sobre", "entre", "hacia", "hasta",
          "desde", "sin", "según", "tras", "contra", "ante", "bajo"}
@@ -109,6 +122,25 @@ def build_segments(c):
     return segs
 
 
+def tts(text, out, token):
+    """Write speech for text to out (WAV for Google, AIFF for `say`), reusing cached audio."""
+    key = hashlib.sha1(f"{VOICE}|{RATE}|{text}".encode()).hexdigest()
+    cached = CACHE / f"{key}{out.suffix}"
+    if not cached.exists():
+        CACHE.mkdir(exist_ok=True)
+        if GOOGLE:
+            body = {"input": {"text": text}, "voice": {"languageCode": VOICE[:5], "name": VOICE},
+                    "audioConfig": {"audioEncoding": "LINEAR16", "speakingRate": float(RATE)}}
+            req = Request("https://texttospeech.googleapis.com/v1/text:synthesize", data=json.dumps(body).encode(),
+                          headers={"Authorization": f"Bearer {token}", "x-goog-user-project": PROJECT,
+                                   "Content-Type": "application/json"})
+            with urlopen(req) as resp:
+                cached.write_bytes(base64.b64decode(json.load(resp)["audioContent"]))
+        else:
+            run("say", "-v", VOICE, "-r", RATE, "-o", str(cached), text)
+    shutil.copy(cached, out)
+
+
 def run(*cmd):
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
@@ -131,23 +163,26 @@ def main(cid):
     out_dir.mkdir(exist_ok=True)
     tmp = Path(tempfile.mkdtemp(prefix=f"video-{cid}-"))
     lead = 0.25  # silence before each line
+    token = subprocess.run(["gcloud", "auth", "print-access-token"], check=True, capture_output=True,
+                           text=True).stdout.strip() if GOOGLE else None
+    ext = ".wav" if GOOGLE else ".aiff"
 
     def render(i):
         s = segs[i]
         (tmp / f"{i:03d}.html").write_text(s["html"])
         run(CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--window-size={W},{H}",
             f"--screenshot={tmp / f'{i:03d}.png'}", (tmp / f"{i:03d}.html").as_uri())
-        run("say", "-v", VOICE, "-r", RATE, "-o", str(tmp / f"{i:03d}.aiff"), s["say"])
-        s["speech"] = duration(tmp / f"{i:03d}.aiff")
+        tts(s["say"], tmp / f"{i:03d}{ext}", token)
+        s["speech"] = duration(tmp / f"{i:03d}{ext}")
         s["dur"] = lead + s["speech"] + s["pause"]
         run("ffmpeg", "-y", "-loop", "1", "-framerate", "25", "-i", str(tmp / f"{i:03d}.png"),
-            "-i", str(tmp / f"{i:03d}.aiff"),
+            "-i", str(tmp / f"{i:03d}{ext}"),
             "-filter_complex", f"[1:a]adelay={int(lead * 1000)}:all=1,apad[a]", "-map", "0:v", "-map", "[a]",
             "-t", f"{s['dur']:.3f}", "-c:v", "libx264", "-tune", "stillimage", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "96k", "-ar", "44100", "-ac", "1", str(tmp / f"{i:03d}.mp4"))
         print(f"  {i + 1}/{len(segs)}", end="\r", flush=True)
 
-    print(f"{cid}: {len(segs)} slides")
+    print(f"{cid}: {len(segs)} slides, voice {VOICE}")
     with ThreadPoolExecutor(max_workers=6) as pool:
         list(pool.map(render, range(len(segs))))
 
