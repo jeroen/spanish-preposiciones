@@ -87,7 +87,9 @@
   ol.ex li.accent .verdict { color: var(--warn); }
   ol.ex li.shown .verdict { color: var(--shown); }
   ol.ex .verb { font-weight: 600; color: var(--fg); margin-right: 6px; }
-  ol.ex .reveal { padding: 2px 8px; }
+  ol.ex .reveal, ol.ex .listen { padding: 2px 8px; }
+  ol.ex .actions { display: inline-flex; gap: 4px; }
+  ol.ex .listen.playing { border-color: var(--accent); color: var(--accent); }
   ol.ex li.bad .note .verb { display: none; }
   ol.ex .accept { display: none; margin-left: 8px; padding: 0 8px; }
   ol.ex li.bad .accept { display: inline-block; }
@@ -173,6 +175,36 @@ function checkTr(value, x) {
   return { status: "bad", msg: hasPrep ? "✗ La preposición parece correcta; revisa el resto" : "✗ Revisa la preposición" };
 }
 
+// Full Spanish sentence read aloud by a random voice, to get used to different accents.
+const TTS = "https://aura.ropensci.org/api/tts";
+const SPEAKERS = ["aquila", "alvaro", "carina", "celeste", "diana", "estrella", "javier", "nestor", "selena", "sirio"];
+const audio = new Audio();
+let lastSpeaker = "", playingBtn = null;
+
+function spanishText(x) {
+  if (x.sentence) return x.sentence.replace("___", x.answers[0]);
+  // Translation answers are stored lowercase without punctuation; restore it from the English.
+  const a = x.answers[0], end = x.en.trim().slice(-1);
+  const t = a.charAt(0).toUpperCase() + a.slice(1);
+  return end === "?" ? "¿" + t + "?" : end === "!" ? "¡" + t + "!" : t + ".";
+}
+
+function speak(x, btn) {
+  const stop = () => { if (playingBtn) playingBtn.classList.remove("playing"); playingBtn = null; };
+  const same = playingBtn === btn;
+  audio.pause();
+  stop();
+  if (same) return;
+  const choices = SPEAKERS.filter(v => v !== lastSpeaker);
+  const speaker = lastSpeaker = choices[Math.floor(Math.random() * choices.length)];
+  audio.src = TTS + "?" + new URLSearchParams({ text: spanishText(x), speaker });
+  audio.onended = audio.onerror = stop;
+  playingBtn = btn;
+  btn.classList.add("playing");
+  btn.title = "Escuchar la frase completa con una voz al azar (Alt+L) · última voz: " + speaker;
+  audio.play().catch(stop);
+}
+
 function hintHTML(en, hints) {
   const spans = [];
   for (const h of hints || []) {
@@ -190,6 +222,7 @@ function hintHTML(en, hints) {
 }
 
 async function route() {
+  audio.pause();
   let id = decodeURIComponent(location.hash.replace(/^#\/?/, "")), mode = "study";
   for (const m of ["gap", "tr"]) if (id.endsWith(MODES[m].hash)) { id = id.slice(0, -MODES[m].hash.length); mode = m; }
   try {
@@ -265,8 +298,8 @@ async function renderCategory(id, mode) {
   const help = mode === "tr"
     ? `Traduce al español. Pasa el ratón por las palabras subrayadas para ver una pista
        (o pulsa <kbd>Alt</kbd>+<kbd>H</kbd>). <kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar ·
-       <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta. Si tu traducción es correcta pero no se acepta, pulsa <b>Es correcta</b>.`
-    : `<kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente · <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta`;
+       <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta · <kbd>Alt</kbd>+<kbd>L</kbd>: escuchar la frase. Si tu traducción es correcta pero no se acepta, pulsa <b>Es correcta</b>.`
+    : `<kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente · <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta · <kbd>Alt</kbd>+<kbd>L</kbd>: escuchar la frase`;
 
   app.innerHTML = header + `
     <details class="rules"><summary>Reglas</summary>${rules}</details>
@@ -284,7 +317,8 @@ async function renderCategory(id, mode) {
   const list = document.getElementById("list");
   list.innerHTML = order.map((k, i) => {
     const x = byId[k];
-    const reveal = `<button class="reveal" tabindex="-1" title="Mostrar la respuesta (Shift+Enter)">Mostrar</button>`;
+    const reveal = `<span class="actions"><button class="reveal" tabindex="-1" title="Mostrar la respuesta (Shift+Enter)" aria-label="Mostrar">👁</button>
+      <button class="listen" tabindex="-1" title="Escuchar la frase completa con una voz al azar (Alt+L)" aria-label="Escuchar">🔊</button></span>`;
     if (mode === "tr") {
       return `<li class="tr" data-id="${esc(x.id)}">
         <span class="num">${i + 1}</span>
@@ -388,8 +422,13 @@ async function renderCategory(id, mode) {
       if (e.key === "Enter" && e.shiftKey) { e.preventDefault(); reveal(li); focusNext(li); }
       else if (e.key === "Enter") { e.preventDefault(); evaluate(li); if (li.classList.contains("ok")) focusNext(li); }
       else if (e.altKey && e.code === "KeyH") { e.preventDefault(); li.classList.toggle("hints-on"); }
+      else if (e.altKey && e.code === "KeyL") { e.preventDefault(); speak(x, listen); }
     });
     li.querySelector(".reveal").addEventListener("click", () => reveal(li));
+    const listen = li.querySelector(".listen");
+    // Listening is a hint: keep focus in the input so the unfinished answer isn't checked on blur.
+    listen.addEventListener("mousedown", e => e.preventDefault());
+    listen.addEventListener("click", () => { speak(x, listen); if (!input.readOnly) input.focus(); });
     const accept = li.querySelector(".accept");
     if (accept) accept.addEventListener("click", () => {
       setStatus(li, { status: "ok" });
