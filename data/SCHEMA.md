@@ -65,3 +65,7 @@ Rules:
 ## Video
 
 `"video": {"src": "video/<id>.mp4", "captions": "video/<id>.vtt", "poster": "video/<id>-poster.png"}` is optional. It is written by `tools/make_video.py`, and the study step shows the video when the key is present.
+
+## Audio
+
+`tools/make_audio.py` records every exercise and translation as `audio/<id>/<exercise-id>.mp3`, each with a random voice, and writes `audio/<id>/index.json` mapping exercise ids to the spoken text and speaker. Rerun it after editing sentences; only changed ones are recorded again. The app hides the listen button for sentences without a recording.

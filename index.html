@@ -175,33 +175,20 @@ function checkTr(value, x) {
   return { status: "bad", msg: hasPrep ? "✗ La preposición parece correcta; revisa el resto" : "✗ Revisa la preposición" };
 }
 
-// Full Spanish sentence read aloud by a random voice, to get used to different accents.
-const TTS = "https://aura.ropensci.org/api/tts";
-const SPEAKERS = ["aquila", "alvaro", "carina", "celeste", "diana", "estrella", "javier", "nestor", "selena", "sirio"];
+// Each sentence is recorded by a random voice (tools/make_audio.py), to get used to different accents.
 const audio = new Audio();
-let lastSpeaker = "", playingBtn = null;
+let playingBtn = null;
 
-function spanishText(x) {
-  if (x.sentence) return x.sentence.replace("___", x.answers[0]);
-  // Translation answers are stored lowercase without punctuation; restore it from the English.
-  const a = x.answers[0], end = x.en.trim().slice(-1);
-  const t = a.charAt(0).toUpperCase() + a.slice(1);
-  return end === "?" ? "¿" + t + "?" : end === "!" ? "¡" + t + "!" : t + ".";
-}
-
-function speak(x, btn) {
+function speak(src, btn, toggle = true) {
   const stop = () => { if (playingBtn) playingBtn.classList.remove("playing"); playingBtn = null; };
   const same = playingBtn === btn;
   audio.pause();
   stop();
-  if (same) return;
-  const choices = SPEAKERS.filter(v => v !== lastSpeaker);
-  const speaker = lastSpeaker = choices[Math.floor(Math.random() * choices.length)];
-  audio.src = TTS + "?" + new URLSearchParams({ text: spanishText(x), speaker });
+  if (same && toggle) return;
+  audio.src = src;
   audio.onended = audio.onerror = stop;
   playingBtn = btn;
   btn.classList.add("playing");
-  btn.title = "Escuchar la frase completa con una voz al azar (Alt+L) · última voz: " + speaker;
   audio.play().catch(stop);
 }
 
@@ -260,6 +247,8 @@ async function renderHome() {
 
 async function renderCategory(id, mode) {
   const c = await getJSON(`data/${encodeURIComponent(id)}.json`);
+  const voices = await getJSON(`audio/${encodeURIComponent(id)}/index.json`).catch(() => ({}));
+  const audioSrc = x => `audio/${encodeURIComponent(c.id)}/${encodeURIComponent(x.id)}.mp3`;
   document.title = c.title + " · Preposiciones";
   const h = encodeURIComponent(c.id);
   const rules = (c.rules || []).map(sec => `<h3>${md(sec.title)}</h3>
@@ -317,8 +306,9 @@ async function renderCategory(id, mode) {
   const list = document.getElementById("list");
   list.innerHTML = order.map((k, i) => {
     const x = byId[k];
+    const v = voices[x.id];
     const reveal = `<span class="actions"><button class="reveal" tabindex="-1" title="Mostrar la respuesta (Shift+Enter)" aria-label="Mostrar">👁</button>
-      <button class="listen" tabindex="-1" title="Escuchar la frase completa con una voz al azar (Alt+L)" aria-label="Escuchar">🔊</button></span>`;
+      ${v ? `<button class="listen" tabindex="-1" title="Escuchar la frase completa (Alt+L) · voz: ${esc(v.speaker)}" aria-label="Escuchar">🔊</button>` : ""}</span>`;
     if (mode === "tr") {
       return `<li class="tr" data-id="${esc(x.id)}">
         <span class="num">${i + 1}</span>
@@ -350,6 +340,7 @@ async function renderCategory(id, mode) {
     const x = byId[li.dataset.id];
     const input = li.querySelector("input");
     const status = res.status;
+    const before = ["ok", "bad", "accent", "shown"].find(k => li.classList.contains(k)) || "";
     li.classList.remove("ok", "bad", "accent", "shown");
     if (status) li.classList.add(status);
     li.querySelector(".verdict").textContent =
@@ -364,6 +355,9 @@ async function renderCategory(id, mode) {
       state[x.id] = { value: input.value, status,
                       missed: prev.missed || status === "bad" || status === "shown" || status === "accent" };
       store.save(skey, state);
+      // Read the full sentence once it is answered; a wrong translation is not read, as that would give it away.
+      const listen = li.querySelector(".listen");
+      if (listen && status && status !== before && !(mode === "tr" && status === "bad")) speak(audioSrc(x), listen, false);
     }
     updateStats();
   }
@@ -422,13 +416,15 @@ async function renderCategory(id, mode) {
       if (e.key === "Enter" && e.shiftKey) { e.preventDefault(); reveal(li); focusNext(li); }
       else if (e.key === "Enter") { e.preventDefault(); evaluate(li); if (li.classList.contains("ok")) focusNext(li); }
       else if (e.altKey && e.code === "KeyH") { e.preventDefault(); li.classList.toggle("hints-on"); }
-      else if (e.altKey && e.code === "KeyL") { e.preventDefault(); speak(x, listen); }
+      else if (e.altKey && e.code === "KeyL" && listen) { e.preventDefault(); speak(audioSrc(x), listen); }
     });
     li.querySelector(".reveal").addEventListener("click", () => reveal(li));
     const listen = li.querySelector(".listen");
     // Listening is a hint: keep focus in the input so the unfinished answer isn't checked on blur.
-    listen.addEventListener("mousedown", e => e.preventDefault());
-    listen.addEventListener("click", () => { speak(x, listen); if (!input.readOnly) input.focus(); });
+    if (listen) {
+      listen.addEventListener("mousedown", e => e.preventDefault());
+      listen.addEventListener("click", () => { speak(audioSrc(x), listen); if (!input.readOnly) input.focus(); });
+    }
     const accept = li.querySelector(".accept");
     if (accept) accept.addEventListener("click", () => {
       setStatus(li, { status: "ok" });
